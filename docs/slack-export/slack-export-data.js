@@ -1,8 +1,8 @@
 window.SLACK_EXPORT_DATA = {
   "exportName": "data/slack-messages.jsonl",
-  "generatedAt": "2026-11-28T07:08:02.496Z",
+  "generatedAt": "2026-11-29T06:39:55.959Z",
   "channelCount": 15,
-  "totalMessages": 3736,
+  "totalMessages": 3737,
   "channels": [
     {
       "id": "C09N28KTKL1",
@@ -67593,11 +67593,31 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09QXV3F8G0:1795907109.309799",
+          "workspace": "primary",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-11-28_ 1. _GitHub、Copilot をマルチエージェント開発向けに大幅刷新_ └ GitHubがCopilotのアーキテクチャを抜本的に再設計し、AIエージェントが互いに協調してソフトウェア開発タスクを処理できる新しいマルチエージェント対応フレームワークを発表。AIネイティブな開発フローへの本格シフトを示す動き（10/30 InfoWorld）。 :link: <https://www.infoworld.com/article/4242710/github-bets-on-multi-agent-software-development-with-copilot-overhaul.html|infoworld.com/article/4242710/github-bets-on-multi-agent-software-development-with-copilot…> 2. _JetBrains、AI コーディングエージェント統合ワークスペース「Air」を IDE 向けに EAP 公開_ └ JetBrains IDEにClaude・Codex・Cursor・CopilotなどのAIコーディングエージェントを統合して実行できる「Air」のEarly Access Programが開始。MarketplaceプラグインまたはIDE 2026.3 EAPビルドから無料で利用可能。 :link: <https://blog.jetbrains.com/ai/2026/10/air-in-ides-eap/|blog.jetbrains.com/ai/2026/10/air-in-ides-eap> 3. _AIコーディングエージェントの73〜100%がライブラリ機能を独自再実装 ─ SlopCodeBench 調査_ └ Gabriel Orlanskiが発表したSlopCodeBenchの評価結果によると、主要AIコーディングエージェントは既存ライブラリで解決可能な問題の73〜100%を独自実装していることが判明。コードの重複・保守性低下が実証された。 :link: <https://tech-insider.org/ai-coding-agents-30-percent-more-code-not-software-2026/|tech-insider.org/ai-coding-agents-30-percent-more-code-not-software-2026> 4. _Write-Only Mode: AI 時代のコード品質低下を示す 2026 年調査 ─ GitClear_ └ GitClearが発表した大規模コード品質研究「Write-Only Mode」では、AIコーディングツール普及後にコードの重複増加・再利用の減少・技術的負債の蓄積が進んでいることを実証。エンジニアリング組織での活用戦略の見直しを促す内容。 :link: <https://www.gitclear.com/write_only_mode_ai_research|gitclear.com/write_only_mode_ai_research> *使用して送信されました* <@U0CJM55UBB8>",
+          "rawText": ":newspaper: _AI駆動開発 ニュース - 2026-11-28_\n\n1. _GitHub、Copilot をマルチエージェント開発向けに大幅刷新_\n└ GitHubがCopilotのアーキテクチャを抜本的に再設計し、AIエージェントが互いに協調してソフトウェア開発タスクを処理できる新しいマルチエージェント対応フレームワークを発表。AIネイティブな開発フローへの本格シフトを示す動き（10/30 InfoWorld）。\n:link: <https://www.infoworld.com/article/4242710/github-bets-on-multi-agent-software-development-with-copilot-overhaul.html|infoworld.com/article/4242710/github-bets-on-multi-agent-software-development-with-copilot…>\n2. _JetBrains、AI コーディングエージェント統合ワークスペース「Air」を IDE 向けに EAP 公開_\n└ JetBrains IDEにClaude・Codex・Cursor・CopilotなどのAIコーディングエージェントを統合して実行できる「Air」のEarly Access Programが開始。MarketplaceプラグインまたはIDE 2026.3 EAPビルドから無料で利用可能。\n:link: <https://blog.jetbrains.com/ai/2026/10/air-in-ides-eap/|blog.jetbrains.com/ai/2026/10/air-in-ides-eap>\n3. _AIコーディングエージェントの73〜100%がライブラリ機能を独自再実装 ─ SlopCodeBench 調査_\n└ Gabriel Orlanskiが発表したSlopCodeBenchの評価結果によると、主要AIコーディングエージェントは既存ライブラリで解決可能な問題の73〜100%を独自実装していることが判明。コードの重複・保守性低下が実証された。\n:link: <https://tech-insider.org/ai-coding-agents-30-percent-more-code-not-software-2026/|tech-insider.org/ai-coding-agents-30-percent-more-code-not-software-2026>\n4. _Write-Only Mode: AI 時代のコード品質低下を示す 2026 年調査 ─ GitClear_\n└ GitClearが発表した大規模コード品質研究「Write-Only Mode」では、AIコーディングツール普及後にコードの重複増加・再利用の減少・技術的負債の蓄積が進んでいることを実証。エンジニアリング組織での活用戦略の見直しを促す内容。\n:link: <https://www.gitclear.com/write_only_mode_ai_research|gitclear.com/write_only_mode_ai_research> *使用して送信されました* <@U0CJM55UBB8>",
+          "messageTs": "1795907109.309799",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-11-28",
+          "timestamp": "2026-11-28T23:05:09.309Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 397,
+      "messageCount": 398,
       "firstDate": "2025-11-01",
-      "lastDate": "2026-11-27"
+      "lastDate": "2026-11-28"
     },
     {
       "id": "C0AARGDBC3V",
