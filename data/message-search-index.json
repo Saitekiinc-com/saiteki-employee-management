@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-11-29T06:39:55.660Z",
+  "generatedAt": "2026-11-30T07:21:29.950Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -119523,7 +119523,7 @@
           "channelId": "C09N28KTKL1",
           "channelName": "ソーシャル",
           "messageTs": "1795788897.041749",
-          "threadTs": null,
+          "threadTs": "1795788897.041749",
           "authorName": "松井誠",
           "permalink": null
         }
@@ -119634,6 +119634,247 @@
         }
       ],
       "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-11-28_ 1. _GitHub、Copilot をマルチエージェント開発向けに大幅刷新_ └ GitHubがCopilotのアーキテクチャを抜本的に再設計し、AIエージェントが互いに協調してソフトウェア開発タスクを処理できる新しいマルチエージェント対応フレームワークを発表。AIネイティブな開発フローへの本格シフトを示す動き（10/30 InfoWorld）。 :link: <https://www.infoworld.com/article/4242710/github-bets-on-multi-agent-software-development-with-copilot-overhaul.html|infoworld.com/article/4242710/github-bets-on-multi-agent-software-development-with-copilot…> 2. _JetBrains、AI コーディングエージェント統合ワークスペース「Air」を IDE 向けに EAP 公開_ └ JetBrains IDEにClaude・Codex・Cursor・CopilotなどのAIコーディングエージェントを統合して実行できる「Air」のEarly Access Programが開始。MarketplaceプラグインまたはIDE 2026.3 EAPビルドから無料で利用可能。 :link: <https://blog.jetbrains.com/ai/2026/10/air-in-ides-eap/|blog.jetbrains.com/ai/2026/10/air-in-ides-eap> 3. _AIコーディングエージェントの73〜100%がライブラリ機能を独自再実装 ─ SlopCodeBench 調査_ └ Gabriel Orlanskiが発表したSlopCodeBenchの評価結果によると、主要AIコーディングエージェントは既存ライブラリで解決可能な問題の73〜100%を独自実装していることが判明。コードの重複・保守性低下が実証された。 :link: <https://tech-insider.org/ai-coding-agents-30-percent-more-code-not-software-2026/|tech-insider.org/ai-coding-agents-30-percent-more-code-not-software-2026> 4. _Write-Only Mode: AI 時代のコード品質低下を示す 2026 年調査 ─ GitClear_ └ GitClearが発表した大規模コード品質研究「Write-Only Mode」で...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1795959265.647749",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1795959265.647749",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1795959265.647749",
+      "timestamp": "2026-11-29T13:34:25.647Z",
+      "detailBullets": [
+        "<@U0BBLLB4YE8> サバゲ部 気づいたらできていて、最高です！笑 僕もチャンネル参加しました！部員増やしましょう&amp;まず一回目を一緒に企画しましょ！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1795959265.647749",
+          "text": "<@U0BBLLB4YE8> サバゲ部 気づいたらできていて、最高です！笑 僕もチャンネル参加しました！部員増やしましょう&amp;まず一回目を一緒に企画しましょ！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1795959265.647749",
+          "threadTs": "1795788897.041749",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0BBLLB4YE8> サバゲ部 気づいたらできていて、最高です！笑 僕もチャンネル参加しました！部員増やしましょう&amp;まず一回目を一緒に企画しましょ！\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1795985137.467099",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:松井誠",
+      "personName": "松井誠",
+      "slackIds": [
+        "U0BBLLB4YE8"
+      ],
+      "message": "message:primary:C09N28KTKL1:1795985137.467099",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1795985137.467099",
+      "timestamp": "2026-11-29T20:45:37.467Z",
+      "detailBullets": [
+        "<@U09MGUVJ8BV> <@U0AUL01EBU1> ご参加ありがとうございます、 是非１２月に開催出来ればと思っております。 欲を言えば10人ご参加出来ればフィールド貸切でも開催出来そうなのですが、出来れば定例会の参加というのもありかとは思います。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1795985137.467099",
+          "text": "<@U09MGUVJ8BV> <@U0AUL01EBU1> ご参加ありがとうございます、 是非１２月に開催出来ればと思っております。 欲を言えば10人ご参加出来ればフィールド貸切でも開催出来そうなのですが、出来れば定例会の参加というのもありかとは思います。",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1795985137.467099",
+          "threadTs": "1795788897.041749",
+          "authorName": "松井誠",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MGUVJ8BV> <@U0AUL01EBU1> ご参加ありがとうございます、 是非１２月に開催出来ればと思っております。 欲を言えば10人ご参加出来ればフィールド貸切でも開催出来そうなのですが、出来れば定例会の参加というのもありかとは思います。\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1795993500.668779",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1795993500.668779",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1795993500.668779",
+      "timestamp": "2026-11-29T23:05:00.668Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-11-29_ 1. _AI Agents News Brief: November 29, 2026_ └ 本日のAIエージェント日次ニュースまとめ。Solana Playgroundがブラウザ開発環境にAIエージェントを組み込み、コードの説明・編集が可能に。偽の「改良版」コーディングエージェントスキルを使ったWindowsトロイの木馬配布キャンペーンへの警告も。Evolving ProfileというオープンソースのローカルファーストメモリOS（コーディングエージェント向けセッション間コンテキスト保持）が登場。 :link: <https://aiagentsdirectory.com/news/ai-agents-news-brief-november-29-2026|aiagentsdirectory.com/news/ai-agents-news-brief-november-29-2026> 2. _Agent Tools Today (29 Nov 2026): Launches, Skills, MCP Se..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1795993500.668779",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-11-29_ 1. _AI Agents News Brief: November 29, 2026_ └ 本日のAIエージェント日次ニュースまとめ。Solana Playgroundがブラウザ開発環境にAIエージェントを組み込み、コードの説明・編集が可能に。偽の「改良版」コーディングエージェントスキルを使ったWindowsトロイの木馬配布キャンペーンへの警告も。Evolving ProfileというオープンソースのローカルファーストメモリOS（コーディングエージェント向けセッション間コンテキスト保持）が登場。 :link: <https://aiagentsdirectory.com/news/ai-agents-news-brief-november-29-2026|aiagentsdirectory.com/news/ai-agents-news-brief-november-29-2026> 2. _Agent Tools Today (29 Nov 2026): Launches, Skills, MCP Servers_ └ 11月29日付のAIコーディングエージェント向けツール最新情報まとめ。新規スキルリリース・MCPサーバーの追加・ツールのアップデート情報を網羅。AI駆動開発エコシステムの拡大が続く中、各種ツールがセキュリティや機能面で日々アップデートされている状況を把握できる。 :link: <https://munderdiffl.in/blog/agent-tools-today-2026-...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1795993500.668779",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-11-29_ 1. _AI Agents News Brief: November 29, 2026_ └ 本日のAIエージェント日次ニュースまとめ。Solana Playgroundがブラウザ開発環境にAIエージェントを組み込み、コードの説明・編集が可能に。偽の「改良版」コーディングエージェントスキルを使ったWindowsトロイの木馬配布キャンペーンへの警告も。Evolving ProfileというオープンソースのローカルファーストメモリOS（コーディングエージェント向けセッション間コンテキスト保持）が登場。 :link: <https://aiagentsdirectory.com/news/ai-agents-news-brief-november-29-2026|aiagentsdirectory.com/news/ai-agents-news-brief-november-29-2026> 2. _Agent Tools Today (29 Nov 2026): Launches, Skills, MCP Servers_ └ 11月29日付のAIコーディングエージェント向けツール最新情報まとめ。新規スキルリリース・MCPサーバーの追加・ツールのアップデート情報を網羅。AI駆動開発エコシステムの拡大が続く中、各種ツールがセキュリティや機能面で日々アップデートされている状況を把握できる。 :link: <https://munderdiffl.in/blog/agent-tools-today-2026-11-29|munderdiffl.in/blog/agent-tools-today-2026-11-29> 3. _〖AI News まとめ〗生成AI ニュースレポート — 2026-11-29 #GenAI（Qiita）_ └ Microsoftが AIコーディングエージェント向けに「権威あるコマンドライン」を提供する動きが話題に（ローカル実行でクラウドに影響しうる点に注意）。Claude Codeを用いたナレッジベース運用の実践記事、Terraformエラー修正データセット3,000ペアの構築記事なども掲載。日本語での日次まとめとして継続的に活用できる。 :link: <https://qiita.com/aakan/items/529cea072a173a752eb2|qiita.com/aakan/items/…> 4. _GitHub Copilot が AI SDK ハーネスレイヤーに参加・Claude Code/Cursorと統一インターフェース化_ └ GitHub Copilotが公式にAI SDKハーネスレイヤーへ対応し、Claude CodeやCursorと同...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1795995511.580029",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1795995511.580029",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1795995511.580029",
+      "timestamp": "2026-11-29T23:38:31.580Z",
+      "detailBullets": [
+        "<@U0BBLLB4YE8> いいすね！ただ、12月はちょっと諸々で立て込みそうでして、少し余裕を持って1月開催でいかがでしょうか？"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1795995511.580029",
+          "text": "<@U0BBLLB4YE8> いいすね！ただ、12月はちょっと諸々で立て込みそうでして、少し余裕を持って1月開催でいかがでしょうか？",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1795995511.580029",
+          "threadTs": "1795788897.041749",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0BBLLB4YE8> いいすね！ただ、12月はちょっと諸々で立て込みそうでして、少し余裕を持って1月開催でいかがでしょうか？\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1795995627.515899",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:松井誠",
+      "personName": "松井誠",
+      "slackIds": [
+        "U0BBLLB4YE8"
+      ],
+      "message": "message:primary:C09N28KTKL1:1795995627.515899",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1795995627.515899",
+      "timestamp": "2026-11-29T23:40:27.515Z",
+      "detailBullets": [
+        "<@U09MGUVJ8BV> 畏まりました、1月に開催を目指して活動したいと思います"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1795995627.515899",
+          "text": "<@U09MGUVJ8BV> 畏まりました、1月に開催を目指して活動したいと思います",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1795995627.515899",
+          "threadTs": "1795788897.041749",
+          "authorName": "松井誠",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MGUVJ8BV> 畏まりました、1月に開催を目指して活動したいと思います\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1795996717.822299",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:Rio",
+      "personName": "Rio",
+      "slackIds": [
+        "U0BK4336Q2X"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1795996717.822299",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1795996717.822299",
+      "timestamp": "2026-11-29T23:58:37.822Z",
+      "detailBullets": [
+        "<!channel> :loudspeaker: *リマインドです！* いよいよ今週末に迫りました！ 今週金曜日、12月の勉強会を開催します！ ＝＝＝＝＝＝＝＝ :date: 詳細 ■日時 12月4日（金）20:00〜 ■形式 オンライン <https://meet.google.com/foq-cnec-xpe|meet.google.com/foq-cnec-xpe> ＝＝＝＝＝＝＝＝ 今回は青木さんに、*「インフラエンジニアとしての成長を考える」*をテーマにお話しいただきます！ お時間合う方はぜひご参加ください:sparkles: 金曜日、よろしくお願いいたします！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1795996717.822299",
+          "text": "<!channel> :loudspeaker: *リマインドです！* いよいよ今週末に迫りました！ 今週金曜日、12月の勉強会を開催します！ ＝＝＝＝＝＝＝＝ :date: 詳細 ■日時 12月4日（金）20:00〜 ■形式 オンライン <https://meet.google.com/foq-cnec-xpe|meet.google.com/foq-cnec-xpe> ＝＝＝＝＝＝＝＝ 今回は青木さんに、*「インフラエンジニアとしての成長を考える」*をテーマにお話しいただきます！ お時間合う方はぜひご参加ください:sparkles: 金曜日、よろしくお願いいたします！",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1795996717.822299",
+          "threadTs": "1795132703.897369",
+          "authorName": "Rio",
+          "permalink": null
+        }
+      ],
+      "searchText": "<!channel> :loudspeaker: *リマインドです！* いよいよ今週末に迫りました！ 今週金曜日、12月の勉強会を開催します！ ＝＝＝＝＝＝＝＝ :date: 詳細 ■日時 12月4日（金）20:00〜 ■形式 オンライン <https://meet.google.com/foq-cnec-xpe|meet.google.com/foq-cnec-xpe> ＝＝＝＝＝＝＝＝ 今回は青木さんに、*「インフラエンジニアとしての成長を考える」*をテーマにお話しいただきます！ お時間合う方はぜひご参加ください:sparkles: 金曜日、よろしくお願いいたします！\nall-saiteki\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796011730.795199",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:松井誠",
+      "personName": "松井誠",
+      "slackIds": [
+        "U0BBLLB4YE8"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796011730.795199",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796011730.795199",
+      "timestamp": "2026-11-30T04:08:50.795Z",
+      "detailBullets": [
+        "皆様、通勤お疲れ様です、いつも呟いている おっさんです。 今日はくしゃみをする時には細心の注意をすべきと言うのをしみじみ感じる出来事がありました。 昨日、鼻炎がひどくてくしゃみをしたところ 私の腰がお亡くなりになられました。 皆様も（36歳以降の方々）寒くなってきて不意にくしゃみをしたら腰が逝くという事もございますので、腰に負担のかからないように気を付けて下さい。 私は明日在宅で仕事します。 ではしょうもない独り言でした。:cry:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796011730.795199",
+          "text": "皆様、通勤お疲れ様です、いつも呟いている おっさんです。 今日はくしゃみをする時には細心の注意をすべきと言うのをしみじみ感じる出来事がありました。 昨日、鼻炎がひどくてくしゃみをしたところ 私の腰がお亡くなりになられました。 皆様も（36歳以降の方々）寒くなってきて不意にくしゃみをしたら腰が逝くという事もございますので、腰に負担のかからないように気を付けて下さい。 私は明日在宅で仕事します。 ではしょうもない独り言でした。:cry:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796011730.795199",
+          "threadTs": null,
+          "authorName": "松井誠",
+          "permalink": null
+        }
+      ],
+      "searchText": "皆様、通勤お疲れ様です、いつも呟いている おっさんです。 今日はくしゃみをする時には細心の注意をすべきと言うのをしみじみ感じる出来事がありました。 昨日、鼻炎がひどくてくしゃみをしたところ 私の腰がお亡くなりになられました。 皆様も（36歳以降の方々）寒くなってきて不意にくしゃみをしたら腰が逝くという事もございますので、腰に負担のかからないように気を付けて下さい。 私は明日在宅で仕事します。 ではしょうもない独り言でした。:cry:\nソーシャル\nOther"
     }
   ]
 }
