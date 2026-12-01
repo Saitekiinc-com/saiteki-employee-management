@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-11-30T07:21:29.950Z",
+  "generatedAt": "2026-12-01T15:16:04.511Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -119869,12 +119869,150 @@
           "channelId": "C09N28KTKL1",
           "channelName": "ソーシャル",
           "messageTs": "1796011730.795199",
-          "threadTs": null,
+          "threadTs": "1796011730.795199",
           "authorName": "松井誠",
           "permalink": null
         }
       ],
       "searchText": "皆様、通勤お疲れ様です、いつも呟いている おっさんです。 今日はくしゃみをする時には細心の注意をすべきと言うのをしみじみ感じる出来事がありました。 昨日、鼻炎がひどくてくしゃみをしたところ 私の腰がお亡くなりになられました。 皆様も（36歳以降の方々）寒くなってきて不意にくしゃみをしたら腰が逝くという事もございますので、腰に負担のかからないように気を付けて下さい。 私は明日在宅で仕事します。 ではしょうもない独り言でした。:cry:\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1796079895.655619",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1796079895.655619",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1796079895.655619",
+      "timestamp": "2026-11-30T23:04:55.655Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-11-30_ 1. _〖AI News まとめ〗生成AI ニュースレポート — 2026-11-30 (Qiita)_ └ 本日付けのAIニュースまとめ。Google Cloud Vertex AIのエージェント検索（管理型データ取り込み・SearchDocuments API）が注目記事として紹介。AIエージェントが実行前にセマンティックガバナンスポリシーを確認する設計アプローチも取り上げられ、エージェント制御の標準化議論が加速していることが伺える。 :link: <https://qiita.com/aakan/items/fe0315ee057557e6949b|qiita.com/aakan/items/…> 2. _AIエージェントがDXを「吸い取る」、解雇できない日本企業を待つ悲惨な未来 (日経xTECH)_ └ AIエージェントの普及が本格化する中、日本企業特有の解雇規制がAI活用の障壁になりうると警告するコラム。人とAIの役割分担が変化する速度に対し、組織改変が追いつかないリスクを指摘。日本のAI駆動開発..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1796079895.655619",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-11-30_ 1. _〖AI News まとめ〗生成AI ニュースレポート — 2026-11-30 (Qiita)_ └ 本日付けのAIニュースまとめ。Google Cloud Vertex AIのエージェント検索（管理型データ取り込み・SearchDocuments API）が注目記事として紹介。AIエージェントが実行前にセマンティックガバナンスポリシーを確認する設計アプローチも取り上げられ、エージェント制御の標準化議論が加速していることが伺える。 :link: <https://qiita.com/aakan/items/fe0315ee057557e6949b|qiita.com/aakan/items/…> 2. _AIエージェントがDXを「吸い取る」、解雇できない日本企業を待つ悲惨な未来 (日経xTECH)_ └ AIエージェントの普及が本格化する中、日本企業特有の解雇規制がAI活用の障壁になりうると警告するコラム。人とAIの役割分担が変化する速度に対し、組織改変が追いつかないリスクを指摘。日本のAI駆動開発の課題として読み応えあり。 :link: <https://xtech.nikkei.com/atcl/nxt/column/18/00148/111300464|xtech.nikkei.com/atcl/…/111300464> 3. _AI Agents News Brief - November 28, 2026 (AI Agents Directory)_ └ 未掲載だった11/28のA...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1796079895.655619",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-11-30_ 1. _〖AI News まとめ〗生成AI ニュースレポート — 2026-11-30 (Qiita)_ └ 本日付けのAIニュースまとめ。Google Cloud Vertex AIのエージェント検索（管理型データ取り込み・SearchDocuments API）が注目記事として紹介。AIエージェントが実行前にセマンティックガバナンスポリシーを確認する設計アプローチも取り上げられ、エージェント制御の標準化議論が加速していることが伺える。 :link: <https://qiita.com/aakan/items/fe0315ee057557e6949b|qiita.com/aakan/items/…> 2. _AIエージェントがDXを「吸い取る」、解雇できない日本企業を待つ悲惨な未来 (日経xTECH)_ └ AIエージェントの普及が本格化する中、日本企業特有の解雇規制がAI活用の障壁になりうると警告するコラム。人とAIの役割分担が変化する速度に対し、組織改変が追いつかないリスクを指摘。日本のAI駆動開発の課題として読み応えあり。 :link: <https://xtech.nikkei.com/atcl/nxt/column/18/00148/111300464|xtech.nikkei.com/atcl/…/111300464> 3. _AI Agents News Brief - November 28, 2026 (AI Agents Directory)_ └ 未掲載だった11/28のAIエージェントニュースブリーフ。AIコーディングエージェントのパッチサイズが人間の2.33倍に達するというMicrosoft研究の詳報や、JetBrains・GitHub Copilotの最新開発ツール動向が集約されている。 :link: <https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026|aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026> 4. _偽Claude Codeスキルでマルウェアを拡散―480以上のGitHubリポジトリが標的に (PC Guide)_ └ 攻撃者が偽のClaude Codeスキルを作成し、GTA 6 PCポートを含む480超のGitHubリポジトリにマルウェアを仕込んだ事件が発覚。Claude Code エコシステムの普及に伴い、サードパーティスキルやMCPサーバーを介したサプライチェーン攻撃リスクが現実の脅威として浮上。 :link: <https://www.pcguide.co...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796107195.114789",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796107195.114789",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796107195.114789",
+      "timestamp": "2026-12-01T06:39:55.114Z",
+      "detailBullets": [
+        "<@U0BBLLB4YE8> お大事にです。。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796107195.114789",
+          "text": "<@U0BBLLB4YE8> お大事にです。。",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796107195.114789",
+          "threadTs": "1796011730.795199",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0BBLLB4YE8> お大事にです。。\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796118469.732299",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:永井",
+      "personName": "永井",
+      "slackIds": [
+        "U09QZF7KT2P"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796118469.732299",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796118469.732299",
+      "timestamp": "2026-12-01T09:47:49.732Z",
+      "detailBullets": [
+        "<@U0BBLLB4YE8> あー...お大事になさってください。 私も２０代の頃から腰に爆弾抱えてるので、疲れるとやっちゃいます。 座りっぱなしもあまり良くないので、できるだけ寝ててくださいね。 痛みが引くまでは無理は禁物ですヨ。 早く良くなりますように(｡-人-｡)"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796118469.732299",
+          "text": "<@U0BBLLB4YE8> あー...お大事になさってください。 私も２０代の頃から腰に爆弾抱えてるので、疲れるとやっちゃいます。 座りっぱなしもあまり良くないので、できるだけ寝ててくださいね。 痛みが引くまでは無理は禁物ですヨ。 早く良くなりますように(｡-人-｡)",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796118469.732299",
+          "threadTs": "1796011730.795199",
+          "authorName": "永井",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0BBLLB4YE8> あー...お大事になさってください。 私も２０代の頃から腰に爆弾抱えてるので、疲れるとやっちゃいます。 座りっぱなしもあまり良くないので、できるだけ寝ててくださいね。 痛みが引くまでは無理は禁物ですヨ。 早く良くなりますように(｡-人-｡)\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796120135.651839",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:松井誠",
+      "personName": "松井誠",
+      "slackIds": [
+        "U0BBLLB4YE8"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796120135.651839",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796120135.651839",
+      "timestamp": "2026-12-01T10:15:35.651Z",
+      "detailBullets": [
+        "<@U09MGUVJ8BV> <@U09QZF7KT2P> ご心配頂きありがとうございます、 僕も20歳の頃からの持病になりますが、 やっぱり痛いのは痛いですねぇ 若い頃の無茶はするものだと言いますが、 個人的には絶対無茶はやらないほうが良いと過去の自分に言いたいですねぇ:joy:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796120135.651839",
+          "text": "<@U09MGUVJ8BV> <@U09QZF7KT2P> ご心配頂きありがとうございます、 僕も20歳の頃からの持病になりますが、 やっぱり痛いのは痛いですねぇ 若い頃の無茶はするものだと言いますが、 個人的には絶対無茶はやらないほうが良いと過去の自分に言いたいですねぇ:joy:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796120135.651839",
+          "threadTs": "1796011730.795199",
+          "authorName": "松井誠",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MGUVJ8BV> <@U09QZF7KT2P> ご心配頂きありがとうございます、 僕も20歳の頃からの持病になりますが、 やっぱり痛いのは痛いですねぇ 若い頃の無茶はするものだと言いますが、 個人的には絶対無茶はやらないほうが良いと過去の自分に言いたいですねぇ:joy:\nソーシャル\nOther"
     }
   ]
 }
