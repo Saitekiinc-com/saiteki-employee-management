@@ -1,8 +1,8 @@
 window.SLACK_EXPORT_DATA = {
   "exportName": "data/slack-messages.jsonl",
-  "generatedAt": "2026-12-01T15:16:04.849Z",
+  "generatedAt": "2026-12-02T20:57:26.729Z",
   "channelCount": 15,
-  "totalMessages": 3748,
+  "totalMessages": 3750,
   "channels": [
     {
       "id": "C09N28KTKL1",
@@ -49831,11 +49831,31 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09Q46YA4ER:1796182190.111289",
+          "workspace": "primary",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "user": "U0CM443S70W",
+          "userName": "都筑蓮",
+          "userRealName": "都筑蓮",
+          "text": "はじめまして！ 2027年1月入社予定の都筑 蓮(つづき れん)と申します。 ◾︎出身 大阪府門真市 ◾︎経歴 前職では社内のファイルサーバーの棚卸しや、組織改変(部署の新設や統合など)が発生した際の対応支援を2年弱、 サーバーの運用監視業務を1年ほど経験してきました。 ◾︎趣味 今年のW杯をきっかけに、サッカーを見始めました！ 今はプレミアリーグを観てます！ ◾︎ひとこと これからインフラ関連の知識、経験を積んでいけたらと考えています。 よろしくお願いいたします！",
+          "rawText": "はじめまして！\n2027年1月入社予定の都筑 蓮(つづき れん)と申します。\n\n◾︎出身\n大阪府門真市\n\n◾︎経歴\n前職では社内のファイルサーバーの棚卸しや、組織改変(部署の新設や統合など)が発生した際の対応支援を2年弱、\nサーバーの運用監視業務を1年ほど経験してきました。\n\n◾︎趣味\n今年のW杯をきっかけに、サッカーを見始めました！\n今はプレミアリーグを観てます！\n\n◾︎ひとこと\nこれからインフラ関連の知識、経験を積んでいけたらと考えています。\n\nよろしくお願いいたします！",
+          "messageTs": "1796182190.111289",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-02",
+          "timestamp": "2026-12-02T03:29:50.111Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 539,
+      "messageCount": 540,
       "firstDate": "2025-11-02",
-      "lastDate": "2026-11-19"
+      "lastDate": "2026-12-02"
     },
     {
       "id": "C09MKT8QKAR",
@@ -67833,11 +67853,31 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09QXV3F8G0:1796166190.840599",
+          "workspace": "primary",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-01_ 1. _Claude Code セキュリティプラグインがGitHub PRスキャンに対応_ └ AnthropicがClaude Codeのセキュリティプラグインを拡張し、GitHub Actionsと統合。PRを自動スキャンして脆弱なコードを検出・ブロックする機能がベータ提供開始。有料プラン・Claude API・クラウドプロバイダー向けに展開中。 :link: <https://gbhackers.com/claude-code-security-plugin-scans-github-pull-requests/|gbhackers.com/claude-code-security-plugin-scans-github-pull-requests> 2. _Claude Ship ベータ版リリース・/ship コマンドがClaude Codeに展開_ └ AnthropicがClaude Shipをベータ版でリリース。/shipコマンドがClaude CodeとデスクトップアプリにロールアウトされGitHubのPRレビュー・修正・承認を自動化するフローを提供。Tasks・Elicitationも本日よりPro/Max/Ultraプランで正式GA。 :link: <https://releasebot.io/updates/anthropic/claude|releasebot.io/updates/anthropic/claude> 3. _GitHub Copilot、8つのAIレビュアーによるマルチレビューシステムを発表_ └ GitHub CopilotのMaxティアが8つのAIコードレビューエージェントを並列実行し、個別の知見を統合してPRにフィードバック。内部検証では2モデル組み合わせで重大バグ検出率66.2%を達成（単一モデル最良比+5pt）。 :link: <https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/|helpnetsecurity.com/2026/12/01/github-ai-code-review-agents> 4. _AWS、エージェント型コーディング向けオープンウェイトモデル「Amazon Ergo」公開_ └ AWSがre:Invent 2026にて1.1兆パラメータ（アクティブ550億）のMoEモデル「Amazon Ergo」を発表。エージェント型マルチステップタスクに最適化され、オープンウェイトライセンスで12月1日より提供開始。 :link: <https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks|itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks> 5. _「AIコーディングが当たり前になった先の2027年」— BASEエンジニアブログ_ └ BASEの開発者ブログが2026年12月1日付で公開。AIエージェントを使った開発が開発現場の標準となった現在を振り返り、さらなる進化が予測される2027年の開発体験を考察する注目記事。 :link: <https://devblog.thebase.in/entry/2026/12/01/133912|devblog.thebase.in/entry/…/133912> *使用して送信されました* <@U0CJM55UBB8>",
+          "rawText": ":newspaper: _AI駆動開発 ニュース - 2026-12-01_\n\n1. _Claude Code セキュリティプラグインがGitHub PRスキャンに対応_\n└ AnthropicがClaude Codeのセキュリティプラグインを拡張し、GitHub Actionsと統合。PRを自動スキャンして脆弱なコードを検出・ブロックする機能がベータ提供開始。有料プラン・Claude API・クラウドプロバイダー向けに展開中。\n:link: <https://gbhackers.com/claude-code-security-plugin-scans-github-pull-requests/|gbhackers.com/claude-code-security-plugin-scans-github-pull-requests>\n2. _Claude Ship ベータ版リリース・/ship コマンドがClaude Codeに展開_\n└ AnthropicがClaude Shipをベータ版でリリース。/shipコマンドがClaude CodeとデスクトップアプリにロールアウトされGitHubのPRレビュー・修正・承認を自動化するフローを提供。Tasks・Elicitationも本日よりPro/Max/Ultraプランで正式GA。\n:link: <https://releasebot.io/updates/anthropic/claude|releasebot.io/updates/anthropic/claude>\n3. _GitHub Copilot、8つのAIレビュアーによるマルチレビューシステムを発表_\n└ GitHub CopilotのMaxティアが8つのAIコードレビューエージェントを並列実行し、個別の知見を統合してPRにフィードバック。内部検証では2モデル組み合わせで重大バグ検出率66.2%を達成（単一モデル最良比+5pt）。\n:link: <https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/|helpnetsecurity.com/2026/12/01/github-ai-code-review-agents>\n4. _AWS、エージェント型コーディング向けオープンウェイトモデル「Amazon Ergo」公開_\n└ AWSがre:Invent 2026にて1.1兆パラメータ（アクティブ550億）のMoEモデル「Amazon Ergo」を発表。エージェント型マルチステップタスクに最適化され、オープンウェイトライセンスで12月1日より提供開始。\n:link: <https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks|itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks>\n5. _「AIコーディングが当たり前になった先の2027年」— BASEエンジニアブログ_\n└ BASEの開発者ブログが2026年12月1日付で公開。AIエージェントを使った開発が開発現場の標準となった現在を振り返り、さらなる進化が予測される2027年の開発体験を考察する注目記事。\n:link: <https://devblog.thebase.in/entry/2026/12/01/133912|devblog.thebase.in/entry/…/133912> *使用して送信されました* <@U0CJM55UBB8>",
+          "messageTs": "1796166190.840599",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-01",
+          "timestamp": "2026-12-01T23:03:10.840Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 400,
+      "messageCount": 401,
       "firstDate": "2025-11-01",
-      "lastDate": "2026-11-30"
+      "lastDate": "2026-12-01"
     },
     {
       "id": "C0AARGDBC3V",

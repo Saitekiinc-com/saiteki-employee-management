@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-01T15:16:04.511Z",
+  "generatedAt": "2026-12-02T20:57:26.391Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -120013,6 +120013,75 @@
         }
       ],
       "searchText": "<@U09MGUVJ8BV> <@U09QZF7KT2P> ご心配頂きありがとうございます、 僕も20歳の頃からの持病になりますが、 やっぱり痛いのは痛いですねぇ 若い頃の無茶はするものだと言いますが、 個人的には絶対無茶はやらないほうが良いと過去の自分に言いたいですねぇ:joy:\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1796166190.840599",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1796166190.840599",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1796166190.840599",
+      "timestamp": "2026-12-01T23:03:10.840Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-12-01_ 1. _Claude Code セキュリティプラグインがGitHub PRスキャンに対応_ └ AnthropicがClaude Codeのセキュリティプラグインを拡張し、GitHub Actionsと統合。PRを自動スキャンして脆弱なコードを検出・ブロックする機能がベータ提供開始。有料プラン・Claude API・クラウドプロバイダー向けに展開中。 :link: <https://gbhackers.com/claude-code-security-plugin-scans-github-pull-requests/|gbhackers.com/claude-code-security-plugin-scans-github-pull-requests> 2. _Claude Ship ベータ版リリース・/ship コマンドがClaude Codeに展開_ └ AnthropicがClaude Shipをベータ版でリリース。/shipコマンドがClaude CodeとデスクトップアプリにロールアウトされG..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1796166190.840599",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-01_ 1. _Claude Code セキュリティプラグインがGitHub PRスキャンに対応_ └ AnthropicがClaude Codeのセキュリティプラグインを拡張し、GitHub Actionsと統合。PRを自動スキャンして脆弱なコードを検出・ブロックする機能がベータ提供開始。有料プラン・Claude API・クラウドプロバイダー向けに展開中。 :link: <https://gbhackers.com/claude-code-security-plugin-scans-github-pull-requests/|gbhackers.com/claude-code-security-plugin-scans-github-pull-requests> 2. _Claude Ship ベータ版リリース・/ship コマンドがClaude Codeに展開_ └ AnthropicがClaude Shipをベータ版でリリース。/shipコマンドがClaude CodeとデスクトップアプリにロールアウトされGitHubのPRレビュー・修正・承認を自動化するフローを提供。Tasks・Elicitationも本日よりPro/Max/Ultraプランで正式GA。 :link: <https://releasebot.io/updates/anthropic/claude|releasebot.io/updates/anthropic/claude> 3. _GitHub Copilot、8つのAIレビュアー...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1796166190.840599",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-01_ 1. _Claude Code セキュリティプラグインがGitHub PRスキャンに対応_ └ AnthropicがClaude Codeのセキュリティプラグインを拡張し、GitHub Actionsと統合。PRを自動スキャンして脆弱なコードを検出・ブロックする機能がベータ提供開始。有料プラン・Claude API・クラウドプロバイダー向けに展開中。 :link: <https://gbhackers.com/claude-code-security-plugin-scans-github-pull-requests/|gbhackers.com/claude-code-security-plugin-scans-github-pull-requests> 2. _Claude Ship ベータ版リリース・/ship コマンドがClaude Codeに展開_ └ AnthropicがClaude Shipをベータ版でリリース。/shipコマンドがClaude CodeとデスクトップアプリにロールアウトされGitHubのPRレビュー・修正・承認を自動化するフローを提供。Tasks・Elicitationも本日よりPro/Max/Ultraプランで正式GA。 :link: <https://releasebot.io/updates/anthropic/claude|releasebot.io/updates/anthropic/claude> 3. _GitHub Copilot、8つのAIレビュアーによるマルチレビューシステムを発表_ └ GitHub CopilotのMaxティアが8つのAIコードレビューエージェントを並列実行し、個別の知見を統合してPRにフィードバック。内部検証では2モデル組み合わせで重大バグ検出率66.2%を達成（単一モデル最良比+5pt）。 :link: <https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/|helpnetsecurity.com/2026/12/01/github-ai-code-review-agents> 4. _AWS、エージェント型コーディング向けオープンウェイトモデル「Amazon Ergo」公開_ └ AWSがre:Invent 2026にて1.1兆パラメータ（アクティブ550億）のMoEモデル「Amazon Ergo」を発表。エージェント型マルチステップタスクに最適化され、オープンウェイトライセンスで12月1日より提供開始。 :link: <https://www.itpro.com/artificial-intelligence/...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09Q46YA4ER:1796182190.111289",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:都筑蓮",
+      "personName": "都筑蓮",
+      "slackIds": [
+        "U0CM443S70W"
+      ],
+      "message": "message:primary:C09Q46YA4ER:1796182190.111289",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: 自己紹介",
+      "topicLabel": "自己紹介",
+      "messageTs": "1796182190.111289",
+      "timestamp": "2026-12-02T03:29:50.111Z",
+      "detailBullets": [
+        "はじめまして！ 2027年1月入社予定の都筑 蓮(つづき れん)と申します。 ◾︎出身 大阪府門真市 ◾︎経歴 前職では社内のファイルサーバーの棚卸しや、組織改変(部署の新設や統合など)が発生した際の対応支援を2年弱、 サーバーの運用監視業務を1年ほど経験してきました。 ◾︎趣味 今年のW杯をきっかけに、サッカーを見始めました！ 今はプレミアリーグを観てます！ ◾︎ひとこと これからインフラ関連の知識、経験を積んでいけたらと考えています。 よろしくお願いいたします！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09Q46YA4ER:1796182190.111289",
+          "text": "はじめまして！ 2027年1月入社予定の都筑 蓮(つづき れん)と申します。 ◾︎出身 大阪府門真市 ◾︎経歴 前職では社内のファイルサーバーの棚卸しや、組織改変(部署の新設や統合など)が発生した際の対応支援を2年弱、 サーバーの運用監視業務を1年ほど経験してきました。 ◾︎趣味 今年のW杯をきっかけに、サッカーを見始めました！ 今はプレミアリーグを観てます！ ◾︎ひとこと これからインフラ関連の知識、経験を積んでいけたらと考えています。 よろしくお願いいたします！",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "messageTs": "1796182190.111289",
+          "threadTs": null,
+          "authorName": "都筑蓮",
+          "permalink": null
+        }
+      ],
+      "searchText": "はじめまして！ 2027年1月入社予定の都筑 蓮(つづき れん)と申します。 ◾︎出身 大阪府門真市 ◾︎経歴 前職では社内のファイルサーバーの棚卸しや、組織改変(部署の新設や統合など)が発生した際の対応支援を2年弱、 サーバーの運用監視業務を1年ほど経験してきました。 ◾︎趣味 今年のW杯をきっかけに、サッカーを見始めました！ 今はプレミアリーグを観てます！ ◾︎ひとこと これからインフラ関連の知識、経験を積んでいけたらと考えています。 よろしくお願いいたします！\n自己紹介\nOther"
     }
   ]
 }
