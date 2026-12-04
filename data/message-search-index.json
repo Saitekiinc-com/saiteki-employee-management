@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-02T20:57:26.391Z",
+  "generatedAt": "2026-12-04T00:36:45.530Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -120082,6 +120082,110 @@
         }
       ],
       "searchText": "はじめまして！ 2027年1月入社予定の都筑 蓮(つづき れん)と申します。 ◾︎出身 大阪府門真市 ◾︎経歴 前職では社内のファイルサーバーの棚卸しや、組織改変(部署の新設や統合など)が発生した際の対応支援を2年弱、 サーバーの運用監視業務を1年ほど経験してきました。 ◾︎趣味 今年のW杯をきっかけに、サッカーを見始めました！ 今はプレミアリーグを観てます！ ◾︎ひとこと これからインフラ関連の知識、経験を積んでいけたらと考えています。 よろしくお願いいたします！\n自己紹介\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1796252680.682999",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1796252680.682999",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1796252680.682999",
+      "timestamp": "2026-12-02T23:04:40.682Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-12-02_ 1. _CursorがSpaceX買収後「Grok Build」に正式リブランド—12月7日から@Buildへの切り替えが必須に_ └ SpaceXが約6兆円でCursorを買収（8月完了）後、12月1日より「Grok Build」として正式移行を発表。デスクトップアプリ名が変わり、12/7以降はSlack・GitHub等での@Cursorタグを@Buildに切り替える必要あり。AnthropicやGoogleなどのサードパーティモデルは引き続きサポート継続。 :link: <https://gigazine.net/news/20261201-grok-build|gigazine.net/news/20261201-grok-build> 2. _Apple子会社Claris、FileMaker ProにClaude Codeなどエージェント統合を発表—2027年初頭にGA予定_ └ Claris（Apple子会社）がFileMaker ProへのAIコーディングエージェント対応を発表。Anthropi..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1796252680.682999",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-02_ 1. _CursorがSpaceX買収後「Grok Build」に正式リブランド—12月7日から@Buildへの切り替えが必須に_ └ SpaceXが約6兆円でCursorを買収（8月完了）後、12月1日より「Grok Build」として正式移行を発表。デスクトップアプリ名が変わり、12/7以降はSlack・GitHub等での@Cursorタグを@Buildに切り替える必要あり。AnthropicやGoogleなどのサードパーティモデルは引き続きサポート継続。 :link: <https://gigazine.net/news/20261201-grok-build|gigazine.net/news/20261201-grok-build> 2. _Apple子会社Claris、FileMaker ProにClaude Codeなどエージェント統合を発表—2027年初頭にGA予定_ └ Claris（Apple子会社）がFileMaker ProへのAIコーディングエージェント対応を発表。AnthropicのClaude Codeなどのエージェントを使ったアプリ開発が可能になる見込みで、一般提供は2027年初頭の予定。 :link: <https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro|9to5mac.com/2026/12/02/you-can-now-build...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1796252680.682999",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-02_ 1. _CursorがSpaceX買収後「Grok Build」に正式リブランド—12月7日から@Buildへの切り替えが必須に_ └ SpaceXが約6兆円でCursorを買収（8月完了）後、12月1日より「Grok Build」として正式移行を発表。デスクトップアプリ名が変わり、12/7以降はSlack・GitHub等での@Cursorタグを@Buildに切り替える必要あり。AnthropicやGoogleなどのサードパーティモデルは引き続きサポート継続。 :link: <https://gigazine.net/news/20261201-grok-build|gigazine.net/news/20261201-grok-build> 2. _Apple子会社Claris、FileMaker ProにClaude Codeなどエージェント統合を発表—2027年初頭にGA予定_ └ Claris（Apple子会社）がFileMaker ProへのAIコーディングエージェント対応を発表。AnthropicのClaude Codeなどのエージェントを使ったアプリ開発が可能になる見込みで、一般提供は2027年初頭の予定。 :link: <https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro|9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro> 3. _7割のエンジニアが「十分に理解していないAI生成コード」を承認している実態—AIレビュー追いつかず_ └ CodeRabbitが発表したプレスリリースによると、45%の組織がコードレビューを開発最大のボトルネックと回答。AIの大量コード生成に人によるレビューが追いつかず、理解不足のまま承認するケースが急増している実態が浮き彫りに。 :link: <https://prtimes.jp/main/html/rd/p/000000006.000194489.html|prtimes.jp/main/…/…> 4. _ANDPADが生成AIを使った開発の「詰まりポイント」を分析—スクラムのプロセスと役割に着目_ └ ANDPADエンジニアブログが、AI駆動開発における実践的な課題をスクラムのプロセス・役割の観点から整理して公開。AIコーディングが普及した現場でのチーム運用の変化と対処法を解説。 :link: <https://tech.andpad.co.jp/entry/2026/12/02...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09Q46YA4ER:1796276292.614299",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:野口貴盛",
+      "personName": "野口貴盛",
+      "slackIds": [
+        "U0CP0K0JWLS"
+      ],
+      "message": "message:primary:C09Q46YA4ER:1796276292.614299",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: 自己紹介",
+      "topicLabel": "自己紹介",
+      "messageTs": "1796276292.614299",
+      "timestamp": "2026-12-03T05:38:12.614Z",
+      "detailBullets": [
+        "はじめまして！ 2027年2月入社予定の野口 貴盛(のぐち たかしげ)と申します。 ◆出身 茨城県坂東市 ◆経歴 移動体通信関連の業務において、システムの運用保守および業務管理を6年ほど経験してまいりました。 自チーム内で使用する、AccessVBA・VBScriptを活用した業務改善ツールの設計・開発することに特に注力しておりました。 ◆趣味 旅行とキャンプが好きで、定期的に出かけます。 ゲームは主にPS5で遊んでいます。アクションRPGが特に好きです。 ◆ひとこと システム提案や業務効率化の手段を提供して、環境を改善する働きができるようになることを目標にしています。 そのために技術の知識と経験も積極的に積んでいきたいと思っております。 これからどうぞよろしくお願いいたします！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09Q46YA4ER:1796276292.614299",
+          "text": "はじめまして！ 2027年2月入社予定の野口 貴盛(のぐち たかしげ)と申します。 ◆出身 茨城県坂東市 ◆経歴 移動体通信関連の業務において、システムの運用保守および業務管理を6年ほど経験してまいりました。 自チーム内で使用する、AccessVBA・VBScriptを活用した業務改善ツールの設計・開発することに特に注力しておりました。 ◆趣味 旅行とキャンプが好きで、定期的に出かけます。 ゲームは主にPS5で遊んでいます。アクションRPGが特に好きです。 ◆ひとこと システム提案や業務効率化の手段を提供して、環境を改善する働きができるようになることを目標にしています。 そのために技術の知識と経験も積極的に積んでいきたいと思っております。 これからどうぞよろしくお願いいたします！",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "messageTs": "1796276292.614299",
+          "threadTs": null,
+          "authorName": "野口貴盛",
+          "permalink": null
+        }
+      ],
+      "searchText": "はじめまして！ 2027年2月入社予定の野口 貴盛(のぐち たかしげ)と申します。 ◆出身 茨城県坂東市 ◆経歴 移動体通信関連の業務において、システムの運用保守および業務管理を6年ほど経験してまいりました。 自チーム内で使用する、AccessVBA・VBScriptを活用した業務改善ツールの設計・開発することに特に注力しておりました。 ◆趣味 旅行とキャンプが好きで、定期的に出かけます。 ゲームは主にPS5で遊んでいます。アクションRPGが特に好きです。 ◆ひとこと システム提案や業務効率化の手段を提供して、環境を改善する働きができるようになることを目標にしています。 そのために技術の知識と経験も積極的に積んでいきたいと思っております。 これからどうぞよろしくお願いいたします！\n自己紹介\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1796339155.393689",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1796339155.393689",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1796339155.393689",
+      "timestamp": "2026-12-03T23:05:55.393Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-12-03_ 1. _GitHub Copilot、12月14日に6モデルを一斉廃止 — 管理者は今すぐポリシー確認を_ └ Claude Fable 5・Claude Haiku 4.5・Gemini 3.8 Flash・Gemini 4 Argon・Grok 4.6・Kimi K3 の6モデルが12/14にすべてのCopilot機能で廃止。各モデルには推奨代替モデルがあるが、Kimi K3の後継は未発表。企業・組織管理者は期日前にモデルポリシーの見直しが必須。 :link: <https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december|github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december> 2. _AWS re:Inve..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1796339155.393689",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-03_ 1. _GitHub Copilot、12月14日に6モデルを一斉廃止 — 管理者は今すぐポリシー確認を_ └ Claude Fable 5・Claude Haiku 4.5・Gemini 3.8 Flash・Gemini 4 Argon・Grok 4.6・Kimi K3 の6モデルが12/14にすべてのCopilot機能で廃止。各モデルには推奨代替モデルがあるが、Kimi K3の後継は未発表。企業・組織管理者は期日前にモデルポリシーの見直しが必須。 :link: <https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december|github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december> 2. _AWS re:Invent 2026: チーム共有AIエージェント「Shared Kiro Crew」発表_ └ AWS Kiro のエージェントワークスペースが個人から チームへ拡張。共有メモリ・スキル・スケジュールを持つクルーを複数の開発者で共有でき、あるメンバーの修正がチーム全体のスキルとして蓄積される。専用の ID・権限・推論バジェットも付与。 :link: <https://aws.amazon.com/jp...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1796339155.393689",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-03_ 1. _GitHub Copilot、12月14日に6モデルを一斉廃止 — 管理者は今すぐポリシー確認を_ └ Claude Fable 5・Claude Haiku 4.5・Gemini 3.8 Flash・Gemini 4 Argon・Grok 4.6・Kimi K3 の6モデルが12/14にすべてのCopilot機能で廃止。各モデルには推奨代替モデルがあるが、Kimi K3の後継は未発表。企業・組織管理者は期日前にモデルポリシーの見直しが必須。 :link: <https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december|github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december> 2. _AWS re:Invent 2026: チーム共有AIエージェント「Shared Kiro Crew」発表_ └ AWS Kiro のエージェントワークスペースが個人から チームへ拡張。共有メモリ・スキル・スケジュールを持つクルーを複数の開発者で共有でき、あるメンバーの修正がチーム全体のスキルとして蓄積される。専用の ID・権限・推論バジェットも付与。 :link: <https://aws.amazon.com/jp/blogs/news/introducing-kiro-crew/|aws.amazon.com/jp/blogs/news/introducing-kiro-crew> 3. _IDC調査: Claude Code導入でSDLC全体の作業時間が平均46.7%削減_ └ Anthropicスポンサード・IDC調査で、Claude Codeを導入した組織ではコーディングだけでなく要件定義・テスト・レビューを含むSDLC全工程にわたり平均46.7%の時間削減効果が確認された。コード生成から開発プロセス全体への価値拡大を裏付けるデータ。 :link: <https://blockchain.news/news/idc-study-claude-code-business-impact|blockchain.news/news/idc-study-claude-code-business-impact> 4. _GitHub Copilot MAI-Code-1.1-Flash が12月18日廃止 — MAI Code 2 Flashへ移行_ └ MAI Code 2 Flashのリリースに...\nai駆動開発ネタ\n経営"
     }
   ]
 }

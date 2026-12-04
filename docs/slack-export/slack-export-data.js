@@ -1,8 +1,8 @@
 window.SLACK_EXPORT_DATA = {
   "exportName": "data/slack-messages.jsonl",
-  "generatedAt": "2026-12-02T20:57:26.729Z",
+  "generatedAt": "2026-12-04T00:36:45.879Z",
   "channelCount": 15,
-  "totalMessages": 3750,
+  "totalMessages": 3753,
   "channels": [
     {
       "id": "C09N28KTKL1",
@@ -49851,11 +49851,31 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09Q46YA4ER:1796276292.614299",
+          "workspace": "primary",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "user": "U0CP0K0JWLS",
+          "userName": "野口貴盛",
+          "userRealName": "野口貴盛",
+          "text": "はじめまして！ 2027年2月入社予定の野口 貴盛(のぐち たかしげ)と申します。 ◆出身 茨城県坂東市 ◆経歴 移動体通信関連の業務において、システムの運用保守および業務管理を6年ほど経験してまいりました。 自チーム内で使用する、AccessVBA・VBScriptを活用した業務改善ツールの設計・開発することに特に注力しておりました。 ◆趣味 旅行とキャンプが好きで、定期的に出かけます。 ゲームは主にPS5で遊んでいます。アクションRPGが特に好きです。 ◆ひとこと システム提案や業務効率化の手段を提供して、環境を改善する働きができるようになることを目標にしています。 そのために技術の知識と経験も積極的に積んでいきたいと思っております。 これからどうぞよろしくお願いいたします！",
+          "rawText": "はじめまして！\n2027年2月入社予定の野口 貴盛(のぐち たかしげ)と申します。\n\n◆出身\n茨城県坂東市\n\n◆経歴\n移動体通信関連の業務において、システムの運用保守および業務管理を6年ほど経験してまいりました。\n自チーム内で使用する、AccessVBA・VBScriptを活用した業務改善ツールの設計・開発することに特に注力しておりました。\n\n◆趣味\n旅行とキャンプが好きで、定期的に出かけます。\nゲームは主にPS5で遊んでいます。アクションRPGが特に好きです。\n\n◆ひとこと\nシステム提案や業務効率化の手段を提供して、環境を改善する働きができるようになることを目標にしています。\nそのために技術の知識と経験も積極的に積んでいきたいと思っております。\nこれからどうぞよろしくお願いいたします！",
+          "messageTs": "1796276292.614299",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-03",
+          "timestamp": "2026-12-03T05:38:12.614Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 540,
+      "messageCount": 541,
       "firstDate": "2025-11-02",
-      "lastDate": "2026-12-02"
+      "lastDate": "2026-12-03"
     },
     {
       "id": "C09MKT8QKAR",
@@ -67873,11 +67893,51 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09QXV3F8G0:1796252680.682999",
+          "workspace": "primary",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-02_ 1. _CursorがSpaceX買収後「Grok Build」に正式リブランド—12月7日から@Buildへの切り替えが必須に_ └ SpaceXが約6兆円でCursorを買収（8月完了）後、12月1日より「Grok Build」として正式移行を発表。デスクトップアプリ名が変わり、12/7以降はSlack・GitHub等での@Cursorタグを@Buildに切り替える必要あり。AnthropicやGoogleなどのサードパーティモデルは引き続きサポート継続。 :link: <https://gigazine.net/news/20261201-grok-build|gigazine.net/news/20261201-grok-build> 2. _Apple子会社Claris、FileMaker ProにClaude Codeなどエージェント統合を発表—2027年初頭にGA予定_ └ Claris（Apple子会社）がFileMaker ProへのAIコーディングエージェント対応を発表。AnthropicのClaude Codeなどのエージェントを使ったアプリ開発が可能になる見込みで、一般提供は2027年初頭の予定。 :link: <https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro|9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro> 3. _7割のエンジニアが「十分に理解していないAI生成コード」を承認している実態—AIレビュー追いつかず_ └ CodeRabbitが発表したプレスリリースによると、45%の組織がコードレビューを開発最大のボトルネックと回答。AIの大量コード生成に人によるレビューが追いつかず、理解不足のまま承認するケースが急増している実態が浮き彫りに。 :link: <https://prtimes.jp/main/html/rd/p/000000006.000194489.html|prtimes.jp/main/…/…> 4. _ANDPADが生成AIを使った開発の「詰まりポイント」を分析—スクラムのプロセスと役割に着目_ └ ANDPADエンジニアブログが、AI駆動開発における実践的な課題をスクラムのプロセス・役割の観点から整理して公開。AIコーディングが普及した現場でのチーム運用の変化と対処法を解説。 :link: <https://tech.andpad.co.jp/entry/2026/12/02/100000|tech.andpad.co.jp/entry/…/100000> 5. _Handoff: Claude Codeがコンテキスト圧縮前に自動でメモを生成するOSSツール_ └ 長時間のClaude Codeセッションで発生するコンテキスト損失問題に対応するOSS「Handoff」が登場。コンテキスト圧縮（コンパクション）前にClaudeが自分でプリコンパクションメモを書き出すことで、長期セッションの文脈維持を実現する。 :link: <https://emergent.sh/news/handoff-lets-claude-code-write-own-pre|emergent.sh/news/handoff-lets-claude-code-write-own-pre> *使用して送信されました* <@U0CJM55UBB8>",
+          "rawText": ":newspaper: _AI駆動開発 ニュース - 2026-12-02_\n\n1. _CursorがSpaceX買収後「Grok Build」に正式リブランド—12月7日から@Buildへの切り替えが必須に_\n└ SpaceXが約6兆円でCursorを買収（8月完了）後、12月1日より「Grok Build」として正式移行を発表。デスクトップアプリ名が変わり、12/7以降はSlack・GitHub等での@Cursorタグを@Buildに切り替える必要あり。AnthropicやGoogleなどのサードパーティモデルは引き続きサポート継続。\n:link: <https://gigazine.net/news/20261201-grok-build|gigazine.net/news/20261201-grok-build>\n2. _Apple子会社Claris、FileMaker ProにClaude Codeなどエージェント統合を発表—2027年初頭にGA予定_\n└ Claris（Apple子会社）がFileMaker ProへのAIコーディングエージェント対応を発表。AnthropicのClaude Codeなどのエージェントを使ったアプリ開発が可能になる見込みで、一般提供は2027年初頭の予定。\n:link: <https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro|9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro>\n3. _7割のエンジニアが「十分に理解していないAI生成コード」を承認している実態—AIレビュー追いつかず_\n└ CodeRabbitが発表したプレスリリースによると、45%の組織がコードレビューを開発最大のボトルネックと回答。AIの大量コード生成に人によるレビューが追いつかず、理解不足のまま承認するケースが急増している実態が浮き彫りに。\n:link: <https://prtimes.jp/main/html/rd/p/000000006.000194489.html|prtimes.jp/main/…/…>\n4. _ANDPADが生成AIを使った開発の「詰まりポイント」を分析—スクラムのプロセスと役割に着目_\n└ ANDPADエンジニアブログが、AI駆動開発における実践的な課題をスクラムのプロセス・役割の観点から整理して公開。AIコーディングが普及した現場でのチーム運用の変化と対処法を解説。\n:link: <https://tech.andpad.co.jp/entry/2026/12/02/100000|tech.andpad.co.jp/entry/…/100000>\n5. _Handoff: Claude Codeがコンテキスト圧縮前に自動でメモを生成するOSSツール_\n└ 長時間のClaude Codeセッションで発生するコンテキスト損失問題に対応するOSS「Handoff」が登場。コンテキスト圧縮（コンパクション）前にClaudeが自分でプリコンパクションメモを書き出すことで、長期セッションの文脈維持を実現する。\n:link: <https://emergent.sh/news/handoff-lets-claude-code-write-own-pre|emergent.sh/news/handoff-lets-claude-code-write-own-pre> *使用して送信されました* <@U0CJM55UBB8>",
+          "messageTs": "1796252680.682999",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-02",
+          "timestamp": "2026-12-02T23:04:40.682Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
+        },
+        {
+          "id": "primary:C09QXV3F8G0:1796339155.393689",
+          "workspace": "primary",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-03_ 1. _GitHub Copilot、12月14日に6モデルを一斉廃止 — 管理者は今すぐポリシー確認を_ └ Claude Fable 5・Claude Haiku 4.5・Gemini 3.8 Flash・Gemini 4 Argon・Grok 4.6・Kimi K3 の6モデルが12/14にすべてのCopilot機能で廃止。各モデルには推奨代替モデルがあるが、Kimi K3の後継は未発表。企業・組織管理者は期日前にモデルポリシーの見直しが必須。 :link: <https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december|github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december> 2. _AWS re:Invent 2026: チーム共有AIエージェント「Shared Kiro Crew」発表_ └ AWS Kiro のエージェントワークスペースが個人から チームへ拡張。共有メモリ・スキル・スケジュールを持つクルーを複数の開発者で共有でき、あるメンバーの修正がチーム全体のスキルとして蓄積される。専用の ID・権限・推論バジェットも付与。 :link: <https://aws.amazon.com/jp/blogs/news/introducing-kiro-crew/|aws.amazon.com/jp/blogs/news/introducing-kiro-crew> 3. _IDC調査: Claude Code導入でSDLC全体の作業時間が平均46.7%削減_ └ Anthropicスポンサード・IDC調査で、Claude Codeを導入した組織ではコーディングだけでなく要件定義・テスト・レビューを含むSDLC全工程にわたり平均46.7%の時間削減効果が確認された。コード生成から開発プロセス全体への価値拡大を裏付けるデータ。 :link: <https://blockchain.news/news/idc-study-claude-code-business-impact|blockchain.news/news/idc-study-claude-code-business-impact> 4. _GitHub Copilot MAI-Code-1.1-Flash が12月18日廃止 — MAI Code 2 Flashへ移行_ └ MAI Code 2 Flashのリリースに伴い、MAI-Code-1.1-Flashが12/18にCopilot全機能で廃止。MAI Code 2 Flashは大幅な性能向上が見込まれるが、Enterpriseの管理者はモデルポリシーで代替モデルを手動で有効化しないと自動切り替えが行われない点に注意。 :link: <https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december|github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december> *使用して送信されました* <@U0CJM55UBB8>",
+          "rawText": ":newspaper: _AI駆動開発 ニュース - 2026-12-03_\n\n1. _GitHub Copilot、12月14日に6モデルを一斉廃止 — 管理者は今すぐポリシー確認を_\n└ Claude Fable 5・Claude Haiku 4.5・Gemini 3.8 Flash・Gemini 4 Argon・Grok 4.6・Kimi K3 の6モデルが12/14にすべてのCopilot機能で廃止。各モデルには推奨代替モデルがあるが、Kimi K3の後継は未発表。企業・組織管理者は期日前にモデルポリシーの見直しが必須。\n:link: <https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december|github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december>\n2. _AWS re:Invent 2026: チーム共有AIエージェント「Shared Kiro Crew」発表_\n└ AWS Kiro のエージェントワークスペースが個人から チームへ拡張。共有メモリ・スキル・スケジュールを持つクルーを複数の開発者で共有でき、あるメンバーの修正がチーム全体のスキルとして蓄積される。専用の ID・権限・推論バジェットも付与。\n:link: <https://aws.amazon.com/jp/blogs/news/introducing-kiro-crew/|aws.amazon.com/jp/blogs/news/introducing-kiro-crew>\n3. _IDC調査: Claude Code導入でSDLC全体の作業時間が平均46.7%削減_\n└ Anthropicスポンサード・IDC調査で、Claude Codeを導入した組織ではコーディングだけでなく要件定義・テスト・レビューを含むSDLC全工程にわたり平均46.7%の時間削減効果が確認された。コード生成から開発プロセス全体への価値拡大を裏付けるデータ。\n:link: <https://blockchain.news/news/idc-study-claude-code-business-impact|blockchain.news/news/idc-study-claude-code-business-impact>\n4. _GitHub Copilot MAI-Code-1.1-Flash が12月18日廃止 — MAI Code 2 Flashへ移行_\n└ MAI Code 2 Flashのリリースに伴い、MAI-Code-1.1-Flashが12/18にCopilot全機能で廃止。MAI Code 2 Flashは大幅な性能向上が見込まれるが、Enterpriseの管理者はモデルポリシーで代替モデルを手動で有効化しないと自動切り替えが行われない点に注意。\n:link: <https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december|github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december> *使用して送信されました* <@U0CJM55UBB8>",
+          "messageTs": "1796339155.393689",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-03",
+          "timestamp": "2026-12-03T23:05:55.393Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 401,
+      "messageCount": 403,
       "firstDate": "2025-11-01",
-      "lastDate": "2026-12-01"
+      "lastDate": "2026-12-03"
     },
     {
       "id": "C0AARGDBC3V",
