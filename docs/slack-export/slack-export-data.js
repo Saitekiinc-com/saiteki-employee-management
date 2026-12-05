@@ -1,8 +1,8 @@
 window.SLACK_EXPORT_DATA = {
   "exportName": "data/slack-messages.jsonl",
-  "generatedAt": "2026-12-04T00:36:45.879Z",
+  "generatedAt": "2026-12-05T06:57:40.089Z",
   "channelCount": 15,
-  "totalMessages": 3753,
+  "totalMessages": 3757,
   "channels": [
     {
       "id": "C09N28KTKL1",
@@ -49871,11 +49871,31 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09Q46YA4ER:1796374753.550649",
+          "workspace": "primary",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "user": "U0CMR6GBW85",
+          "userName": "高田瑠恩",
+          "userRealName": "高田瑠恩",
+          "text": "はじめまして！ 2027年2月入社予定の髙田 瑠恩(たかだ るおん)と申します。 :black_small_square:出身 栃木県下都賀郡壬生町 :black_small_square:経歴 前職では金融機関向けシステムのセキュリティ運用業務を1年半、クラウド運用を半年ほど担当しておりました。 :black_small_square:趣味 ゲームが好きで、ドラクエなどのRPGをやることが多いです！ たまにフットサルもしてます！ :black_small_square:ひとこと これまでの経験を活かして、積極的に技術と経験を積んで貢献していきたいと思っております。 これからどうぞよろしくお願いいたします！",
+          "rawText": "はじめまして！\n2027年2月入社予定の髙田 瑠恩(たかだ るおん)と申します。\n\n:black_small_square:出身\n栃木県下都賀郡壬生町\n\n:black_small_square:経歴\n前職では金融機関向けシステムのセキュリティ運用業務を1年半、クラウド運用を半年ほど担当しておりました。\n\n:black_small_square:趣味\nゲームが好きで、ドラクエなどのRPGをやることが多いです！\nたまにフットサルもしてます！\n\n:black_small_square:ひとこと\nこれまでの経験を活かして、積極的に技術と経験を積んで貢献していきたいと思っております。\nこれからどうぞよろしくお願いいたします！",
+          "messageTs": "1796374753.550649",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-04",
+          "timestamp": "2026-12-04T08:59:13.550Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 541,
+      "messageCount": 542,
       "firstDate": "2025-11-02",
-      "lastDate": "2026-12-03"
+      "lastDate": "2026-12-04"
     },
     {
       "id": "C09MKT8QKAR",
@@ -59862,11 +59882,51 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09MKT8QKAR:1796349958.602129",
+          "workspace": "primary",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": "<!channel> :robot_face: _11月のAIニュースレポートが届きました！_ AI顧問をお願いしている、株式会社Uravation・佐藤傑さんより、11月の最新AI動向をまとめたレポートを共有いただきました！ 今回も、日々の仕事や今後のキャリアに役立つ情報が満載です ！ たとえば…… • Claude・GPTの最新モデルと料金の変化 • AIが書くコードは約70％に • フリーランスのAI案件は1年で2.5倍、全体の16.1％へ • 国内大手企業の46.7％がAI駆動開発を検討中 • 人月型の見積もりは、AI時代にどう変わるのか • 客先のコードや情報をAIに渡す際の新しいルール ……など、エンジニアはもちろん、営業・採用・管理部門にも参考になる内容がまとまっています！ 時間がない方は、83ページ以降の「Saiteki向けの推奨アクション」から見るのがおすすめです ！ :warning: _開発メンバーに確認してほしいこと_ • Cursor関連の鍵交換のお知らせが届いていないか • 開発機・CIに `agent-framework 1.26.1／1.26.2` が入っていないか • 12月11日に停止する `gpt-5`・`o3` 系のモデル名がリポジトリに残っていないか • 12月7日から、Slack・GitHub上の `@Cursor` は `@Build` に変更 :point_right: _資料はこちら_ <https://drive.google.com/file/d/1BJabmcqqbb1LtljysOWteh9bMiw1rJ3b/view|2026年11月 AIニュースレポート> AIの進化はかなり速いですが、Saitekiとしては「知っている」だけでなく、日々の仕事やお客様への提案にどう活かすかが大事です。 124ページありますが、全部読む必要はありません！ ぜひ自分の仕事に関係しそうなところだけでも、気軽にのぞいてみてください :rocket: 気になったニュースや、「これ業務で使えそう！」というアイデアがあれば、ぜひこのチャンネルで共有してください！",
+          "rawText": "<!channel>\n:robot_face: _11月のAIニュースレポートが届きました！_\n\nAI顧問をお願いしている、株式会社Uravation・佐藤傑さんより、11月の最新AI動向をまとめたレポートを共有いただきました！\n今回も、日々の仕事や今後のキャリアに役立つ情報が満載です ！\n\nたとえば……\n• Claude・GPTの最新モデルと料金の変化\n• AIが書くコードは約70％に\n• フリーランスのAI案件は1年で2.5倍、全体の16.1％へ\n• 国内大手企業の46.7％がAI駆動開発を検討中\n• 人月型の見積もりは、AI時代にどう変わるのか\n• 客先のコードや情報をAIに渡す際の新しいルール\n……など、エンジニアはもちろん、営業・採用・管理部門にも参考になる内容がまとまっています！\n時間がない方は、83ページ以降の「Saiteki向けの推奨アクション」から見るのがおすすめです ！\n\n:warning: _開発メンバーに確認してほしいこと_\n• Cursor関連の鍵交換のお知らせが届いていないか\n• 開発機・CIに `agent-framework 1.26.1／1.26.2` が入っていないか\n• 12月11日に停止する `gpt-5`・`o3` 系のモデル名がリポジトリに残っていないか\n• 12月7日から、Slack・GitHub上の `@Cursor` は `@Build` に変更\n:point_right: _資料はこちら_\n<https://drive.google.com/file/d/1BJabmcqqbb1LtljysOWteh9bMiw1rJ3b/view|2026年11月 AIニュースレポート>\n\nAIの進化はかなり速いですが、Saitekiとしては「知っている」だけでなく、日々の仕事やお客様への提案にどう活かすかが大事です。\n\n124ページありますが、全部読む必要はありません！\nぜひ自分の仕事に関係しそうなところだけでも、気軽にのぞいてみてください :rocket:\n気になったニュースや、「これ業務で使えそう！」というアイデアがあれば、ぜひこのチャンネルで共有してください！",
+          "messageTs": "1796349958.602129",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-04",
+          "timestamp": "2026-12-04T02:05:58.602Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
+        },
+        {
+          "id": "primary:C09MKT8QKAR:1796373312.749699",
+          "workspace": "primary",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "user": "U0BTGADS75L",
+          "userName": "中臣真由子",
+          "userRealName": "中臣真由子",
+          "text": "<!channel> お疲れさまです。総務の中臣です。 月次提出物の提出期限に関するアンケートへのご協力をお願いいたします。 現在、下記の提出期限を「第3営業日まで」としていますが、 社員数の増加に伴う管理負荷の軽減と、 勤怠確認・請求処理の効率化を目的として、「第1営業日まで」への変更を検討しています。 【対象の提出物】 ・自社勤務表 ・有給申請 ・交通費申請 ・客先勤務表 実際に対応可能かどうか、条件や懸念点も含めて率直なご意見をお聞かせください。 回答は匿名で、1分程度で完了します。 ▼アンケートはこちら <https://docs.google.com/forms/d/e/1FAIpQLSfmTXSuMGpqtsdUXEaiUvI3P9xwroW25w-iqsVRXw539cZ_4w/viewform|docs.google.com/forms/…/viewform> お忙しいところ恐れ入りますが、ご協力よろしくお願いいたします。",
+          "rawText": "<!channel>\nお疲れさまです。総務の中臣です。\n月次提出物の提出期限に関するアンケートへのご協力をお願いいたします。\n\n現在、下記の提出期限を「第3営業日まで」としていますが、\n社員数の増加に伴う管理負荷の軽減と、\n勤怠確認・請求処理の効率化を目的として、「第1営業日まで」への変更を検討しています。\n\n【対象の提出物】\n・自社勤務表\n・有給申請\n・交通費申請\n・客先勤務表\n\n実際に対応可能かどうか、条件や懸念点も含めて率直なご意見をお聞かせください。\n回答は匿名で、1分程度で完了します。\n\n▼アンケートはこちら\n<https://docs.google.com/forms/d/e/1FAIpQLSfmTXSuMGpqtsdUXEaiUvI3P9xwroW25w-iqsVRXw539cZ_4w/viewform|docs.google.com/forms/…/viewform>\n\nお忙しいところ恐れ入りますが、ご協力よろしくお願いいたします。",
+          "messageTs": "1796373312.749699",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-04",
+          "timestamp": "2026-12-04T08:35:12.749Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 499,
+      "messageCount": 501,
       "firstDate": "2025-10-21",
-      "lastDate": "2026-11-29"
+      "lastDate": "2026-12-04"
     },
     {
       "id": "C09QXV3F8G0",
@@ -67933,11 +67993,31 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09QXV3F8G0:1796425389.570799",
+          "workspace": "primary",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-04_ 1. _Claude Code v2.1.337 リリース - 自動圧縮を400Kトークンに短縮・VS Code UIを刷新_ └ Claude Codeの最新版v2.1.337が本日リリース。長い会話の自動圧縮（auto-compact）の閾値が400Kトークンに引き下げられ、より早く文脈が整理されるように変更。VS Code拡張のUIもリニューアルされ、/code-reviewコマンドにREVIEW.md対応が追加された。 :link: <https://www.vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04/?lang=en|vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04?lang=en> 2. _Claude Code に harness-audit コマンド追加 - エージェント設定の問題を自動検出_ └ Claude Codeに新コマンド「harness-audit」が追加。AIエージェントのハーネス設定（settings.json等）を解析し、古いパターンや推奨されない設定を検出してdiff形式で修正を提案する。プロジェクトのコードそのものには手を加えない設計で、設定のメンテナンスを自動化できる。 :link: <https://gotburnout.io/en/news/claude-code-adds-harness-audit-command-for-ai-agent-4559|gotburnout.io/en/news/claude-code-adds-harness-audit-command-for-ai-agent-4559> 3. _Karpathy氏、Claude Codeを7時間連続実行 - 45,000行のコードを自動生成_ └ AI研究者のAndrej Karpathy氏がClaude Codeを7時間にわたって自律実行させ、45,000行のコードを生成した事例が話題に。地図アプリの開発タスクで、一部の州の処理をスキップするなど完璧ではないものの、AIエージェントの長時間・大規模な自律開発の可能性を示す事例として注目されている。 :link: <https://thenewstack.io/karpathy-claude-code-map/|thenewstack.io/karpathy-claude-code-map> 4. _GitHub Copilotが17の新コネクタ（GitHub検証済みMCP）を追加_ └ 12月3日、GitHub CopilotがGitHub検証済みMCPサーバーとして17の新コネクタを追加。Jira・Datadog・PagerDutyなど主要なDevOpsツールと連携でき、エージェント型ワークフローの中で外部サービスのデータをシームレスに参照・操作できるようになる。 :link: <https://appdevelopermagazine.com/github-copilot-adds-new-connectors/|appdevelopermagazine.com/github-copilot-adds-new-connectors> *使用して送信されました* <@U0CJM55UBB8>",
+          "rawText": ":newspaper: _AI駆動開発 ニュース - 2026-12-04_\n\n1. _Claude Code v2.1.337 リリース - 自動圧縮を400Kトークンに短縮・VS Code UIを刷新_\n└ Claude Codeの最新版v2.1.337が本日リリース。長い会話の自動圧縮（auto-compact）の閾値が400Kトークンに引き下げられ、より早く文脈が整理されるように変更。VS Code拡張のUIもリニューアルされ、/code-reviewコマンドにREVIEW.md対応が追加された。\n:link: <https://www.vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04/?lang=en|vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04?lang=en>\n2. _Claude Code に harness-audit コマンド追加 - エージェント設定の問題を自動検出_\n└ Claude Codeに新コマンド「harness-audit」が追加。AIエージェントのハーネス設定（settings.json等）を解析し、古いパターンや推奨されない設定を検出してdiff形式で修正を提案する。プロジェクトのコードそのものには手を加えない設計で、設定のメンテナンスを自動化できる。\n:link: <https://gotburnout.io/en/news/claude-code-adds-harness-audit-command-for-ai-agent-4559|gotburnout.io/en/news/claude-code-adds-harness-audit-command-for-ai-agent-4559>\n3. _Karpathy氏、Claude Codeを7時間連続実行 - 45,000行のコードを自動生成_\n└ AI研究者のAndrej Karpathy氏がClaude Codeを7時間にわたって自律実行させ、45,000行のコードを生成した事例が話題に。地図アプリの開発タスクで、一部の州の処理をスキップするなど完璧ではないものの、AIエージェントの長時間・大規模な自律開発の可能性を示す事例として注目されている。\n:link: <https://thenewstack.io/karpathy-claude-code-map/|thenewstack.io/karpathy-claude-code-map>\n4. _GitHub Copilotが17の新コネクタ（GitHub検証済みMCP）を追加_\n└ 12月3日、GitHub CopilotがGitHub検証済みMCPサーバーとして17の新コネクタを追加。Jira・Datadog・PagerDutyなど主要なDevOpsツールと連携でき、エージェント型ワークフローの中で外部サービスのデータをシームレスに参照・操作できるようになる。\n:link: <https://appdevelopermagazine.com/github-copilot-adds-new-connectors/|appdevelopermagazine.com/github-copilot-adds-new-connectors> *使用して送信されました* <@U0CJM55UBB8>",
+          "messageTs": "1796425389.570799",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-04",
+          "timestamp": "2026-12-04T23:03:09.570Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 403,
+      "messageCount": 404,
       "firstDate": "2025-11-01",
-      "lastDate": "2026-12-03"
+      "lastDate": "2026-12-04"
     },
     {
       "id": "C0AARGDBC3V",

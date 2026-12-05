@@ -3530,5 +3530,20 @@
     "values_and_motivators": null,
     "current_state": null,
     "slack_id": "U0CP0K0JWLS"
+  },
+  {
+    "name": "高田瑠恩",
+    "job": "Other",
+    "isActive": true,
+    "createdAt": "2026-12-05T06:57:39.492Z",
+    "updatedAt": "2026-12-05T06:57:39.492Z",
+    "last_updated": "2026-12-05T06:57:39.492Z",
+    "overall_summary": "",
+    "personality_traits": null,
+    "work_styles_and_strengths": null,
+    "communication_patterns": null,
+    "values_and_motivators": null,
+    "current_state": null,
+    "slack_id": "U0CMR6GBW85"
   }
 ]

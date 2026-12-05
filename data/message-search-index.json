@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-04T00:36:45.530Z",
+  "generatedAt": "2026-12-05T06:57:39.768Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -120186,6 +120186,144 @@
         }
       ],
       "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-03_ 1. _GitHub Copilot、12月14日に6モデルを一斉廃止 — 管理者は今すぐポリシー確認を_ └ Claude Fable 5・Claude Haiku 4.5・Gemini 3.8 Flash・Gemini 4 Argon・Grok 4.6・Kimi K3 の6モデルが12/14にすべてのCopilot機能で廃止。各モデルには推奨代替モデルがあるが、Kimi K3の後継は未発表。企業・組織管理者は期日前にモデルポリシーの見直しが必須。 :link: <https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december|github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december> 2. _AWS re:Invent 2026: チーム共有AIエージェント「Shared Kiro Crew」発表_ └ AWS Kiro のエージェントワークスペースが個人から チームへ拡張。共有メモリ・スキル・スケジュールを持つクルーを複数の開発者で共有でき、あるメンバーの修正がチーム全体のスキルとして蓄積される。専用の ID・権限・推論バジェットも付与。 :link: <https://aws.amazon.com/jp/blogs/news/introducing-kiro-crew/|aws.amazon.com/jp/blogs/news/introducing-kiro-crew> 3. _IDC調査: Claude Code導入でSDLC全体の作業時間が平均46.7%削減_ └ Anthropicスポンサード・IDC調査で、Claude Codeを導入した組織ではコーディングだけでなく要件定義・テスト・レビューを含むSDLC全工程にわたり平均46.7%の時間削減効果が確認された。コード生成から開発プロセス全体への価値拡大を裏付けるデータ。 :link: <https://blockchain.news/news/idc-study-claude-code-business-impact|blockchain.news/news/idc-study-claude-code-business-impact> 4. _GitHub Copilot MAI-Code-1.1-Flash が12月18日廃止 — MAI Code 2 Flashへ移行_ └ MAI Code 2 Flashのリリースに...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1796349958.602129",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1796349958.602129",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1796349958.602129",
+      "timestamp": "2026-12-04T02:05:58.602Z",
+      "detailBullets": [
+        "<!channel> :robot_face: _11月のAIニュースレポートが届きました！_ AI顧問をお願いしている、株式会社Uravation・佐藤傑さんより、11月の最新AI動向をまとめたレポートを共有いただきました！ 今回も、日々の仕事や今後のキャリアに役立つ情報が満載です ！ たとえば…… • Claude・GPTの最新モデルと料金の変化 • AIが書くコードは約70％に • フリーランスのAI案件は1年で2.5倍、全体の16.1％へ • 国内大手企業の46.7％がAI駆動開発を検討中 • 人月型の見積もりは、AI時代にどう変わるのか • 客先のコードや情報をAIに渡す際の新しいルール ……など、エンジニアはもちろん、営業・採用・管理部門にも参考になる内容がまとまっています！ 時間がない方は、83ページ以降の「Saiteki向けの推奨アクション」から見るのがおすすめです ！ :warning: _開発メンバーに確認してほしいこと_ • Cursor関連の鍵交換のお知らせが届いていないか • 開発機・CIに `agent-framework 1.26.1／1.26.2` が..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1796349958.602129",
+          "text": "<!channel> :robot_face: _11月のAIニュースレポートが届きました！_ AI顧問をお願いしている、株式会社Uravation・佐藤傑さんより、11月の最新AI動向をまとめたレポートを共有いただきました！ 今回も、日々の仕事や今後のキャリアに役立つ情報が満載です ！ たとえば…… • Claude・GPTの最新モデルと料金の変化 • AIが書くコードは約70％に • フリーランスのAI案件は1年で2.5倍、全体の16.1％へ • 国内大手企業の46.7％がAI駆動開発を検討中 • 人月型の見積もりは、AI時代にどう変わるのか • 客先のコードや情報をAIに渡す際の新しいルール ……など、エンジニアはもちろん、営業・採用・管理部門にも参考になる内容がまとまっています！ 時間がない方は、83ページ以降の「Saiteki向けの推奨アクション」から見るのがおすすめです ！ :warning: _開発メンバーに確認してほしいこと_ • Cursor関連の鍵交換のお知らせが届いていないか • 開発機・CIに `agent-framework 1.26.1／1.26.2` が入っていないか • 12月11日に停止する `gpt-5`・`o3` 系のモデル名がリポジトリに残っていないか • 12月7日から、Slack・GitHub上の `@Cursor` は `@Build` に変更 :point_right: _資料はこちら_ <https://drive.google.com/file/d/1BJabmcqqbb1LtljysOWteh9bMiw1rJ3b/view...",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1796349958.602129",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<!channel> :robot_face: _11月のAIニュースレポートが届きました！_ AI顧問をお願いしている、株式会社Uravation・佐藤傑さんより、11月の最新AI動向をまとめたレポートを共有いただきました！ 今回も、日々の仕事や今後のキャリアに役立つ情報が満載です ！ たとえば…… • Claude・GPTの最新モデルと料金の変化 • AIが書くコードは約70％に • フリーランスのAI案件は1年で2.5倍、全体の16.1％へ • 国内大手企業の46.7％がAI駆動開発を検討中 • 人月型の見積もりは、AI時代にどう変わるのか • 客先のコードや情報をAIに渡す際の新しいルール ……など、エンジニアはもちろん、営業・採用・管理部門にも参考になる内容がまとまっています！ 時間がない方は、83ページ以降の「Saiteki向けの推奨アクション」から見るのがおすすめです ！ :warning: _開発メンバーに確認してほしいこと_ • Cursor関連の鍵交換のお知らせが届いていないか • 開発機・CIに `agent-framework 1.26.1／1.26.2` が入っていないか • 12月11日に停止する `gpt-5`・`o3` 系のモデル名がリポジトリに残っていないか • 12月7日から、Slack・GitHub上の `@Cursor` は `@Build` に変更 :point_right: _資料はこちら_ <https://drive.google.com/file/d/1BJabmcqqbb1LtljysOWteh9bMiw1rJ3b/view|2026年11月 AIニュースレポート> AIの進化はかなり速いですが、Saitekiとしては「知っている」だけでなく、日々の仕事やお客様への提案にどう活かすかが大事です。 124ページありますが、全部読む必要はありません！ ぜひ自分の仕事に関係しそうなところだけでも、気軽にのぞいてみてください :rocket: 気になったニュースや、「これ業務で使えそう！」というアイデアがあれば、ぜひこのチャンネルで共有してください！\nall-saiteki\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1796373312.749699",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:中臣真由子",
+      "personName": "中臣真由子",
+      "slackIds": [
+        "U0BTGADS75L"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1796373312.749699",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1796373312.749699",
+      "timestamp": "2026-12-04T08:35:12.749Z",
+      "detailBullets": [
+        "<!channel> お疲れさまです。総務の中臣です。 月次提出物の提出期限に関するアンケートへのご協力をお願いいたします。 現在、下記の提出期限を「第3営業日まで」としていますが、 社員数の増加に伴う管理負荷の軽減と、 勤怠確認・請求処理の効率化を目的として、「第1営業日まで」への変更を検討しています。 【対象の提出物】 ・自社勤務表 ・有給申請 ・交通費申請 ・客先勤務表 実際に対応可能かどうか、条件や懸念点も含めて率直なご意見をお聞かせください。 回答は匿名で、1分程度で完了します。 ▼アンケートはこちら <https://docs.google.com/forms/d/e/1FAIpQLSfmTXSuMGpqtsdUXEaiUvI3P9xwroW25w-iqsVRXw539cZ_4w/viewform|docs.google.com/forms/…/viewform> お忙しいところ恐れ入りますが、ご協力よろしくお願いいたします。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1796373312.749699",
+          "text": "<!channel> お疲れさまです。総務の中臣です。 月次提出物の提出期限に関するアンケートへのご協力をお願いいたします。 現在、下記の提出期限を「第3営業日まで」としていますが、 社員数の増加に伴う管理負荷の軽減と、 勤怠確認・請求処理の効率化を目的として、「第1営業日まで」への変更を検討しています。 【対象の提出物】 ・自社勤務表 ・有給申請 ・交通費申請 ・客先勤務表 実際に対応可能かどうか、条件や懸念点も含めて率直なご意見をお聞かせください。 回答は匿名で、1分程度で完了します。 ▼アンケートはこちら <https://docs.google.com/forms/d/e/1FAIpQLSfmTXSuMGpqtsdUXEaiUvI3P9xwroW25w-iqsVRXw539cZ_4w/viewform|docs.google.com/forms/…/viewform> お忙しいところ恐れ入りますが、ご協力よろしくお願いいたします。",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1796373312.749699",
+          "threadTs": null,
+          "authorName": "中臣真由子",
+          "permalink": null
+        }
+      ],
+      "searchText": "<!channel> お疲れさまです。総務の中臣です。 月次提出物の提出期限に関するアンケートへのご協力をお願いいたします。 現在、下記の提出期限を「第3営業日まで」としていますが、 社員数の増加に伴う管理負荷の軽減と、 勤怠確認・請求処理の効率化を目的として、「第1営業日まで」への変更を検討しています。 【対象の提出物】 ・自社勤務表 ・有給申請 ・交通費申請 ・客先勤務表 実際に対応可能かどうか、条件や懸念点も含めて率直なご意見をお聞かせください。 回答は匿名で、1分程度で完了します。 ▼アンケートはこちら <https://docs.google.com/forms/d/e/1FAIpQLSfmTXSuMGpqtsdUXEaiUvI3P9xwroW25w-iqsVRXw539cZ_4w/viewform|docs.google.com/forms/…/viewform> お忙しいところ恐れ入りますが、ご協力よろしくお願いいたします。\nall-saiteki\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09Q46YA4ER:1796374753.550649",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:高田瑠恩",
+      "personName": "高田瑠恩",
+      "slackIds": [
+        "U0CMR6GBW85"
+      ],
+      "message": "message:primary:C09Q46YA4ER:1796374753.550649",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: 自己紹介",
+      "topicLabel": "自己紹介",
+      "messageTs": "1796374753.550649",
+      "timestamp": "2026-12-04T08:59:13.550Z",
+      "detailBullets": [
+        "はじめまして！ 2027年2月入社予定の髙田 瑠恩(たかだ るおん)と申します。 :black_small_square:出身 栃木県下都賀郡壬生町 :black_small_square:経歴 前職では金融機関向けシステムのセキュリティ運用業務を1年半、クラウド運用を半年ほど担当しておりました。 :black_small_square:趣味 ゲームが好きで、ドラクエなどのRPGをやることが多いです！ たまにフットサルもしてます！ :black_small_square:ひとこと これまでの経験を活かして、積極的に技術と経験を積んで貢献していきたいと思っております。 これからどうぞよろしくお願いいたします！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09Q46YA4ER:1796374753.550649",
+          "text": "はじめまして！ 2027年2月入社予定の髙田 瑠恩(たかだ るおん)と申します。 :black_small_square:出身 栃木県下都賀郡壬生町 :black_small_square:経歴 前職では金融機関向けシステムのセキュリティ運用業務を1年半、クラウド運用を半年ほど担当しておりました。 :black_small_square:趣味 ゲームが好きで、ドラクエなどのRPGをやることが多いです！ たまにフットサルもしてます！ :black_small_square:ひとこと これまでの経験を活かして、積極的に技術と経験を積んで貢献していきたいと思っております。 これからどうぞよろしくお願いいたします！",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "messageTs": "1796374753.550649",
+          "threadTs": null,
+          "authorName": "高田瑠恩",
+          "permalink": null
+        }
+      ],
+      "searchText": "はじめまして！ 2027年2月入社予定の髙田 瑠恩(たかだ るおん)と申します。 :black_small_square:出身 栃木県下都賀郡壬生町 :black_small_square:経歴 前職では金融機関向けシステムのセキュリティ運用業務を1年半、クラウド運用を半年ほど担当しておりました。 :black_small_square:趣味 ゲームが好きで、ドラクエなどのRPGをやることが多いです！ たまにフットサルもしてます！ :black_small_square:ひとこと これまでの経験を活かして、積極的に技術と経験を積んで貢献していきたいと思っております。 これからどうぞよろしくお願いいたします！\n自己紹介\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1796425389.570799",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1796425389.570799",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1796425389.570799",
+      "timestamp": "2026-12-04T23:03:09.570Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-12-04_ 1. _Claude Code v2.1.337 リリース - 自動圧縮を400Kトークンに短縮・VS Code UIを刷新_ └ Claude Codeの最新版v2.1.337が本日リリース。長い会話の自動圧縮（auto-compact）の閾値が400Kトークンに引き下げられ、より早く文脈が整理されるように変更。VS Code拡張のUIもリニューアルされ、/code-reviewコマンドにREVIEW.md対応が追加された。 :link: <https://www.vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04/?lang=en|vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04?lang=en> 2. _Claude Code に harness-audit コマンド追加 - エージェント設定の問題を自動検出_ └ Claude Codeに新コマンド「harness-audit..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1796425389.570799",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-04_ 1. _Claude Code v2.1.337 リリース - 自動圧縮を400Kトークンに短縮・VS Code UIを刷新_ └ Claude Codeの最新版v2.1.337が本日リリース。長い会話の自動圧縮（auto-compact）の閾値が400Kトークンに引き下げられ、より早く文脈が整理されるように変更。VS Code拡張のUIもリニューアルされ、/code-reviewコマンドにREVIEW.md対応が追加された。 :link: <https://www.vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04/?lang=en|vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04?lang=en> 2. _Claude Code に harness-audit コマンド追加 - エージェント設定の問題を自動検出_ └ Claude Codeに新コマンド「harness-audit」が追加。AIエージェントのハーネス設定（settings.json等）を解析し、古いパターンや推奨されない設定を検出してdiff形式で修正を提案する。プロジェクトのコードそのものには手を加えない設計で、設定のメンテナンスを自動化できる。 :link: <https://gotburnout.io/en/news/claude-code-adds-harness-audit-command-for...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1796425389.570799",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-04_ 1. _Claude Code v2.1.337 リリース - 自動圧縮を400Kトークンに短縮・VS Code UIを刷新_ └ Claude Codeの最新版v2.1.337が本日リリース。長い会話の自動圧縮（auto-compact）の閾値が400Kトークンに引き下げられ、より早く文脈が整理されるように変更。VS Code拡張のUIもリニューアルされ、/code-reviewコマンドにREVIEW.md対応が追加された。 :link: <https://www.vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04/?lang=en|vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04?lang=en> 2. _Claude Code に harness-audit コマンド追加 - エージェント設定の問題を自動検出_ └ Claude Codeに新コマンド「harness-audit」が追加。AIエージェントのハーネス設定（settings.json等）を解析し、古いパターンや推奨されない設定を検出してdiff形式で修正を提案する。プロジェクトのコードそのものには手を加えない設計で、設定のメンテナンスを自動化できる。 :link: <https://gotburnout.io/en/news/claude-code-adds-harness-audit-command-for-ai-agent-4559|gotburnout.io/en/news/claude-code-adds-harness-audit-command-for-ai-agent-4559> 3. _Karpathy氏、Claude Codeを7時間連続実行 - 45,000行のコードを自動生成_ └ AI研究者のAndrej Karpathy氏がClaude Codeを7時間にわたって自律実行させ、45,000行のコードを生成した事例が話題に。地図アプリの開発タスクで、一部の州の処理をスキップするなど完璧ではないものの、AIエージェントの長時間・大規模な自律開発の可能性を示す事例として注目されている。 :link: <https://thenewstack.io/karpathy-claude-code-map/|thenewstack.io/karpathy-claude-code-map> 4. _GitHub Copilotが17の新コネクタ（GitHub検証済みMCP）を追加_ └ 12月3日、GitHub CopilotがGitHub検証済みMCPサーバーとして17の新コネク...\nai駆動開発ネタ\n経営"
     }
   ]
 }
