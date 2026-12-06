@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-05T06:57:39.768Z",
+  "generatedAt": "2026-12-06T06:47:34.978Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -119445,12 +119445,12 @@
       "messageTs": "1795682603.461659",
       "timestamp": "2026-11-26T08:43:23.461Z",
       "detailBullets": [
-        "忘年会の参加者数ですが、気づいたら45人となりました:beer: 40人で予約していたのもあってお店に連絡したら、60人までは入れるとのことでした！！ 迷っている方や予定が調整できた方は、せっかくなのでぜひ参加登録をしてください:palms_up_together: • 日時：12月18日（金）19:30〜 • 会場：Cafe Cotton Club 高田馬場 • 場所：東京都新宿区高田馬場1-17-14 SOUNDS bldg. 3F <http://cafecottonclub.com|cafecottonclub.com> • アクセス：東京メトロ東西線「高田馬場駅」7番出口すぐ • 参加費：無料 • 申し込みフォーム：<http://docs.google.com/forms/…/viewform|docs.google.com/forms/…/viewform>"
+        "忘年会の参加者数ですが、気づいたら45人となりました:beer: 40人で予約していたのもあってお店に連絡したら、60人までは入れるとのことでした！！ 迷っている方や予定が調整できた方は、せっかくなのでぜひ参加登録をしてください:palms_up_together: • 日時：12月18日（金）19:30〜 • 会場：Cafe Cotton Club 高田馬場 • 場所：東京都新宿区高田馬場1-17-14 SOUNDS bldg. 3F <http://cafecottonclub.com|cafecottonclub.com> • アクセス：東京メトロ東西線「高田馬場駅」7番出口すぐ • 参加費：無料 • 申し込みフォーム：<https://docs.google.com/forms/d/e/1FAIpQLSclbRMfVUpkpWDUWlFXRhZoULeVCNOq4MZKSMCoj9t6uac3OA/viewform|docs.google.com/forms/…/viewform>"
       ],
       "quotes": [
         {
           "messageId": "message:primary:C09MKT8QKAR:1795682603.461659",
-          "text": "忘年会の参加者数ですが、気づいたら45人となりました:beer: 40人で予約していたのもあってお店に連絡したら、60人までは入れるとのことでした！！ 迷っている方や予定が調整できた方は、せっかくなのでぜひ参加登録をしてください:palms_up_together: • 日時：12月18日（金）19:30〜 • 会場：Cafe Cotton Club 高田馬場 • 場所：東京都新宿区高田馬場1-17-14 SOUNDS bldg. 3F <http://cafecottonclub.com|cafecottonclub.com> • アクセス：東京メトロ東西線「高田馬場駅」7番出口すぐ • 参加費：無料 • 申し込みフォーム：<http://docs.google.com/forms/…/viewform|docs.google.com/forms/…/viewform>",
+          "text": "忘年会の参加者数ですが、気づいたら45人となりました:beer: 40人で予約していたのもあってお店に連絡したら、60人までは入れるとのことでした！！ 迷っている方や予定が調整できた方は、せっかくなのでぜひ参加登録をしてください:palms_up_together: • 日時：12月18日（金）19:30〜 • 会場：Cafe Cotton Club 高田馬場 • 場所：東京都新宿区高田馬場1-17-14 SOUNDS bldg. 3F <http://cafecottonclub.com|cafecottonclub.com> • アクセス：東京メトロ東西線「高田馬場駅」7番出口すぐ • 参加費：無料 • 申し込みフォーム：<https://docs.google.com/forms/d/e/1FAIpQLSclbRMfVUpkpWDUWlFXRhZoULeVCNOq4MZKSMCoj9t6uac3OA/viewform|docs.google.com/forms/…/viewform>",
           "channelId": "C09MKT8QKAR",
           "channelName": "all-saiteki",
           "messageTs": "1795682603.461659",
@@ -119459,7 +119459,7 @@
           "permalink": null
         }
       ],
-      "searchText": "忘年会の参加者数ですが、気づいたら45人となりました:beer: 40人で予約していたのもあってお店に連絡したら、60人までは入れるとのことでした！！ 迷っている方や予定が調整できた方は、せっかくなのでぜひ参加登録をしてください:palms_up_together: • 日時：12月18日（金）19:30〜 • 会場：Cafe Cotton Club 高田馬場 • 場所：東京都新宿区高田馬場1-17-14 SOUNDS bldg. 3F <http://cafecottonclub.com|cafecottonclub.com> • アクセス：東京メトロ東西線「高田馬場駅」7番出口すぐ • 参加費：無料 • 申し込みフォーム：<http://docs.google.com/forms/…/viewform|docs.google.com/forms/…/viewform>\nall-saiteki\n経営"
+      "searchText": "忘年会の参加者数ですが、気づいたら45人となりました:beer: 40人で予約していたのもあってお店に連絡したら、60人までは入れるとのことでした！！ 迷っている方や予定が調整できた方は、せっかくなのでぜひ参加登録をしてください:palms_up_together: • 日時：12月18日（金）19:30〜 • 会場：Cafe Cotton Club 高田馬場 • 場所：東京都新宿区高田馬場1-17-14 SOUNDS bldg. 3F <http://cafecottonclub.com|cafecottonclub.com> • アクセス：東京メトロ東西線「高田馬場駅」7番出口すぐ • 参加費：無料 • 申し込みフォーム：<https://docs.google.com/forms/d/e/1FAIpQLSclbRMfVUpkpWDUWlFXRhZoULeVCNOq4MZKSMCoj9t6uac3OA/viewform|docs.google.com/forms/…/viewform>\nall-saiteki\n経営"
     },
     {
       "@id": "search-message:primary:C09QXV3F8G0:1795734292.212309",
@@ -120076,7 +120076,7 @@
           "channelId": "C09Q46YA4ER",
           "channelName": "自己紹介",
           "messageTs": "1796182190.111289",
-          "threadTs": null,
+          "threadTs": "1796182190.111289",
           "authorName": "都筑蓮",
           "permalink": null
         }
@@ -120145,7 +120145,7 @@
           "channelId": "C09Q46YA4ER",
           "channelName": "自己紹介",
           "messageTs": "1796276292.614299",
-          "threadTs": null,
+          "threadTs": "1796276292.614299",
           "authorName": "野口貴盛",
           "permalink": null
         }
@@ -120324,6 +120324,285 @@
         }
       ],
       "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-04_ 1. _Claude Code v2.1.337 リリース - 自動圧縮を400Kトークンに短縮・VS Code UIを刷新_ └ Claude Codeの最新版v2.1.337が本日リリース。長い会話の自動圧縮（auto-compact）の閾値が400Kトークンに引き下げられ、より早く文脈が整理されるように変更。VS Code拡張のUIもリニューアルされ、/code-reviewコマンドにREVIEW.md対応が追加された。 :link: <https://www.vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04/?lang=en|vandeblaak.com/blog/friday-claude-code-nieuws-2026-12-04?lang=en> 2. _Claude Code に harness-audit コマンド追加 - エージェント設定の問題を自動検出_ └ Claude Codeに新コマンド「harness-audit」が追加。AIエージェントのハーネス設定（settings.json等）を解析し、古いパターンや推奨されない設定を検出してdiff形式で修正を提案する。プロジェクトのコードそのものには手を加えない設計で、設定のメンテナンスを自動化できる。 :link: <https://gotburnout.io/en/news/claude-code-adds-harness-audit-command-for-ai-agent-4559|gotburnout.io/en/news/claude-code-adds-harness-audit-command-for-ai-agent-4559> 3. _Karpathy氏、Claude Codeを7時間連続実行 - 45,000行のコードを自動生成_ └ AI研究者のAndrej Karpathy氏がClaude Codeを7時間にわたって自律実行させ、45,000行のコードを生成した事例が話題に。地図アプリの開発タスクで、一部の州の処理をスキップするなど完璧ではないものの、AIエージェントの長時間・大規模な自律開発の可能性を示す事例として注目されている。 :link: <https://thenewstack.io/karpathy-claude-code-map/|thenewstack.io/karpathy-claude-code-map> 4. _GitHub Copilotが17の新コネクタ（GitHub検証済みMCP）を追加_ └ 12月3日、GitHub CopilotがGitHub検証済みMCPサーバーとして17の新コネク...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1796455259.196189",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1796455259.196189",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1796455259.196189",
+      "timestamp": "2026-12-05T07:20:59.196Z",
+      "detailBullets": [
+        "<!channel> 皆さん、今週もお疲れ様でした！！ *Letter of T | 今週の記録（2026.12.05）* を共有します！ 今週は、新しい顧客、新しい仲間候補、そして60名の社員の皆さんの声から、会社の次の成長が見えた一週間でした。 *【富士通グループ・toBeマーケティング様との取引開始！】* 1月入社の中村ののかさんが、入社前から新しい取引を切り開いてくれました！ 富士通グループ企業の代表・事業責任者を相手に一切引けを取らず、自然なコミュニケーションで高い評価を獲得。その場で即オファーをいただきました。 中村さんが開いてくれた扉を、今後は複数名での参画や富士通グループとの取引拡大へつなげていきます！ *【小松田さんのリファラルから、新しいご縁！】* 福岡のエンジニアのお友達をご紹介いただきました。まだ入社決定前ですが、人柄も誠実で、Saitekiの理念やValueに合う方として内定をお出しする方針です。 Saitekiでは、リファラル採用に紹介インセンティブも用意しています。周りに「もっと挑戦したい」「AIを活用しながら成長したい」という方がいれば、ぜひ人事や私へ..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1796455259.196189",
+          "text": "<!channel> 皆さん、今週もお疲れ様でした！！ *Letter of T | 今週の記録（2026.12.05）* を共有します！ 今週は、新しい顧客、新しい仲間候補、そして60名の社員の皆さんの声から、会社の次の成長が見えた一週間でした。 *【富士通グループ・toBeマーケティング様との取引開始！】* 1月入社の中村ののかさんが、入社前から新しい取引を切り開いてくれました！ 富士通グループ企業の代表・事業責任者を相手に一切引けを取らず、自然なコミュニケーションで高い評価を獲得。その場で即オファーをいただきました。 中村さんが開いてくれた扉を、今後は複数名での参画や富士通グループとの取引拡大へつなげていきます！ *【小松田さんのリファラルから、新しいご縁！】* 福岡のエンジニアのお友達をご紹介いただきました。まだ入社決定前ですが、人柄も誠実で、Saitekiの理念やValueに合う方として内定をお出しする方針です。 Saitekiでは、リファラル採用に紹介インセンティブも用意しています。周りに「もっと挑戦したい」「AIを活用しながら成長したい」という方がいれば、ぜひ人事や私へつないでください！ *【60名の社員アンケートから見えたこと】* お忙しい中、回答してくださった皆さん、本当にありがとうございました！ キャリアを見えるようにする。取引先と案件を増やす。努力を評価と報酬へつなげる。継続的にフォローし、誰も放置しない。そしてAIを活用しながら市場価値を高められる環境をつくる。 皆さんがSaitekiへ期待して入社したことを、入社後の実感へ変えていけるようあらためて努...",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1796455259.196189",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<!channel> 皆さん、今週もお疲れ様でした！！ *Letter of T | 今週の記録（2026.12.05）* を共有します！ 今週は、新しい顧客、新しい仲間候補、そして60名の社員の皆さんの声から、会社の次の成長が見えた一週間でした。 *【富士通グループ・toBeマーケティング様との取引開始！】* 1月入社の中村ののかさんが、入社前から新しい取引を切り開いてくれました！ 富士通グループ企業の代表・事業責任者を相手に一切引けを取らず、自然なコミュニケーションで高い評価を獲得。その場で即オファーをいただきました。 中村さんが開いてくれた扉を、今後は複数名での参画や富士通グループとの取引拡大へつなげていきます！ *【小松田さんのリファラルから、新しいご縁！】* 福岡のエンジニアのお友達をご紹介いただきました。まだ入社決定前ですが、人柄も誠実で、Saitekiの理念やValueに合う方として内定をお出しする方針です。 Saitekiでは、リファラル採用に紹介インセンティブも用意しています。周りに「もっと挑戦したい」「AIを活用しながら成長したい」という方がいれば、ぜひ人事や私へつないでください！ *【60名の社員アンケートから見えたこと】* お忙しい中、回答してくださった皆さん、本当にありがとうございました！ キャリアを見えるようにする。取引先と案件を増やす。努力を評価と報酬へつなげる。継続的にフォローし、誰も放置しない。そしてAIを活用しながら市場価値を高められる環境をつくる。 皆さんがSaitekiへ期待して入社したことを、入社後の実感へ変えていけるようあらためて努力します。 ぜひご覧ください！ ▼ Letter of T | 今週の記録（2026.12.05） <https://app.notion.com/p/Letter-of-T-2026-12-05-42ddfb42679c80a094b6efc31585668e|app.notion.com/p/Letter-of-T-…> 中村さん、小松田さん、人事の皆さん、そしてアンケートに回答してくださった皆さん、本当にありがとうございました！！\nall-saiteki\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09Q46YA4ER:1796471804.296409",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09Q46YA4ER:1796471804.296409",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: 自己紹介",
+      "topicLabel": "自己紹介",
+      "messageTs": "1796471804.296409",
+      "timestamp": "2026-12-05T11:56:44.296Z",
+      "detailBullets": [
+        "<@U0CM443S70W> 都筑さん、あらためてよろしくお願いします！ 当社にはインフラ領域で経験豊富なエンジニアもおりますので、ぜひ社内でも積極的に交流しながら、知識や経験の幅を広げていっていただければと思います！ W杯をきっかけにプレミアリーグまで観るようになったんですね！サッカー観戦が好きなメンバーも結構いるので、スポーツ観戦部をいずれ作りたいですね:soccer: 1月から一緒に働けることを楽しみにしています！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09Q46YA4ER:1796471804.296409",
+          "text": "<@U0CM443S70W> 都筑さん、あらためてよろしくお願いします！ 当社にはインフラ領域で経験豊富なエンジニアもおりますので、ぜひ社内でも積極的に交流しながら、知識や経験の幅を広げていっていただければと思います！ W杯をきっかけにプレミアリーグまで観るようになったんですね！サッカー観戦が好きなメンバーも結構いるので、スポーツ観戦部をいずれ作りたいですね:soccer: 1月から一緒に働けることを楽しみにしています！",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "messageTs": "1796471804.296409",
+          "threadTs": "1796182190.111289",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0CM443S70W> 都筑さん、あらためてよろしくお願いします！ 当社にはインフラ領域で経験豊富なエンジニアもおりますので、ぜひ社内でも積極的に交流しながら、知識や経験の幅を広げていっていただければと思います！ W杯をきっかけにプレミアリーグまで観るようになったんですね！サッカー観戦が好きなメンバーも結構いるので、スポーツ観戦部をいずれ作りたいですね:soccer: 1月から一緒に働けることを楽しみにしています！\n自己紹介\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09Q46YA4ER:1796472027.997879",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09Q46YA4ER:1796472027.997879",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: 自己紹介",
+      "topicLabel": "自己紹介",
+      "messageTs": "1796472027.997879",
+      "timestamp": "2026-12-05T12:00:27.997Z",
+      "detailBullets": [
+        "<@U0CP0K0JWLS> 野口さん、あらためてよろしくお願いします！ 業務改善ツールを開発し、チームの業務効率化に取り組んできたご経験、素敵ですね！そういった主体的に課題を見つけ、改善していく姿勢は、当社としても大切にしていきたいと思っています！ 旅行にキャンプ、いいですね！僕もキャンプとても興味がありまして、おすすめのキャンプ場があればぜひ教えてください！ 2月から一緒に働けることを楽しみにしています:blush:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09Q46YA4ER:1796472027.997879",
+          "text": "<@U0CP0K0JWLS> 野口さん、あらためてよろしくお願いします！ 業務改善ツールを開発し、チームの業務効率化に取り組んできたご経験、素敵ですね！そういった主体的に課題を見つけ、改善していく姿勢は、当社としても大切にしていきたいと思っています！ 旅行にキャンプ、いいですね！僕もキャンプとても興味がありまして、おすすめのキャンプ場があればぜひ教えてください！ 2月から一緒に働けることを楽しみにしています:blush:",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "messageTs": "1796472027.997879",
+          "threadTs": "1796276292.614299",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0CP0K0JWLS> 野口さん、あらためてよろしくお願いします！ 業務改善ツールを開発し、チームの業務効率化に取り組んできたご経験、素敵ですね！そういった主体的に課題を見つけ、改善していく姿勢は、当社としても大切にしていきたいと思っています！ 旅行にキャンプ、いいですね！僕もキャンプとても興味がありまして、おすすめのキャンプ場があればぜひ教えてください！ 2月から一緒に働けることを楽しみにしています:blush:\n自己紹介\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1796511835.159929",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1796511835.159929",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1796511835.159929",
+      "timestamp": "2026-12-05T23:03:55.159Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-12-05_ 1. _Claude Code スキル - App Store/Play Store拒否リスクを自動検出_ └ MIT Licenseのオープンソーススキルセットが、Flutter・React Native・Swift・Kotlin製アプリのApp Store/Google Play拒否リスクを申請前に自動検出。3種のスキルを無料配布し、ストア審査でよくある拒否パターンを事前に特定できる。12/5にHacker Newsでシェアされ注目を集めている。 :link: <https://emergent.sh/news/free-claude-code-skills-catch-app-store|emergent.sh/news/free-claude-code-skills-catch-app-store> 2. _GitHub Copilot - VS CodeでAIエージェントがブラウザを直接操作_ └ GitHub CopilotのAIエージェントがVS Code内でデフォルトのChrome/Edge..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1796511835.159929",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-05_ 1. _Claude Code スキル - App Store/Play Store拒否リスクを自動検出_ └ MIT Licenseのオープンソーススキルセットが、Flutter・React Native・Swift・Kotlin製アプリのApp Store/Google Play拒否リスクを申請前に自動検出。3種のスキルを無料配布し、ストア審査でよくある拒否パターンを事前に特定できる。12/5にHacker Newsでシェアされ注目を集めている。 :link: <https://emergent.sh/news/free-claude-code-skills-catch-app-store|emergent.sh/news/free-claude-code-skills-catch-app-store> 2. _GitHub Copilot - VS CodeでAIエージェントがブラウザを直接操作_ └ GitHub CopilotのAIエージェントがVS Code内でデフォルトのChrome/Edgeを操作できるプレビュー機能が12/4に公開。既存ログイン済みセッションも利用可能で、ユーザーがサイトアクセスを都度承認する仕組み。ローカル環境でのE2Eテストやブラウザ自動化タスクへの応用が期待される。 :link: <https://hysenlabs.com/news/2026-12-04/github-copilot-adds-a-browser-use-preview-in-vs-code...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1796511835.159929",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-05_ 1. _Claude Code スキル - App Store/Play Store拒否リスクを自動検出_ └ MIT Licenseのオープンソーススキルセットが、Flutter・React Native・Swift・Kotlin製アプリのApp Store/Google Play拒否リスクを申請前に自動検出。3種のスキルを無料配布し、ストア審査でよくある拒否パターンを事前に特定できる。12/5にHacker Newsでシェアされ注目を集めている。 :link: <https://emergent.sh/news/free-claude-code-skills-catch-app-store|emergent.sh/news/free-claude-code-skills-catch-app-store> 2. _GitHub Copilot - VS CodeでAIエージェントがブラウザを直接操作_ └ GitHub CopilotのAIエージェントがVS Code内でデフォルトのChrome/Edgeを操作できるプレビュー機能が12/4に公開。既存ログイン済みセッションも利用可能で、ユーザーがサイトアクセスを都度承認する仕組み。ローカル環境でのE2Eテストやブラウザ自動化タスクへの応用が期待される。 :link: <https://hysenlabs.com/news/2026-12-04/github-copilot-adds-a-browser-use-preview-in-vs-code|hysenlabs.com/news/2026-12-04/github-copilot-adds-a-browser-use-preview-in-vs-code> 3. _OpenAI、Grok Build（旧Cursor）へのモデル提供打ち切りを撤回・新契約成立_ └ SpaceX傘下にリブランドされたGrok Build（旧Cursor）へのOpenAIモデルアクセス遮断方針が12/2に転換。新契約によりOpenAIモデルが継続利用可能となり、Astraモデルへのアクセスも幅広い開発者・企業向けに拡大予定。AIコーディングエコシステムの競争激化が続く。 :link: <https://theaiinsider.tech/2026/12/04/openai-reverses-cursor-cutoff-after-reaching-new-deal-with-spacex/|theaiinsider.tech/2026/12/04/openai-reverses-cursor-cutoff-after-reaching-new-deal-with-spacex> *使用して送信...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796529373.343369",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796529373.343369",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796529373.343369",
+      "timestamp": "2026-12-06T03:56:13.343Z",
+      "detailBullets": [
+        "※ネタバレないので安心してください VIVANT見てる方、いますか？ 劇場版を見ようと思って昨日の朝、東京の上映館の席を確認したら日中帯・夜間もほぼすべて満席になってました…！すごい人気ですね！「ネタバレされる前に絶対観たい！」と思って今朝3:30の回をTOHOシネマズ渋谷で予約して行ってきました！ 私はSaitekiの渋谷オフィスから歩いて30秒の場所に、寝るためだけに使っているような部屋を借りて住んでいるため、 23:00ぐらいまで仕事してなんとか3:10に起きて急いで準備して3:30に間に合わせたのですが、 開始30分ぐらいで爆睡してしまい、最後の方の音で飛び起きて、なんかよくわからないまま6時すぎぐらいに劇場を出てきました。 でも睡眠はよく取れたのでスッキリしたままオフィスで働き始めました。 いまXでネタバレ見て答え合わせして「マジか！」となっています。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796529373.343369",
+          "text": "※ネタバレないので安心してください VIVANT見てる方、いますか？ 劇場版を見ようと思って昨日の朝、東京の上映館の席を確認したら日中帯・夜間もほぼすべて満席になってました…！すごい人気ですね！「ネタバレされる前に絶対観たい！」と思って今朝3:30の回をTOHOシネマズ渋谷で予約して行ってきました！ 私はSaitekiの渋谷オフィスから歩いて30秒の場所に、寝るためだけに使っているような部屋を借りて住んでいるため、 23:00ぐらいまで仕事してなんとか3:10に起きて急いで準備して3:30に間に合わせたのですが、 開始30分ぐらいで爆睡してしまい、最後の方の音で飛び起きて、なんかよくわからないまま6時すぎぐらいに劇場を出てきました。 でも睡眠はよく取れたのでスッキリしたままオフィスで働き始めました。 いまXでネタバレ見て答え合わせして「マジか！」となっています。",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796529373.343369",
+          "threadTs": "1796529373.343369",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "※ネタバレないので安心してください VIVANT見てる方、いますか？ 劇場版を見ようと思って昨日の朝、東京の上映館の席を確認したら日中帯・夜間もほぼすべて満席になってました…！すごい人気ですね！「ネタバレされる前に絶対観たい！」と思って今朝3:30の回をTOHOシネマズ渋谷で予約して行ってきました！ 私はSaitekiの渋谷オフィスから歩いて30秒の場所に、寝るためだけに使っているような部屋を借りて住んでいるため、 23:00ぐらいまで仕事してなんとか3:10に起きて急いで準備して3:30に間に合わせたのですが、 開始30分ぐらいで爆睡してしまい、最後の方の音で飛び起きて、なんかよくわからないまま6時すぎぐらいに劇場を出てきました。 でも睡眠はよく取れたのでスッキリしたままオフィスで働き始めました。 いまXでネタバレ見て答え合わせして「マジか！」となっています。\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796530210.906379",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796530210.906379",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796530210.906379",
+      "timestamp": "2026-12-06T04:10:10.906Z",
+      "detailBullets": [
+        "<@U09MGUVJ8BV> VIVANT人気すごいですよねー。 僕も昨日妻がVIVANT見るということで、近場の映画館がどこも空いていなかったので、郊外のイオンシネマまで連れて行ってきました。（上映中は僕と子どもたちは併設された公園で遊んでました） 2列目で体ごと見上げる感じでずっと見てたらしく、完全に腰を痛めてました。 ちなみに僕はまだ2の半分くらいしかみてないので、年内に全部見終えるのが目標です！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796530210.906379",
+          "text": "<@U09MGUVJ8BV> VIVANT人気すごいですよねー。 僕も昨日妻がVIVANT見るということで、近場の映画館がどこも空いていなかったので、郊外のイオンシネマまで連れて行ってきました。（上映中は僕と子どもたちは併設された公園で遊んでました） 2列目で体ごと見上げる感じでずっと見てたらしく、完全に腰を痛めてました。 ちなみに僕はまだ2の半分くらいしかみてないので、年内に全部見終えるのが目標です！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796530210.906379",
+          "threadTs": "1796529373.343369",
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MGUVJ8BV> VIVANT人気すごいですよねー。 僕も昨日妻がVIVANT見るということで、近場の映画館がどこも空いていなかったので、郊外のイオンシネマまで連れて行ってきました。（上映中は僕と子どもたちは併設された公園で遊んでました） 2列目で体ごと見上げる感じでずっと見てたらしく、完全に腰を痛めてました。 ちなみに僕はまだ2の半分くらいしかみてないので、年内に全部見終えるのが目標です！\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796531897.389289",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:田浦裕樹",
+      "personName": "田浦裕樹",
+      "slackIds": [
+        "U09MM9KS06S",
+        "U09822KG6DT"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796531897.389289",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796531897.389289",
+      "timestamp": "2026-12-06T04:38:17.389Z",
+      "detailBullets": [
+        "<@U09MGUVJ8BV> タイムリーすぎてびっくりです！ うちは家族で今日の夕方に観に行ってきますw"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796531897.389289",
+          "text": "<@U09MGUVJ8BV> タイムリーすぎてびっくりです！ うちは家族で今日の夕方に観に行ってきますw",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796531897.389289",
+          "threadTs": "1796529373.343369",
+          "authorName": "田浦裕樹",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MGUVJ8BV> タイムリーすぎてびっくりです！ うちは家族で今日の夕方に観に行ってきますw\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09Q46YA4ER:1796538942.828229",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:山本実咲",
+      "personName": "山本実咲",
+      "slackIds": [
+        "U0CNG752B8D"
+      ],
+      "message": "message:primary:C09Q46YA4ER:1796538942.828229",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: 自己紹介",
+      "topicLabel": "自己紹介",
+      "messageTs": "1796538942.828229",
+      "timestamp": "2026-12-06T06:35:42.828Z",
+      "detailBullets": [
+        "はじめまして！ 2027年2月から入社予定の山本 実咲（やまもと みさき）と申します！ 【出身】 山口県 下松市 【経歴】 新卒～2023/12 ・携帯販売代理店:wolf::cat: 店舗スタッフの業務、イベント企画・準備・運営、新卒採用の企業説明などやってました 2024/1～現在 ・SESエンジニア OutSystemsというローコードツールの技術者として、いろいろな案件にかかわりました (といってもほぼ基盤業務や、技術検証、研修補助なので開発はしてないです。。) 【趣味】 ・ゲーム！ FPSやRPGはじめ、TRPGやマダミスなどゲームと名の付くものは何でも好きです。 今はなんとなくではじめた「ホワイトアウトサバイバル」というスマホゲームに時間を吸われまくってます。 ゼルダの時のオカリナリメイクがやりたいので、落ち着いたらゆっくり手を出したいところです。 ・アニメや漫画 葬送のフリーレンが来年からアニメ3期？始まりますね、漫画も再開とのことなのでとても楽しみ 【ひとこと】 接客販売からエンジニアの世界に転職してまだ3年ほどです。 コミュニケーション力だけは自信があります！ それ..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09Q46YA4ER:1796538942.828229",
+          "text": "はじめまして！ 2027年2月から入社予定の山本 実咲（やまもと みさき）と申します！ 【出身】 山口県 下松市 【経歴】 新卒～2023/12 ・携帯販売代理店:wolf::cat: 店舗スタッフの業務、イベント企画・準備・運営、新卒採用の企業説明などやってました 2024/1～現在 ・SESエンジニア OutSystemsというローコードツールの技術者として、いろいろな案件にかかわりました (といってもほぼ基盤業務や、技術検証、研修補助なので開発はしてないです。。) 【趣味】 ・ゲーム！ FPSやRPGはじめ、TRPGやマダミスなどゲームと名の付くものは何でも好きです。 今はなんとなくではじめた「ホワイトアウトサバイバル」というスマホゲームに時間を吸われまくってます。 ゼルダの時のオカリナリメイクがやりたいので、落ち着いたらゆっくり手を出したいところです。 ・アニメや漫画 葬送のフリーレンが来年からアニメ3期？始まりますね、漫画も再開とのことなのでとても楽しみ 【ひとこと】 接客販売からエンジニアの世界に転職してまだ3年ほどです。 コミュニケーション力だけは自信があります！ それ以外はまだまだ未熟ものですので、皆さまから吸収できることは吸収して、会社の成長に貢献していけたらと思います。 来年からよろしくお願いいたします！",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "messageTs": "1796538942.828229",
+          "threadTs": null,
+          "authorName": "山本実咲",
+          "permalink": null
+        }
+      ],
+      "searchText": "はじめまして！ 2027年2月から入社予定の山本 実咲（やまもと みさき）と申します！ 【出身】 山口県 下松市 【経歴】 新卒～2023/12 ・携帯販売代理店:wolf::cat: 店舗スタッフの業務、イベント企画・準備・運営、新卒採用の企業説明などやってました 2024/1～現在 ・SESエンジニア OutSystemsというローコードツールの技術者として、いろいろな案件にかかわりました (といってもほぼ基盤業務や、技術検証、研修補助なので開発はしてないです。。) 【趣味】 ・ゲーム！ FPSやRPGはじめ、TRPGやマダミスなどゲームと名の付くものは何でも好きです。 今はなんとなくではじめた「ホワイトアウトサバイバル」というスマホゲームに時間を吸われまくってます。 ゼルダの時のオカリナリメイクがやりたいので、落ち着いたらゆっくり手を出したいところです。 ・アニメや漫画 葬送のフリーレンが来年からアニメ3期？始まりますね、漫画も再開とのことなのでとても楽しみ 【ひとこと】 接客販売からエンジニアの世界に転職してまだ3年ほどです。 コミュニケーション力だけは自信があります！ それ以外はまだまだ未熟ものですので、皆さまから吸収できることは吸収して、会社の成長に貢献していけたらと思います。 来年からよろしくお願いいたします！\n自己紹介\nOther"
     }
   ]
 }

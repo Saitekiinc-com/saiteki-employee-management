@@ -3545,5 +3545,20 @@
     "values_and_motivators": null,
     "current_state": null,
     "slack_id": "U0CMR6GBW85"
+  },
+  {
+    "name": "山本実咲",
+    "job": "Other",
+    "isActive": true,
+    "createdAt": "2026-12-06T06:47:34.702Z",
+    "updatedAt": "2026-12-06T06:47:34.702Z",
+    "last_updated": "2026-12-06T06:47:34.702Z",
+    "overall_summary": "",
+    "personality_traits": null,
+    "work_styles_and_strengths": null,
+    "communication_patterns": null,
+    "values_and_motivators": null,
+    "current_state": null,
+    "slack_id": "U0CNG752B8D"
   }
 ]
