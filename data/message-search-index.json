@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-06T06:47:34.978Z",
+  "generatedAt": "2026-12-07T07:18:09.852Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -120603,6 +120603,146 @@
         }
       ],
       "searchText": "はじめまして！ 2027年2月から入社予定の山本 実咲（やまもと みさき）と申します！ 【出身】 山口県 下松市 【経歴】 新卒～2023/12 ・携帯販売代理店:wolf::cat: 店舗スタッフの業務、イベント企画・準備・運営、新卒採用の企業説明などやってました 2024/1～現在 ・SESエンジニア OutSystemsというローコードツールの技術者として、いろいろな案件にかかわりました (といってもほぼ基盤業務や、技術検証、研修補助なので開発はしてないです。。) 【趣味】 ・ゲーム！ FPSやRPGはじめ、TRPGやマダミスなどゲームと名の付くものは何でも好きです。 今はなんとなくではじめた「ホワイトアウトサバイバル」というスマホゲームに時間を吸われまくってます。 ゼルダの時のオカリナリメイクがやりたいので、落ち着いたらゆっくり手を出したいところです。 ・アニメや漫画 葬送のフリーレンが来年からアニメ3期？始まりますね、漫画も再開とのことなのでとても楽しみ 【ひとこと】 接客販売からエンジニアの世界に転職してまだ3年ほどです。 コミュニケーション力だけは自信があります！ それ以外はまだまだ未熟ものですので、皆さまから吸収できることは吸収して、会社の成長に貢献していけたらと思います。 来年からよろしくお願いいたします！\n自己紹介\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796544750.553589",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796544750.553589",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796544750.553589",
+      "timestamp": "2026-12-06T08:12:30.553Z",
+      "detailBullets": [
+        "<@U09NHL5HMRN> 福岡も同じくなんですか、、すごい！ &gt; 2列目で体ごと見上げる感じでずっと見てたらしく、完全に腰を痛めてました。 →そうそう、そんな席しか空いてなかったから超早朝の回でベストポジションを取って見たら、寝ましたw そのペースで見ていくと、年末に映画館に行けるぐらいの感じですかね！その頃には空きがあると思うのでじーさんの時間軸が一番勝ち組な気がします！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796544750.553589",
+          "text": "<@U09NHL5HMRN> 福岡も同じくなんですか、、すごい！ &gt; 2列目で体ごと見上げる感じでずっと見てたらしく、完全に腰を痛めてました。 →そうそう、そんな席しか空いてなかったから超早朝の回でベストポジションを取って見たら、寝ましたw そのペースで見ていくと、年末に映画館に行けるぐらいの感じですかね！その頃には空きがあると思うのでじーさんの時間軸が一番勝ち組な気がします！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796544750.553589",
+          "threadTs": "1796529373.343369",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09NHL5HMRN> 福岡も同じくなんですか、、すごい！ &gt; 2列目で体ごと見上げる感じでずっと見てたらしく、完全に腰を痛めてました。 →そうそう、そんな席しか空いてなかったから超早朝の回でベストポジションを取って見たら、寝ましたw そのペースで見ていくと、年末に映画館に行けるぐらいの感じですかね！その頃には空きがあると思うのでじーさんの時間軸が一番勝ち組な気がします！\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796544832.510059",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796544832.510059",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796544832.510059",
+      "timestamp": "2026-12-06T08:13:52.510Z",
+      "detailBullets": [
+        "<@U09MM9KS06S> おー、夕方の回が空いてましたか！羨ましいです！ え、お子さん2人も見れるんです？？僕、流行りに乗って一応みてるぐらいの感じですが、話されている内容が難しすぎて毎回よくわからないまま終わってまして笑 お子さんすごいなーと思いました！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796544832.510059",
+          "text": "<@U09MM9KS06S> おー、夕方の回が空いてましたか！羨ましいです！ え、お子さん2人も見れるんです？？僕、流行りに乗って一応みてるぐらいの感じですが、話されている内容が難しすぎて毎回よくわからないまま終わってまして笑 お子さんすごいなーと思いました！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796544832.510059",
+          "threadTs": "1796529373.343369",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MM9KS06S> おー、夕方の回が空いてましたか！羨ましいです！ え、お子さん2人も見れるんです？？僕、流行りに乗って一応みてるぐらいの感じですが、話されている内容が難しすぎて毎回よくわからないまま終わってまして笑 お子さんすごいなーと思いました！\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796559322.513189",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:田浦裕樹",
+      "personName": "田浦裕樹",
+      "slackIds": [
+        "U09MM9KS06S",
+        "U09822KG6DT"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796559322.513189",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796559322.513189",
+      "timestamp": "2026-12-06T12:15:22.513Z",
+      "detailBullets": [
+        "<@U09MGUVJ8BV> 下の子は渋々連れて行かれたんですがw 上の子はシーズン2のドラマを見てたので、行きたいと言ってました。 下の子はなんだかんだちゃんと最後まで見てましたが、内容は理解できたのか否か分からないそうですw 僕的にはドラマの時よりも冒険要素が強くて映画仕様のストーリーになってて面白かったと思います。 戸塚さんは途中寝たからよく分からなかったんだと思います:laughing:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796559322.513189",
+          "text": "<@U09MGUVJ8BV> 下の子は渋々連れて行かれたんですがw 上の子はシーズン2のドラマを見てたので、行きたいと言ってました。 下の子はなんだかんだちゃんと最後まで見てましたが、内容は理解できたのか否か分からないそうですw 僕的にはドラマの時よりも冒険要素が強くて映画仕様のストーリーになってて面白かったと思います。 戸塚さんは途中寝たからよく分からなかったんだと思います:laughing:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796559322.513189",
+          "threadTs": "1796529373.343369",
+          "authorName": "田浦裕樹",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MGUVJ8BV> 下の子は渋々連れて行かれたんですがw 上の子はシーズン2のドラマを見てたので、行きたいと言ってました。 下の子はなんだかんだちゃんと最後まで見てましたが、内容は理解できたのか否か分からないそうですw 僕的にはドラマの時よりも冒険要素が強くて映画仕様のストーリーになってて面白かったと思います。 戸塚さんは途中寝たからよく分からなかったんだと思います:laughing:\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1796598443.608089",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1796598443.608089",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1796598443.608089",
+      "timestamp": "2026-12-06T23:07:23.608Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-12-06_ 1. _バイブコーディングスタートアップ「Anything」が突然サービス終了_ └ 評価額1億ドルを達成した AI アプリビルダー「Anything」が、ローンチからわずか1年でサービスを廃止。競合激化と資金調達難が背景とされ、ユーザーは Replit への移行を推奨されている。AIアプリ生成市場のビジネス環境の厳しさを示す事例として注目される。 :link: <https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation|techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation> 2. _エージェント型コーディングが企業のガバ..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1796598443.608089",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-06_ 1. _バイブコーディングスタートアップ「Anything」が突然サービス終了_ └ 評価額1億ドルを達成した AI アプリビルダー「Anything」が、ローンチからわずか1年でサービスを廃止。競合激化と資金調達難が背景とされ、ユーザーは Replit への移行を推奨されている。AIアプリ生成市場のビジネス環境の厳しさを示す事例として注目される。 :link: <https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation|techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation> 2. _エージェント型コーディングが企業のガバナンスを追い越す — Coder社長がAWS re:Inventで警鐘_ └ AIエージェントが生み出すコードの量・速度が、企業の既存ガバナンスプロセス（コードレビュー・セキュリティポリシー等）を大幅に上回っている実態をCoder社長が指摘。機械生成コードを適切に管理する体制整備が急務と訴えた。 :link: <https://siliconangle.com/2026/12/04/agentic...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1796598443.608089",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-06_ 1. _バイブコーディングスタートアップ「Anything」が突然サービス終了_ └ 評価額1億ドルを達成した AI アプリビルダー「Anything」が、ローンチからわずか1年でサービスを廃止。競合激化と資金調達難が背景とされ、ユーザーは Replit への移行を推奨されている。AIアプリ生成市場のビジネス環境の厳しさを示す事例として注目される。 :link: <https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation|techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation> 2. _エージェント型コーディングが企業のガバナンスを追い越す — Coder社長がAWS re:Inventで警鐘_ └ AIエージェントが生み出すコードの量・速度が、企業の既存ガバナンスプロセス（コードレビュー・セキュリティポリシー等）を大幅に上回っている実態をCoder社長が指摘。機械生成コードを適切に管理する体制整備が急務と訴えた。 :link: <https://siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-govern-it-awsreinvent/|siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-govern-it-awsreinvent> 3. _AWS Greenlight: AIエージェントの行動を数学的に制御する新サービスがプレビュー公開_ └ AWSがre:Invent 2026でGreenlight（プレビュー）を発表。チームが自然言語でルールを記述するとオープンソースのDogwood言語に変換され、エージェントの思考ループ外から強制的に適用される。許可されていないツールやネットワーク先はデフォルトでブロックされ、AIエージェントのガバナンスを数学的に保証する。 :link: <https://geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue|geekwire.com/2026/with-greenlig...\nai駆動開発ネタ\n経営"
     }
   ]
 }
