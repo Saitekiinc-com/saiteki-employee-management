@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-07T07:18:09.852Z",
+  "generatedAt": "2026-12-08T10:29:39.459Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -120743,6 +120743,248 @@
         }
       ],
       "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-06_ 1. _バイブコーディングスタートアップ「Anything」が突然サービス終了_ └ 評価額1億ドルを達成した AI アプリビルダー「Anything」が、ローンチからわずか1年でサービスを廃止。競合激化と資金調達難が背景とされ、ユーザーは Replit への移行を推奨されている。AIアプリ生成市場のビジネス環境の厳しさを示す事例として注目される。 :link: <https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation|techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation> 2. _エージェント型コーディングが企業のガバナンスを追い越す — Coder社長がAWS re:Inventで警鐘_ └ AIエージェントが生み出すコードの量・速度が、企業の既存ガバナンスプロセス（コードレビュー・セキュリティポリシー等）を大幅に上回っている実態をCoder社長が指摘。機械生成コードを適切に管理する体制整備が急務と訴えた。 :link: <https://siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-govern-it-awsreinvent/|siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-govern-it-awsreinvent> 3. _AWS Greenlight: AIエージェントの行動を数学的に制御する新サービスがプレビュー公開_ └ AWSがre:Invent 2026でGreenlight（プレビュー）を発表。チームが自然言語でルールを記述するとオープンソースのDogwood言語に変換され、エージェントの思考ループ外から強制的に適用される。許可されていないツールやネットワーク先はデフォルトでブロックされ、AIエージェントのガバナンスを数学的に保証する。 :link: <https://geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue|geekwire.com/2026/with-greenlig...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796651224.875689",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:藤井芙美子",
+      "personName": "藤井芙美子",
+      "slackIds": [
+        "U0A9EE7HZ3P"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796651224.875689",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796651224.875689",
+      "timestamp": "2026-12-07T13:47:04.875Z",
+      "detailBullets": [
+        "映画が始発まちのカラオケボックスのような使い方w"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796651224.875689",
+          "text": "映画が始発まちのカラオケボックスのような使い方w",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796651224.875689",
+          "threadTs": "1796529373.343369",
+          "authorName": "藤井芙美子",
+          "permalink": null
+        }
+      ],
+      "searchText": "映画が始発まちのカラオケボックスのような使い方w\nソーシャル\nSales"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1796652147.073459",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:藤井芙美子",
+      "personName": "藤井芙美子",
+      "slackIds": [
+        "U0A9EE7HZ3P"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1796652147.073459",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1796652147.073459",
+      "timestamp": "2026-12-07T14:02:27.073Z",
+      "detailBullets": [
+        "皆さんこんばんは。 総務のニューフェイス、中臣さんからのアンケートに、回答していただけましたか？ 解答完了までに3分もかかりませんので、ご協力をよろしくお願いします:woman-bowing:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1796652147.073459",
+          "text": "皆さんこんばんは。 総務のニューフェイス、中臣さんからのアンケートに、回答していただけましたか？ 解答完了までに3分もかかりませんので、ご協力をよろしくお願いします:woman-bowing:",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1796652147.073459",
+          "threadTs": null,
+          "authorName": "藤井芙美子",
+          "permalink": null
+        }
+      ],
+      "searchText": "皆さんこんばんは。 総務のニューフェイス、中臣さんからのアンケートに、回答していただけましたか？ 解答完了までに3分もかかりませんので、ご協力をよろしくお願いします:woman-bowing:\nall-saiteki\nSales"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1796684579.295779",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1796684579.295779",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1796684579.295779",
+      "timestamp": "2026-12-07T23:02:59.295Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-12-07_ 1. _Claude AI・Claude Code 本日大規模障害発生→解消済み_ └ <http://月曜日の早朝からClaude.ai|xn--claude-953e1juin299bkba16tlqkj.ai>・Claude API・Claude Code・Claude Coworkで大規模な障害が発生。エラー「Claude is Busy Right Now」が多発したが、その後原因が特定され現在は完全復旧済み。重要な締め切り前は状況確認を推奨。 :link: <https://www.tokenpost.com/news/technology/70276|tokenpost.com/news/technology/70276> 2. _Claude Codeがフィードバック下書きにトークンを消費？開発者が疑惑を指摘_ └ ある開発者が、Claude Codeがユーザーに無断でフィードバック下書きの生成にトークンを使っている可能性を指摘（12/6）。まだ未確認だが、`/config`から`CLAUD..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1796684579.295779",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-07_ 1. _Claude AI・Claude Code 本日大規模障害発生→解消済み_ └ <http://月曜日の早朝からClaude.ai|xn--claude-953e1juin299bkba16tlqkj.ai>・Claude API・Claude Code・Claude Coworkで大規模な障害が発生。エラー「Claude is Busy Right Now」が多発したが、その後原因が特定され現在は完全復旧済み。重要な締め切り前は状況確認を推奨。 :link: <https://www.tokenpost.com/news/technology/70276|tokenpost.com/news/technology/70276> 2. _Claude Codeがフィードバック下書きにトークンを消費？開発者が疑惑を指摘_ └ ある開発者が、Claude Codeがユーザーに無断でフィードバック下書きの生成にトークンを使っている可能性を指摘（12/6）。まだ未確認だが、`/config`から`CLAUDE_CODE_SEND_FEEDBACK=0`で無効化できる。 :link: <https://www.zeniteq.com/news/developer-alleges-claude-code-spends-tokens-on-feedback-l95505|zeniteq.com/news/developer-alleges-claude-code-spends-tokens-on-feed...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1796684579.295779",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-07_ 1. _Claude AI・Claude Code 本日大規模障害発生→解消済み_ └ <http://月曜日の早朝からClaude.ai|xn--claude-953e1juin299bkba16tlqkj.ai>・Claude API・Claude Code・Claude Coworkで大規模な障害が発生。エラー「Claude is Busy Right Now」が多発したが、その後原因が特定され現在は完全復旧済み。重要な締め切り前は状況確認を推奨。 :link: <https://www.tokenpost.com/news/technology/70276|tokenpost.com/news/technology/70276> 2. _Claude Codeがフィードバック下書きにトークンを消費？開発者が疑惑を指摘_ └ ある開発者が、Claude Codeがユーザーに無断でフィードバック下書きの生成にトークンを使っている可能性を指摘（12/6）。まだ未確認だが、`/config`から`CLAUDE_CODE_SEND_FEEDBACK=0`で無効化できる。 :link: <https://www.zeniteq.com/news/developer-alleges-claude-code-spends-tokens-on-feedback-l95505|zeniteq.com/news/developer-alleges-claude-code-spends-tokens-on-feedback…> 3. _Claude Context Breakdown - セッションのコンテキスト消費をリアルタイム可視化_ └ 本日公開されたオープンソースMod。Claude Codeセッション中に何がコンテキストを占有しているかをリアルタイムで表示する。長期セッションのデバッグや最適化に活用できる。GitHubで公開中。 :link: <https://emergent.sh/news/claude-context-breakdown-tracks-claude-code|emergent.sh/news/claude-context-breakdown-tracks-claude-code> 4. _Grok Build（旧Cursor）でチームメートがクラウドエージェントを操作可能に_ └ Grok Build（12/7よりCursorがリブランド）が新機能を追加。Slack・Microsoft Teams・Linear・GitHub・Jiraから複数人がクラウドエージェントを共同操作できるようになった。チーム開発での活用が広がりそう。 :link: <https://ai...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1796694735.377619",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1796694735.377619",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1796694735.377619",
+      "timestamp": "2026-12-08T01:52:15.377Z",
+      "detailBullets": [
+        "おはようございます。 インフラ関連の攻撃事案で、Terraformを提供しているHashiCorp社がサプライチェーン攻撃されたと昨日公表されたため共有になります。 ざっくり、攻撃と事象の概要を解説すると、HashiCorp社の開発基盤側で利用しているGitHubのBotアカウントが不正アクセスされ、既存リポジトリに新規ブランチを作成後、認証情報を取得するプログラムとCI/CDを変更するプログラムが登録された結果、諸々の認証情報が奪取されたとのことです。 今のところ影響範囲が分かっていないとのことで、続報待ちですけど怖いですねー。 調査会社からも公表されてますが、現時点での対策としては12/5（不正アクセスされた日）以前のバージョンを使用し、設定ファイルでバージョンを固定すること、自動更新の停止など、とにかく影響範囲や問題ないことが公式に公表されるまでは不正アクセス前のバージョンを固定で使用することが現時点で利用者側でできる対策になります。もし、現場で利用している方でこの話が出ていなければ、プロジェクトで何らかの対策や方針を検討すべきかなと思います。 利用者側でセキュリティを強固に対..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1796694735.377619",
+          "text": "おはようございます。 インフラ関連の攻撃事案で、Terraformを提供しているHashiCorp社がサプライチェーン攻撃されたと昨日公表されたため共有になります。 ざっくり、攻撃と事象の概要を解説すると、HashiCorp社の開発基盤側で利用しているGitHubのBotアカウントが不正アクセスされ、既存リポジトリに新規ブランチを作成後、認証情報を取得するプログラムとCI/CDを変更するプログラムが登録された結果、諸々の認証情報が奪取されたとのことです。 今のところ影響範囲が分かっていないとのことで、続報待ちですけど怖いですねー。 調査会社からも公表されてますが、現時点での対策としては12/5（不正アクセスされた日）以前のバージョンを使用し、設定ファイルでバージョンを固定すること、自動更新の停止など、とにかく影響範囲や問題ないことが公式に公表されるまでは不正アクセス前のバージョンを固定で使用することが現時点で利用者側でできる対策になります。もし、現場で利用している方でこの話が出ていなければ、プロジェクトで何らかの対策や方針を検討すべきかなと思います。 利用者側でセキュリティを強固に対策してても、限界があるのがサプライチェーンの恐ろしさですね。。 <https://x.com/AikidoCommJP/status/2129887391007813939?a=QhjKZ8e7y6sBEzrRarM&s=19|https://x.com/AikidoCommJP/status/2129887391007813939?a=QhjKZ8e7y6sBEzrRarM&s=19>",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1796694735.377619",
+          "threadTs": "1796694735.377619",
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "おはようございます。 インフラ関連の攻撃事案で、Terraformを提供しているHashiCorp社がサプライチェーン攻撃されたと昨日公表されたため共有になります。 ざっくり、攻撃と事象の概要を解説すると、HashiCorp社の開発基盤側で利用しているGitHubのBotアカウントが不正アクセスされ、既存リポジトリに新規ブランチを作成後、認証情報を取得するプログラムとCI/CDを変更するプログラムが登録された結果、諸々の認証情報が奪取されたとのことです。 今のところ影響範囲が分かっていないとのことで、続報待ちですけど怖いですねー。 調査会社からも公表されてますが、現時点での対策としては12/5（不正アクセスされた日）以前のバージョンを使用し、設定ファイルでバージョンを固定すること、自動更新の停止など、とにかく影響範囲や問題ないことが公式に公表されるまでは不正アクセス前のバージョンを固定で使用することが現時点で利用者側でできる対策になります。もし、現場で利用している方でこの話が出ていなければ、プロジェクトで何らかの対策や方針を検討すべきかなと思います。 利用者側でセキュリティを強固に対策してても、限界があるのがサプライチェーンの恐ろしさですね。。 <https://x.com/AikidoCommJP/status/2129887391007813939?a=QhjKZ8e7y6sBEzrRarM&s=19|https://x.com/AikidoCommJP/status/2129887391007813939?a=QhjKZ8e7y6sBEzrRarM&s=19>\nall-saiteki\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1796704295.649319",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:田浦裕樹",
+      "personName": "田浦裕樹",
+      "slackIds": [
+        "U09MM9KS06S",
+        "U09822KG6DT"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1796704295.649319",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1796704295.649319",
+      "timestamp": "2026-12-08T04:31:35.649Z",
+      "detailBullets": [
+        "<@U09NHL5HMRN> お客様にも情報共有いただいてありがとうございます:pray:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1796704295.649319",
+          "text": "<@U09NHL5HMRN> お客様にも情報共有いただいてありがとうございます:pray:",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1796704295.649319",
+          "threadTs": "1796694735.377619",
+          "authorName": "田浦裕樹",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09NHL5HMRN> お客様にも情報共有いただいてありがとうございます:pray:\nall-saiteki\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1796704487.288549",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1796704487.288549",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1796704487.288549",
+      "timestamp": "2026-12-08T04:34:47.288Z",
+      "detailBullets": [
+        "<@U09MM9KS06S> いいえ、引き続き続報を注視したいと思います！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1796704487.288549",
+          "text": "<@U09MM9KS06S> いいえ、引き続き続報を注視したいと思います！",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1796704487.288549",
+          "threadTs": "1796694735.377619",
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MM9KS06S> いいえ、引き続き続報を注視したいと思います！\nall-saiteki\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796725101.403699",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:松井誠",
+      "personName": "松井誠",
+      "slackIds": [
+        "U0BBLLB4YE8"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796725101.403699",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796725101.403699",
+      "timestamp": "2026-12-08T10:18:21.403Z",
+      "detailBullets": [
+        "最近、日の落ちも早まり冷え込みが厳し昨今ですが皆様いかがでしょうか？ いつも独り言を呟いてる人です。 最近ものすごく質問なんですが、運用設計とかルール作りをするのは運用リーダの業務になりますでしょうか、 ここ最近自分がどの工程をしているのか迷子になってます 有識者の方がいましたらこれは何の工程に入るかご教授頂ければと思います。 では失礼します。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796725101.403699",
+          "text": "最近、日の落ちも早まり冷え込みが厳し昨今ですが皆様いかがでしょうか？ いつも独り言を呟いてる人です。 最近ものすごく質問なんですが、運用設計とかルール作りをするのは運用リーダの業務になりますでしょうか、 ここ最近自分がどの工程をしているのか迷子になってます 有識者の方がいましたらこれは何の工程に入るかご教授頂ければと思います。 では失礼します。",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796725101.403699",
+          "threadTs": null,
+          "authorName": "松井誠",
+          "permalink": null
+        }
+      ],
+      "searchText": "最近、日の落ちも早まり冷え込みが厳し昨今ですが皆様いかがでしょうか？ いつも独り言を呟いてる人です。 最近ものすごく質問なんですが、運用設計とかルール作りをするのは運用リーダの業務になりますでしょうか、 ここ最近自分がどの工程をしているのか迷子になってます 有識者の方がいましたらこれは何の工程に入るかご教授頂ければと思います。 では失礼します。\nソーシャル\nOther"
     }
   ]
 }
