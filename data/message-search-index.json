@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-08T10:29:39.459Z",
+  "generatedAt": "2026-12-09T10:37:56.644Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -120985,6 +120985,109 @@
         }
       ],
       "searchText": "最近、日の落ちも早まり冷え込みが厳し昨今ですが皆様いかがでしょうか？ いつも独り言を呟いてる人です。 最近ものすごく質問なんですが、運用設計とかルール作りをするのは運用リーダの業務になりますでしょうか、 ここ最近自分がどの工程をしているのか迷子になってます 有識者の方がいましたらこれは何の工程に入るかご教授頂ければと思います。 では失礼します。\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1796770996.350319",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1796770996.350319",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1796770996.350319",
+      "timestamp": "2026-12-08T23:03:16.350Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-12-08_ 1. _Anthropic 960名社会科学者のClaude Code試験結果が明らかに_ └ Anthropicがランダムに無償提供した社会科学者960名を6ヶ月追跡。プロジェクト着手数は14%増加したが、論文の投稿・提出数には有意差なし。AIが「作業着手」を後押しする一方、成果物の完成には別の壁がある可能性を示唆する研究結果。 :link: <https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers|thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers> 2. _Claude Code Desktop、エージェント実行中のリアルタイム軌道修正が可能に_ └ 最新アップデートで、実行中のサブエージェントにメッセージを送り再起動なしで処理を変更できる機能が追加。長..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1796770996.350319",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-08_ 1. _Anthropic 960名社会科学者のClaude Code試験結果が明らかに_ └ Anthropicがランダムに無償提供した社会科学者960名を6ヶ月追跡。プロジェクト着手数は14%増加したが、論文の投稿・提出数には有意差なし。AIが「作業着手」を後押しする一方、成果物の完成には別の壁がある可能性を示唆する研究結果。 :link: <https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers|thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers> 2. _Claude Code Desktop、エージェント実行中のリアルタイム軌道修正が可能に_ └ 最新アップデートで、実行中のサブエージェントにメッセージを送り再起動なしで処理を変更できる機能が追加。長時間のエージェントタスクで途中から指示を差し込める。CLAUDE.md ファイルの自動草案作成機能も同時追加。 :link: <https://alphasignal.ai/news/anthropic-s-claude-code-desktop-now-lets-developers-steer-ai-agents-mid-run|alphasignal.ai/news/anthropic-s-...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1796770996.350319",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-08_ 1. _Anthropic 960名社会科学者のClaude Code試験結果が明らかに_ └ Anthropicがランダムに無償提供した社会科学者960名を6ヶ月追跡。プロジェクト着手数は14%増加したが、論文の投稿・提出数には有意差なし。AIが「作業着手」を後押しする一方、成果物の完成には別の壁がある可能性を示唆する研究結果。 :link: <https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers|thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers> 2. _Claude Code Desktop、エージェント実行中のリアルタイム軌道修正が可能に_ └ 最新アップデートで、実行中のサブエージェントにメッセージを送り再起動なしで処理を変更できる機能が追加。長時間のエージェントタスクで途中から指示を差し込める。CLAUDE.md ファイルの自動草案作成機能も同時追加。 :link: <https://alphasignal.ai/news/anthropic-s-claude-code-desktop-now-lets-developers-steer-ai-agents-mid-run|alphasignal.ai/news/anthropic-s-claude-code-desktop-now-lets-developers-steer-ai-agents-mid-run> 3. _GitHits UpstreamBench 公開 — Claude CodeとCodexのモデルコストを12〜14%削減_ └ 新オープンベンチマーク「UpstreamBench」を提供するGitHitsが、Claude Codeでは12.5%、Codexでは13.9%のモデルコスト削減を達成と発表。複数モデルを横断比較できる公開ベンチマークとして注目。 :link: <https://www.streetinsider.com/Globe+Newswire/Claude+Code+and+Codex+ran+at+12.5%25+and+13.9%25+lower+model+costs,+respectively,+with+GitHits+in+a+new+open+benchmark/27443712.html|streetinsider.com/Globe+Newswire/…/27443712.html> 4. _Grok Build（旧...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09Q46YA4ER:1796779150.594079",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:黒岩悠貴",
+      "personName": "黒岩悠貴",
+      "slackIds": [
+        "U0CK8QUQZNX"
+      ],
+      "message": "message:primary:C09Q46YA4ER:1796779150.594079",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: 自己紹介",
+      "topicLabel": "自己紹介",
+      "messageTs": "1796779150.594079",
+      "timestamp": "2026-12-09T01:19:10.594Z",
+      "detailBullets": [
+        "はじめまして！ 2027年1月入社予定の黒岩 悠貴（くろいわ ゆうき）と申します。 ◆出身 茨城県筑西市 ◆経歴 弱電設備（電話・放送・消防・ネットワーク設備）の提案営業を6年ほど経験し、直近5年は営業と並行して、ネットワークの設計・構築・運用を担当してきました。 ホテルや製造工場、医療機関などのお客様のもとで、無線LANの導入やスイッチの入れ替え、障害対応に特に注力しておりました。 ◆趣味 サブスクで映画やアニメを観ること、プラモデル作り、温泉巡りが好きです。 ◆ひとこと ネットワークの知識と経験を土台に、品質を意識したITエンジニアとして成長し、貢献していくことを目標にしています。 現在はCCNAの取得に向けて学習しています。 これからどうぞよろしくお願いいたします！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09Q46YA4ER:1796779150.594079",
+          "text": "はじめまして！ 2027年1月入社予定の黒岩 悠貴（くろいわ ゆうき）と申します。 ◆出身 茨城県筑西市 ◆経歴 弱電設備（電話・放送・消防・ネットワーク設備）の提案営業を6年ほど経験し、直近5年は営業と並行して、ネットワークの設計・構築・運用を担当してきました。 ホテルや製造工場、医療機関などのお客様のもとで、無線LANの導入やスイッチの入れ替え、障害対応に特に注力しておりました。 ◆趣味 サブスクで映画やアニメを観ること、プラモデル作り、温泉巡りが好きです。 ◆ひとこと ネットワークの知識と経験を土台に、品質を意識したITエンジニアとして成長し、貢献していくことを目標にしています。 現在はCCNAの取得に向けて学習しています。 これからどうぞよろしくお願いいたします！",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "messageTs": "1796779150.594079",
+          "threadTs": null,
+          "authorName": "黒岩悠貴",
+          "permalink": null
+        }
+      ],
+      "searchText": "はじめまして！ 2027年1月入社予定の黒岩 悠貴（くろいわ ゆうき）と申します。 ◆出身 茨城県筑西市 ◆経歴 弱電設備（電話・放送・消防・ネットワーク設備）の提案営業を6年ほど経験し、直近5年は営業と並行して、ネットワークの設計・構築・運用を担当してきました。 ホテルや製造工場、医療機関などのお客様のもとで、無線LANの導入やスイッチの入れ替え、障害対応に特に注力しておりました。 ◆趣味 サブスクで映画やアニメを観ること、プラモデル作り、温泉巡りが好きです。 ◆ひとこと ネットワークの知識と経験を土台に、品質を意識したITエンジニアとして成長し、貢献していくことを目標にしています。 現在はCCNAの取得に向けて学習しています。 これからどうぞよろしくお願いいたします！\n自己紹介\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09Q46YA4ER:1796806469.596839",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:佐藤香織",
+      "personName": "佐藤香織",
+      "slackIds": [
+        "U0CQV6UCW2W"
+      ],
+      "message": "message:primary:C09Q46YA4ER:1796806469.596839",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: 自己紹介",
+      "topicLabel": "自己紹介",
+      "messageTs": "1796806469.596839",
+      "timestamp": "2026-12-09T08:54:29.596Z",
+      "detailBullets": [
+        "はじめまして。 2027年2月入社予定の佐藤香織(さとうかおり)と申します。 ■出身地 千葉県市原市 ■経歴 高校卒業後、10年ほど金融・大学・医療系を中心に、 様々なIT関連の仕事に従事しておりました。 要件定義～開発～運用保守そのほか新人研修まで経験ありです。 ■趣味 飼い猫と窓辺で日向ぼっこ ■一言 新しい技術に触れるのが好きです。 微力ながら全力を尽くして従事させていただきますのでよろしくお願いいたします。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09Q46YA4ER:1796806469.596839",
+          "text": "はじめまして。 2027年2月入社予定の佐藤香織(さとうかおり)と申します。 ■出身地 千葉県市原市 ■経歴 高校卒業後、10年ほど金融・大学・医療系を中心に、 様々なIT関連の仕事に従事しておりました。 要件定義～開発～運用保守そのほか新人研修まで経験ありです。 ■趣味 飼い猫と窓辺で日向ぼっこ ■一言 新しい技術に触れるのが好きです。 微力ながら全力を尽くして従事させていただきますのでよろしくお願いいたします。",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "messageTs": "1796806469.596839",
+          "threadTs": null,
+          "authorName": "佐藤香織",
+          "permalink": null
+        }
+      ],
+      "searchText": "はじめまして。 2027年2月入社予定の佐藤香織(さとうかおり)と申します。 ■出身地 千葉県市原市 ■経歴 高校卒業後、10年ほど金融・大学・医療系を中心に、 様々なIT関連の仕事に従事しておりました。 要件定義～開発～運用保守そのほか新人研修まで経験ありです。 ■趣味 飼い猫と窓辺で日向ぼっこ ■一言 新しい技術に触れるのが好きです。 微力ながら全力を尽くして従事させていただきますのでよろしくお願いいたします。\n自己紹介\nOther"
     }
   ]
 }

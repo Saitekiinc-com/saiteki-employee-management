@@ -3560,5 +3560,35 @@
     "values_and_motivators": null,
     "current_state": null,
     "slack_id": "U0CNG752B8D"
+  },
+  {
+    "name": "黒岩悠貴",
+    "job": "Other",
+    "isActive": true,
+    "createdAt": "2026-12-09T10:37:56.306Z",
+    "updatedAt": "2026-12-09T10:37:56.306Z",
+    "last_updated": "2026-12-09T10:37:56.306Z",
+    "overall_summary": "",
+    "personality_traits": null,
+    "work_styles_and_strengths": null,
+    "communication_patterns": null,
+    "values_and_motivators": null,
+    "current_state": null,
+    "slack_id": "U0CK8QUQZNX"
+  },
+  {
+    "name": "佐藤香織",
+    "job": "Other",
+    "isActive": true,
+    "createdAt": "2026-12-09T10:37:56.360Z",
+    "updatedAt": "2026-12-09T10:37:56.360Z",
+    "last_updated": "2026-12-09T10:37:56.360Z",
+    "overall_summary": "",
+    "personality_traits": null,
+    "work_styles_and_strengths": null,
+    "communication_patterns": null,
+    "values_and_motivators": null,
+    "current_state": null,
+    "slack_id": "U0CQV6UCW2W"
   }
 ]

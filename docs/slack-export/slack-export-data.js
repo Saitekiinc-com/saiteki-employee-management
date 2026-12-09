@@ -1,8 +1,8 @@
 window.SLACK_EXPORT_DATA = {
   "exportName": "data/slack-messages.jsonl",
-  "generatedAt": "2026-12-08T10:29:39.783Z",
+  "generatedAt": "2026-12-09T10:37:56.994Z",
   "channelCount": 15,
-  "totalMessages": 3776,
+  "totalMessages": 3779,
   "channels": [
     {
       "id": "C09N28KTKL1",
@@ -50111,11 +50111,51 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09Q46YA4ER:1796779150.594079",
+          "workspace": "primary",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "user": "U0CK8QUQZNX",
+          "userName": "黒岩悠貴",
+          "userRealName": "黒岩悠貴",
+          "text": "はじめまして！ 2027年1月入社予定の黒岩 悠貴（くろいわ ゆうき）と申します。 ◆出身 茨城県筑西市 ◆経歴 弱電設備（電話・放送・消防・ネットワーク設備）の提案営業を6年ほど経験し、直近5年は営業と並行して、ネットワークの設計・構築・運用を担当してきました。 ホテルや製造工場、医療機関などのお客様のもとで、無線LANの導入やスイッチの入れ替え、障害対応に特に注力しておりました。 ◆趣味 サブスクで映画やアニメを観ること、プラモデル作り、温泉巡りが好きです。 ◆ひとこと ネットワークの知識と経験を土台に、品質を意識したITエンジニアとして成長し、貢献していくことを目標にしています。 現在はCCNAの取得に向けて学習しています。 これからどうぞよろしくお願いいたします！",
+          "rawText": "はじめまして！\n 2027年1月入社予定の黒岩 悠貴（くろいわ ゆうき）と申します。\n◆出身\n 茨城県筑西市\n◆経歴\n 弱電設備（電話・放送・消防・ネットワーク設備）の提案営業を6年ほど経験し、直近5年は営業と並行して、ネットワークの設計・構築・運用を担当してきました。\n ホテルや製造工場、医療機関などのお客様のもとで、無線LANの導入やスイッチの入れ替え、障害対応に特に注力しておりました。\n◆趣味\n サブスクで映画やアニメを観ること、プラモデル作り、温泉巡りが好きです。\n◆ひとこと\n ネットワークの知識と経験を土台に、品質を意識したITエンジニアとして成長し、貢献していくことを目標にしています。\n 現在はCCNAの取得に向けて学習しています。\n これからどうぞよろしくお願いいたします！",
+          "messageTs": "1796779150.594079",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-09",
+          "timestamp": "2026-12-09T01:19:10.594Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
+        },
+        {
+          "id": "primary:C09Q46YA4ER:1796806469.596839",
+          "workspace": "primary",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "user": "U0CQV6UCW2W",
+          "userName": "佐藤香織",
+          "userRealName": "佐藤香織",
+          "text": "はじめまして。 2027年2月入社予定の佐藤香織(さとうかおり)と申します。 ■出身地 千葉県市原市 ■経歴 高校卒業後、10年ほど金融・大学・医療系を中心に、 様々なIT関連の仕事に従事しておりました。 要件定義～開発～運用保守そのほか新人研修まで経験ありです。 ■趣味 飼い猫と窓辺で日向ぼっこ ■一言 新しい技術に触れるのが好きです。 微力ながら全力を尽くして従事させていただきますのでよろしくお願いいたします。",
+          "rawText": "はじめまして。\n2027年2月入社予定の佐藤香織(さとうかおり)と申します。\n\n■出身地\n千葉県市原市\n\n■経歴\n高校卒業後、10年ほど金融・大学・医療系を中心に、\n様々なIT関連の仕事に従事しておりました。\n要件定義～開発～運用保守そのほか新人研修まで経験ありです。\n\n■趣味\n飼い猫と窓辺で日向ぼっこ\n\n■一言\n新しい技術に触れるのが好きです。\n微力ながら全力を尽くして従事させていただきますのでよろしくお願いいたします。",
+          "messageTs": "1796806469.596839",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-09",
+          "timestamp": "2026-12-09T08:54:29.596Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 545,
+      "messageCount": 547,
       "firstDate": "2025-11-02",
-      "lastDate": "2026-12-06"
+      "lastDate": "2026-12-09"
     },
     {
       "id": "C09MKT8QKAR",
@@ -68393,11 +68433,31 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09QXV3F8G0:1796770996.350319",
+          "workspace": "primary",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-08_ 1. _Anthropic 960名社会科学者のClaude Code試験結果が明らかに_ └ Anthropicがランダムに無償提供した社会科学者960名を6ヶ月追跡。プロジェクト着手数は14%増加したが、論文の投稿・提出数には有意差なし。AIが「作業着手」を後押しする一方、成果物の完成には別の壁がある可能性を示唆する研究結果。 :link: <https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers|thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers> 2. _Claude Code Desktop、エージェント実行中のリアルタイム軌道修正が可能に_ └ 最新アップデートで、実行中のサブエージェントにメッセージを送り再起動なしで処理を変更できる機能が追加。長時間のエージェントタスクで途中から指示を差し込める。CLAUDE.md ファイルの自動草案作成機能も同時追加。 :link: <https://alphasignal.ai/news/anthropic-s-claude-code-desktop-now-lets-developers-steer-ai-agents-mid-run|alphasignal.ai/news/anthropic-s-claude-code-desktop-now-lets-developers-steer-ai-agents-mid-run> 3. _GitHits UpstreamBench 公開 — Claude CodeとCodexのモデルコストを12〜14%削減_ └ 新オープンベンチマーク「UpstreamBench」を提供するGitHitsが、Claude Codeでは12.5%、Codexでは13.9%のモデルコスト削減を達成と発表。複数モデルを横断比較できる公開ベンチマークとして注目。 :link: <https://www.streetinsider.com/Globe+Newswire/Claude+Code+and+Codex+ran+at+12.5%25+and+13.9%25+lower+model+costs,+respectively,+with+GitHits+in+a+new+open+benchmark/27443712.html|streetinsider.com/Globe+Newswire/…/27443712.html> 4. _Grok Build（旧Cursor）が12月7日より正式稼働 — @Build移行と /import-claude に注目_ └ SpaceX傘下でCursorが「Grok Build」として12月7日から正式稼働。SlackやGitHubでのタグは@Buildに変更。`/import-claude` コマンドでClaude Codeの権限・環境変数・MCPサーバー・フックをそのまま引き継ぎ可能。OpenAIモデルも継続提供。 :link: <https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/|engadget.com/2331630/cursor-has-been-officially-grok-ified> *使用して送信されました* <@U0CJM55UBB8>",
+          "rawText": ":newspaper: _AI駆動開発 ニュース - 2026-12-08_\n\n1. _Anthropic 960名社会科学者のClaude Code試験結果が明らかに_\n└ Anthropicがランダムに無償提供した社会科学者960名を6ヶ月追跡。プロジェクト着手数は14%増加したが、論文の投稿・提出数には有意差なし。AIが「作業着手」を後押しする一方、成果物の完成には別の壁がある可能性を示唆する研究結果。\n:link: <https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers|thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers>\n2. _Claude Code Desktop、エージェント実行中のリアルタイム軌道修正が可能に_\n└ 最新アップデートで、実行中のサブエージェントにメッセージを送り再起動なしで処理を変更できる機能が追加。長時間のエージェントタスクで途中から指示を差し込める。CLAUDE.md ファイルの自動草案作成機能も同時追加。\n:link: <https://alphasignal.ai/news/anthropic-s-claude-code-desktop-now-lets-developers-steer-ai-agents-mid-run|alphasignal.ai/news/anthropic-s-claude-code-desktop-now-lets-developers-steer-ai-agents-mid-run>\n3. _GitHits UpstreamBench 公開 — Claude CodeとCodexのモデルコストを12〜14%削減_\n└ 新オープンベンチマーク「UpstreamBench」を提供するGitHitsが、Claude Codeでは12.5%、Codexでは13.9%のモデルコスト削減を達成と発表。複数モデルを横断比較できる公開ベンチマークとして注目。\n:link: <https://www.streetinsider.com/Globe+Newswire/Claude+Code+and+Codex+ran+at+12.5%25+and+13.9%25+lower+model+costs,+respectively,+with+GitHits+in+a+new+open+benchmark/27443712.html|streetinsider.com/Globe+Newswire/…/27443712.html>\n4. _Grok Build（旧Cursor）が12月7日より正式稼働 — @Build移行と /import-claude に注目_\n└ SpaceX傘下でCursorが「Grok Build」として12月7日から正式稼働。SlackやGitHubでのタグは@Buildに変更。`/import-claude` コマンドでClaude Codeの権限・環境変数・MCPサーバー・フックをそのまま引き継ぎ可能。OpenAIモデルも継続提供。\n:link: <https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/|engadget.com/2331630/cursor-has-been-officially-grok-ified> *使用して送信されました* <@U0CJM55UBB8>",
+          "messageTs": "1796770996.350319",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-08",
+          "timestamp": "2026-12-08T23:03:16.350Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 407,
+      "messageCount": 408,
       "firstDate": "2025-11-01",
-      "lastDate": "2026-12-07"
+      "lastDate": "2026-12-08"
     },
     {
       "id": "C0AARGDBC3V",
