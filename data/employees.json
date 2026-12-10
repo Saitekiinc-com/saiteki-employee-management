@@ -3590,5 +3590,20 @@
     "values_and_motivators": null,
     "current_state": null,
     "slack_id": "U0CQV6UCW2W"
+  },
+  {
+    "name": "山本優矢",
+    "job": "Other",
+    "isActive": true,
+    "createdAt": "2026-12-10T13:54:25.696Z",
+    "updatedAt": "2026-12-10T13:54:25.696Z",
+    "last_updated": "2026-12-10T13:54:25.696Z",
+    "overall_summary": "",
+    "personality_traits": null,
+    "work_styles_and_strengths": null,
+    "communication_patterns": null,
+    "values_and_motivators": null,
+    "current_state": null,
+    "slack_id": "U0CMD6KGV6J"
   }
 ]

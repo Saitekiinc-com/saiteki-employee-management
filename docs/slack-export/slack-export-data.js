@@ -1,8 +1,8 @@
 window.SLACK_EXPORT_DATA = {
   "exportName": "data/slack-messages.jsonl",
-  "generatedAt": "2026-12-09T10:37:56.994Z",
+  "generatedAt": "2026-12-10T13:54:26.147Z",
   "channelCount": 15,
-  "totalMessages": 3779,
+  "totalMessages": 3783,
   "channels": [
     {
       "id": "C09N28KTKL1",
@@ -50151,11 +50151,31 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09Q46YA4ER:1796902238.436819",
+          "workspace": "primary",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "user": "U0CMD6KGV6J",
+          "userName": "山本優矢",
+          "userRealName": "山本優矢",
+          "text": "初めまして！ 2027年1月入社予定の山本 優矢(やまもと まさや)と申します。 ■出身地 東京都 ■経歴 QAエンジニアとして3年ちょっとの経験があります。 ■趣味 趣味はゲームです。昔は対人ゲームをよく遊んでいましたが、今は自分のペースで楽しめるゲームが好きです。『Slay the Spire 2』のマルチプレイや『サイバーパンク2077』などをプレイしています。 ■ひとこと これまでのQA経験を活かしながら、新しいことにも積極的に挑戦し、貢献していきたいと思っています。よろしくお願いします！",
+          "rawText": "初めまして！\n2027年1月入社予定の山本 優矢(やまもと まさや)と申します。\n\n■出身地\n東京都\n\n■経歴\nQAエンジニアとして3年ちょっとの経験があります。\n\n■趣味\n趣味はゲームです。昔は対人ゲームをよく遊んでいましたが、今は自分のペースで楽しめるゲームが好きです。『Slay the Spire 2』のマルチプレイや『サイバーパンク2077』などをプレイしています。\n\n■ひとこと\nこれまでのQA経験を活かしながら、新しいことにも積極的に挑戦し、貢献していきたいと思っています。よろしくお願いします！",
+          "messageTs": "1796902238.436819",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-10",
+          "timestamp": "2026-12-10T11:30:38.436Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 547,
+      "messageCount": 548,
       "firstDate": "2025-11-02",
-      "lastDate": "2026-12-09"
+      "lastDate": "2026-12-10"
     },
     {
       "id": "C09MKT8QKAR",
@@ -60282,11 +60302,51 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09MKT8QKAR:1796860608.601649",
+          "workspace": "primary",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "user": "U09NHL5HMRN",
+          "userName": "青木淳一郎",
+          "userRealName": "青木淳一郎",
+          "text": "続報です。 悪い方向に進展ということで、HCP Terraformも不正アクセスされたようで、サービス停止になりました。 HCP TerraformはSaaSのTerraformなので、ローカルや自前のクラウド基盤上で実行する自己管理型のTerraformは使えますが、被害が広がっているのが非常に気になります。 <https://x.com/AikidoCommJP/status/2130723685157990405?a=0uNYe3j0jSsjaK-ci98&s=19|https://x.com/AikidoCommJP/status/2130723685157990405?a=0uNYe3j0jSsjaK-ci98&s=19>",
+          "rawText": "続報です。\n悪い方向に進展ということで、HCP Terraformも不正アクセスされたようで、サービス停止になりました。\nHCP TerraformはSaaSのTerraformなので、ローカルや自前のクラウド基盤上で実行する自己管理型のTerraformは使えますが、被害が広がっているのが非常に気になります。\n<https://x.com/AikidoCommJP/status/2130723685157990405?a=0uNYe3j0jSsjaK-ci98&s=19|https://x.com/AikidoCommJP/status/2130723685157990405?a=0uNYe3j0jSsjaK-ci98&s=19>",
+          "messageTs": "1796860608.601649",
+          "threadTs": "1796694735.377619",
+          "parentUserId": "U09NHL5HMRN",
+          "subtype": null,
+          "date": "2026-12-09",
+          "timestamp": "2026-12-09T23:56:48.601Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
+        },
+        {
+          "id": "primary:C09MKT8QKAR:1796873540.384169",
+          "workspace": "primary",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "user": "U0A9EE7HZ3P",
+          "userName": "藤井芙美子",
+          "userRealName": "藤井芙美子",
+          "text": "<!channel> *☆最近ご入社された皆さん* *☆これからご入社される皆さん* *☆まだ住民税を特別徴収(給与天引き)にしていない皆さん* *住民税特別徴収(給与天引き)への切り替えをお願い致します。* まだ住民税を普通納税している人(自分で納付している人)、 前職で特別徴収(給与天引き)していたけど、自宅へ普通納税納付書が届いた人はいらっしゃいませんか？ 住民税の納付書がお手元にある方は、「99_お名前」のチャンネルから総務までご連絡ください！",
+          "rawText": "<!channel>\n*☆最近ご入社された皆さん*\n*☆これからご入社される皆さん*\n*☆まだ住民税を特別徴収(給与天引き)にしていない皆さん*\n\n*住民税特別徴収(給与天引き)への切り替えをお願い致します。*\nまだ住民税を普通納税している人(自分で納付している人)、\n前職で特別徴収(給与天引き)していたけど、自宅へ普通納税納付書が届いた人はいらっしゃいませんか？\n\n住民税の納付書がお手元にある方は、「99_お名前」のチャンネルから総務までご連絡ください！",
+          "messageTs": "1796873540.384169",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-10",
+          "timestamp": "2026-12-10T03:32:20.384Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 506,
+      "messageCount": 508,
       "firstDate": "2025-10-21",
-      "lastDate": "2026-12-08"
+      "lastDate": "2026-12-10"
     },
     {
       "id": "C09QXV3F8G0",
@@ -68453,11 +68513,31 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09QXV3F8G0:1796857459.149539",
+          "workspace": "primary",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-09_ 1. _Anthropicが暗号解読用途をClaudeの使用ポリシーで禁止_ └ Anthropicが使用ポリシーを更新し、広く普及した暗号方式の新たな解読手法開発にClaudeを利用することを禁止した。対象は攻撃的な暗号解読（クリプトアナリシス）で、コードのセキュリティ監査・テストなど防御的用途は引き続き許可される。AI駆動開発ツールの悪用リスクへの対応として注目。 :link: <https://www.technology.org/2026/12/09/anthropic-bans-claude-code-breaking-cryptanalysis-usage-policy/|technology.org/2026/12/09/anthropic-bans-claude-code-breaking-cryptanalysis-usage-policy> 2. _GitHub Copilot CLIがHugging Face Harness Leaderboardで首位タイ_ └ GitHub Copilot CLIがHugging FaceのHarness Leaderboardで、オープンソースのターミナルエージェント「OpenCode」と同率1位（52.3% vs 52.0%）を獲得。5つのオープンモデルで評価した結果で、先週のCopilot Fusion（コーディングエージェントIndex首位）に続き、GitHub Copilotファミリーがベンチマーク上位を独占する展開に。 :link: <https://tokenpost.com/news/technology/70833|tokenpost.com/news/technology/70833> 3. _GitHub Copilot Fusionが全Copilotプランで一般提供（GA）開始_ └ GitHubのAIコーディングエージェント「Copilot Fusion」が12月7日より全Copilotプランで一般提供（GA）開始。9月のリサーチプレビューから約3ヶ月でGAに到達。コーディングエージェントベンチマーク（Artificial Analysis Coding Agent Index v2.1）では、Claude Code Opus 5.5の約1/3のコスト（$4.13/タスク vs $12.61/タスク）でトップスコア60点を獲得しており、コスト効率でも注目が集まっている。 :link: <https://appdevelopermagazine.com/github-copilot-fusion-reaches-all-plans/|appdevelopermagazine.com/github-copilot-fusion-reaches-all-plans> *使用して送信されました* <@U0CJM55UBB8>",
+          "rawText": ":newspaper: _AI駆動開発 ニュース - 2026-12-09_\n\n1. _Anthropicが暗号解読用途をClaudeの使用ポリシーで禁止_\n└ Anthropicが使用ポリシーを更新し、広く普及した暗号方式の新たな解読手法開発にClaudeを利用することを禁止した。対象は攻撃的な暗号解読（クリプトアナリシス）で、コードのセキュリティ監査・テストなど防御的用途は引き続き許可される。AI駆動開発ツールの悪用リスクへの対応として注目。\n:link: <https://www.technology.org/2026/12/09/anthropic-bans-claude-code-breaking-cryptanalysis-usage-policy/|technology.org/2026/12/09/anthropic-bans-claude-code-breaking-cryptanalysis-usage-policy>\n2. _GitHub Copilot CLIがHugging Face Harness Leaderboardで首位タイ_\n└ GitHub Copilot CLIがHugging FaceのHarness Leaderboardで、オープンソースのターミナルエージェント「OpenCode」と同率1位（52.3% vs 52.0%）を獲得。5つのオープンモデルで評価した結果で、先週のCopilot Fusion（コーディングエージェントIndex首位）に続き、GitHub Copilotファミリーがベンチマーク上位を独占する展開に。\n:link: <https://tokenpost.com/news/technology/70833|tokenpost.com/news/technology/70833>\n3. _GitHub Copilot Fusionが全Copilotプランで一般提供（GA）開始_\n└ GitHubのAIコーディングエージェント「Copilot Fusion」が12月7日より全Copilotプランで一般提供（GA）開始。9月のリサーチプレビューから約3ヶ月でGAに到達。コーディングエージェントベンチマーク（Artificial Analysis Coding Agent Index v2.1）では、Claude Code Opus 5.5の約1/3のコスト（$4.13/タスク vs $12.61/タスク）でトップスコア60点を獲得しており、コスト効率でも注目が集まっている。\n:link: <https://appdevelopermagazine.com/github-copilot-fusion-reaches-all-plans/|appdevelopermagazine.com/github-copilot-fusion-reaches-all-plans> *使用して送信されました* <@U0CJM55UBB8>",
+          "messageTs": "1796857459.149539",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-09",
+          "timestamp": "2026-12-09T23:04:19.149Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 408,
+      "messageCount": 409,
       "firstDate": "2025-11-01",
-      "lastDate": "2026-12-08"
+      "lastDate": "2026-12-09"
     },
     {
       "id": "C0AARGDBC3V",

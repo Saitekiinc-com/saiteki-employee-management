@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-09T10:37:56.644Z",
+  "generatedAt": "2026-12-10T13:54:25.899Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -121088,6 +121088,144 @@
         }
       ],
       "searchText": "はじめまして。 2027年2月入社予定の佐藤香織(さとうかおり)と申します。 ■出身地 千葉県市原市 ■経歴 高校卒業後、10年ほど金融・大学・医療系を中心に、 様々なIT関連の仕事に従事しておりました。 要件定義～開発～運用保守そのほか新人研修まで経験ありです。 ■趣味 飼い猫と窓辺で日向ぼっこ ■一言 新しい技術に触れるのが好きです。 微力ながら全力を尽くして従事させていただきますのでよろしくお願いいたします。\n自己紹介\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1796857459.149539",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1796857459.149539",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1796857459.149539",
+      "timestamp": "2026-12-09T23:04:19.149Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-12-09_ 1. _Anthropicが暗号解読用途をClaudeの使用ポリシーで禁止_ └ Anthropicが使用ポリシーを更新し、広く普及した暗号方式の新たな解読手法開発にClaudeを利用することを禁止した。対象は攻撃的な暗号解読（クリプトアナリシス）で、コードのセキュリティ監査・テストなど防御的用途は引き続き許可される。AI駆動開発ツールの悪用リスクへの対応として注目。 :link: <https://www.technology.org/2026/12/09/anthropic-bans-claude-code-breaking-cryptanalysis-usage-policy/|technology.org/2026/12/09/anthropic-bans-claude-code-breaking-cryptanalysis-usage-policy> 2. _GitHub Copilot CLIがHugging Face Harness Leaderboardで首位タイ_ └ GitHub Cop..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1796857459.149539",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-09_ 1. _Anthropicが暗号解読用途をClaudeの使用ポリシーで禁止_ └ Anthropicが使用ポリシーを更新し、広く普及した暗号方式の新たな解読手法開発にClaudeを利用することを禁止した。対象は攻撃的な暗号解読（クリプトアナリシス）で、コードのセキュリティ監査・テストなど防御的用途は引き続き許可される。AI駆動開発ツールの悪用リスクへの対応として注目。 :link: <https://www.technology.org/2026/12/09/anthropic-bans-claude-code-breaking-cryptanalysis-usage-policy/|technology.org/2026/12/09/anthropic-bans-claude-code-breaking-cryptanalysis-usage-policy> 2. _GitHub Copilot CLIがHugging Face Harness Leaderboardで首位タイ_ └ GitHub Copilot CLIがHugging FaceのHarness Leaderboardで、オープンソースのターミナルエージェント「OpenCode」と同率1位（52.3% vs 52.0%）を獲得。5つのオープンモデルで評価した結果で、先週のCopilot Fusion（コーディングエージェントIndex首位）に続き、GitHub Copilotファミリーがベンチマーク上位を独占する展開に。 :lin...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1796857459.149539",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-09_ 1. _Anthropicが暗号解読用途をClaudeの使用ポリシーで禁止_ └ Anthropicが使用ポリシーを更新し、広く普及した暗号方式の新たな解読手法開発にClaudeを利用することを禁止した。対象は攻撃的な暗号解読（クリプトアナリシス）で、コードのセキュリティ監査・テストなど防御的用途は引き続き許可される。AI駆動開発ツールの悪用リスクへの対応として注目。 :link: <https://www.technology.org/2026/12/09/anthropic-bans-claude-code-breaking-cryptanalysis-usage-policy/|technology.org/2026/12/09/anthropic-bans-claude-code-breaking-cryptanalysis-usage-policy> 2. _GitHub Copilot CLIがHugging Face Harness Leaderboardで首位タイ_ └ GitHub Copilot CLIがHugging FaceのHarness Leaderboardで、オープンソースのターミナルエージェント「OpenCode」と同率1位（52.3% vs 52.0%）を獲得。5つのオープンモデルで評価した結果で、先週のCopilot Fusion（コーディングエージェントIndex首位）に続き、GitHub Copilotファミリーがベンチマーク上位を独占する展開に。 :link: <https://tokenpost.com/news/technology/70833|tokenpost.com/news/technology/70833> 3. _GitHub Copilot Fusionが全Copilotプランで一般提供（GA）開始_ └ GitHubのAIコーディングエージェント「Copilot Fusion」が12月7日より全Copilotプランで一般提供（GA）開始。9月のリサーチプレビューから約3ヶ月でGAに到達。コーディングエージェントベンチマーク（Artificial Analysis Coding Agent Index v2.1）では、Claude Code Opus 5.5の約1/3のコスト（$4.13/タスク vs $12.61/タスク）でトップスコア60点を獲得しており、コスト効率でも注目が集まっている。 :link: <https://appdevelopermagazine.com/github-copilot-fusion-reaches-all-plans/|appdevelopermagazine.com/github-...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1796860608.601649",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1796860608.601649",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1796860608.601649",
+      "timestamp": "2026-12-09T23:56:48.601Z",
+      "detailBullets": [
+        "続報です。 悪い方向に進展ということで、HCP Terraformも不正アクセスされたようで、サービス停止になりました。 HCP TerraformはSaaSのTerraformなので、ローカルや自前のクラウド基盤上で実行する自己管理型のTerraformは使えますが、被害が広がっているのが非常に気になります。 <https://x.com/AikidoCommJP/status/2130723685157990405?a=0uNYe3j0jSsjaK-ci98&s=19|https://x.com/AikidoCommJP/status/2130723685157990405?a=0uNYe3j0jSsjaK-ci98&s=19>"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1796860608.601649",
+          "text": "続報です。 悪い方向に進展ということで、HCP Terraformも不正アクセスされたようで、サービス停止になりました。 HCP TerraformはSaaSのTerraformなので、ローカルや自前のクラウド基盤上で実行する自己管理型のTerraformは使えますが、被害が広がっているのが非常に気になります。 <https://x.com/AikidoCommJP/status/2130723685157990405?a=0uNYe3j0jSsjaK-ci98&s=19|https://x.com/AikidoCommJP/status/2130723685157990405?a=0uNYe3j0jSsjaK-ci98&s=19>",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1796860608.601649",
+          "threadTs": "1796694735.377619",
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "続報です。 悪い方向に進展ということで、HCP Terraformも不正アクセスされたようで、サービス停止になりました。 HCP TerraformはSaaSのTerraformなので、ローカルや自前のクラウド基盤上で実行する自己管理型のTerraformは使えますが、被害が広がっているのが非常に気になります。 <https://x.com/AikidoCommJP/status/2130723685157990405?a=0uNYe3j0jSsjaK-ci98&s=19|https://x.com/AikidoCommJP/status/2130723685157990405?a=0uNYe3j0jSsjaK-ci98&s=19>\nall-saiteki\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1796873540.384169",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:藤井芙美子",
+      "personName": "藤井芙美子",
+      "slackIds": [
+        "U0A9EE7HZ3P"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1796873540.384169",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1796873540.384169",
+      "timestamp": "2026-12-10T03:32:20.384Z",
+      "detailBullets": [
+        "<!channel> *☆最近ご入社された皆さん* *☆これからご入社される皆さん* *☆まだ住民税を特別徴収(給与天引き)にしていない皆さん* *住民税特別徴収(給与天引き)への切り替えをお願い致します。* まだ住民税を普通納税している人(自分で納付している人)、 前職で特別徴収(給与天引き)していたけど、自宅へ普通納税納付書が届いた人はいらっしゃいませんか？ 住民税の納付書がお手元にある方は、「99_お名前」のチャンネルから総務までご連絡ください！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1796873540.384169",
+          "text": "<!channel> *☆最近ご入社された皆さん* *☆これからご入社される皆さん* *☆まだ住民税を特別徴収(給与天引き)にしていない皆さん* *住民税特別徴収(給与天引き)への切り替えをお願い致します。* まだ住民税を普通納税している人(自分で納付している人)、 前職で特別徴収(給与天引き)していたけど、自宅へ普通納税納付書が届いた人はいらっしゃいませんか？ 住民税の納付書がお手元にある方は、「99_お名前」のチャンネルから総務までご連絡ください！",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1796873540.384169",
+          "threadTs": null,
+          "authorName": "藤井芙美子",
+          "permalink": null
+        }
+      ],
+      "searchText": "<!channel> *☆最近ご入社された皆さん* *☆これからご入社される皆さん* *☆まだ住民税を特別徴収(給与天引き)にしていない皆さん* *住民税特別徴収(給与天引き)への切り替えをお願い致します。* まだ住民税を普通納税している人(自分で納付している人)、 前職で特別徴収(給与天引き)していたけど、自宅へ普通納税納付書が届いた人はいらっしゃいませんか？ 住民税の納付書がお手元にある方は、「99_お名前」のチャンネルから総務までご連絡ください！\nall-saiteki\nSales"
+    },
+    {
+      "@id": "search-message:primary:C09Q46YA4ER:1796902238.436819",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:山本優矢",
+      "personName": "山本優矢",
+      "slackIds": [
+        "U0CMD6KGV6J"
+      ],
+      "message": "message:primary:C09Q46YA4ER:1796902238.436819",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: 自己紹介",
+      "topicLabel": "自己紹介",
+      "messageTs": "1796902238.436819",
+      "timestamp": "2026-12-10T11:30:38.436Z",
+      "detailBullets": [
+        "初めまして！ 2027年1月入社予定の山本 優矢(やまもと まさや)と申します。 ■出身地 東京都 ■経歴 QAエンジニアとして3年ちょっとの経験があります。 ■趣味 趣味はゲームです。昔は対人ゲームをよく遊んでいましたが、今は自分のペースで楽しめるゲームが好きです。『Slay the Spire 2』のマルチプレイや『サイバーパンク2077』などをプレイしています。 ■ひとこと これまでのQA経験を活かしながら、新しいことにも積極的に挑戦し、貢献していきたいと思っています。よろしくお願いします！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09Q46YA4ER:1796902238.436819",
+          "text": "初めまして！ 2027年1月入社予定の山本 優矢(やまもと まさや)と申します。 ■出身地 東京都 ■経歴 QAエンジニアとして3年ちょっとの経験があります。 ■趣味 趣味はゲームです。昔は対人ゲームをよく遊んでいましたが、今は自分のペースで楽しめるゲームが好きです。『Slay the Spire 2』のマルチプレイや『サイバーパンク2077』などをプレイしています。 ■ひとこと これまでのQA経験を活かしながら、新しいことにも積極的に挑戦し、貢献していきたいと思っています。よろしくお願いします！",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "messageTs": "1796902238.436819",
+          "threadTs": null,
+          "authorName": "山本優矢",
+          "permalink": null
+        }
+      ],
+      "searchText": "初めまして！ 2027年1月入社予定の山本 優矢(やまもと まさや)と申します。 ■出身地 東京都 ■経歴 QAエンジニアとして3年ちょっとの経験があります。 ■趣味 趣味はゲームです。昔は対人ゲームをよく遊んでいましたが、今は自分のペースで楽しめるゲームが好きです。『Slay the Spire 2』のマルチプレイや『サイバーパンク2077』などをプレイしています。 ■ひとこと これまでのQA経験を活かしながら、新しいことにも積極的に挑戦し、貢献していきたいと思っています。よろしくお願いします！\n自己紹介\nOther"
     }
   ]
 }
