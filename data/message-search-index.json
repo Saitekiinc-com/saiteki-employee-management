@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-10T13:54:25.899Z",
+  "generatedAt": "2026-12-11T14:26:28.462Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -121226,6 +121226,178 @@
         }
       ],
       "searchText": "初めまして！ 2027年1月入社予定の山本 優矢(やまもと まさや)と申します。 ■出身地 東京都 ■経歴 QAエンジニアとして3年ちょっとの経験があります。 ■趣味 趣味はゲームです。昔は対人ゲームをよく遊んでいましたが、今は自分のペースで楽しめるゲームが好きです。『Slay the Spire 2』のマルチプレイや『サイバーパンク2077』などをプレイしています。 ■ひとこと これまでのQA経験を活かしながら、新しいことにも積極的に挑戦し、貢献していきたいと思っています。よろしくお願いします！\n自己紹介\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1796943796.316479",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1796943796.316479",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1796943796.316479",
+      "timestamp": "2026-12-10T23:03:16.316Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-12-10_ 1. _GitHub Copilot、プログラマティックなツール呼び出しのパブリックプレビューを開始_ └ GitHub CopilotのCLI・アプリ・SDKで「プログラマティックツール呼び出し」のオプトインパブリックプレビューが公開された。モデルがJavaScriptプログラムを1ステップで実行することで、ツール呼び出しごとに追加のモデルラウンドトリップが不要になる。エージェント実行の高速化と効率化が期待される。 :link: <https://letsdatascience.com/news/github-copilot-adds-opt-in-programmatic-tool-calling-in-publ-6080d949|letsdatascience.com/news/github-copilot-adds-opt-in-programmatic-tool-calling-in-publ…> 2. _GitHub CopilotアプリがWord・Excel・PowerPointファイルの作成..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1796943796.316479",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-10_ 1. _GitHub Copilot、プログラマティックなツール呼び出しのパブリックプレビューを開始_ └ GitHub CopilotのCLI・アプリ・SDKで「プログラマティックツール呼び出し」のオプトインパブリックプレビューが公開された。モデルがJavaScriptプログラムを1ステップで実行することで、ツール呼び出しごとに追加のモデルラウンドトリップが不要になる。エージェント実行の高速化と効率化が期待される。 :link: <https://letsdatascience.com/news/github-copilot-adds-opt-in-programmatic-tool-calling-in-publ-6080d949|letsdatascience.com/news/github-copilot-adds-opt-in-programmatic-tool-calling-in-publ…> 2. _GitHub CopilotアプリがWord・Excel・PowerPointファイルの作成・編集に対応_ └ GitHub CopilotデスクトップアプリにOfficeファイルの作成・編集機能がパブリックプレビューとして追加された。サイドバイサイドのキャンバスでファイルを操作できる。ファイル作成・編集にはMicrosoft 365 Copilotライセンスが必要で、Business/Enterpriseでは既定でオフ。 :link: <https://www.neowin.net/n...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1796943796.316479",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-10_ 1. _GitHub Copilot、プログラマティックなツール呼び出しのパブリックプレビューを開始_ └ GitHub CopilotのCLI・アプリ・SDKで「プログラマティックツール呼び出し」のオプトインパブリックプレビューが公開された。モデルがJavaScriptプログラムを1ステップで実行することで、ツール呼び出しごとに追加のモデルラウンドトリップが不要になる。エージェント実行の高速化と効率化が期待される。 :link: <https://letsdatascience.com/news/github-copilot-adds-opt-in-programmatic-tool-calling-in-publ-6080d949|letsdatascience.com/news/github-copilot-adds-opt-in-programmatic-tool-calling-in-publ…> 2. _GitHub CopilotアプリがWord・Excel・PowerPointファイルの作成・編集に対応_ └ GitHub CopilotデスクトップアプリにOfficeファイルの作成・編集機能がパブリックプレビューとして追加された。サイドバイサイドのキャンバスでファイルを操作できる。ファイル作成・編集にはMicrosoft 365 Copilotライセンスが必要で、Business/Enterpriseでは既定でオフ。 :link: <https://www.neowin.net/news/github-copilot-app-can-now-create-and-edit-word-excel-and-powerpoint-files/|neowin.net/news/github-copilot-app-can-now-create-and-edit-word-excel-and-powerpoint-files> 3. _AIコーディングがセキュリティを追い越す：64%の組織でインシデント発生、20%でエージェントが悪意あるパッケージをインストール_ └ Cycode社が発表した2027年版セキュリティ報告書（12月9日公開）によると、64%の組織がAIコーディング関連のインシデントを確認。さらに20%の組織でAIコーディングエージェントが悪意あるパッケージをインストールした事例が報告されており、AI開発の普及に対してセキュリティ管理体制の整備が急務となっている。 :link: <https://www.globenewswire.com/news-release/2026/12/09/3418277/0/en/ai-coding-outpaces-secu...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796991520.261389",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:志賀海星",
+      "personName": "志賀海星",
+      "slackIds": [
+        "U0BBGUX353K"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796991520.261389",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796991520.261389",
+      "timestamp": "2026-12-11T12:18:40.261Z",
+      "detailBullets": [
+        "田浦さんに続いて、羊文学のクリスマスソングをシェアします🪄︎︎:snowman_without_snow::christmas_tree: 名曲です！！ <https://youtu.be/2v8iq3tI0gM?si=fJbqY8fV8k0V1Hy3|https://youtu.be/2v8iq3tI0gM?si=fJbqY8fV8k0V1Hy3>"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796991520.261389",
+          "text": "田浦さんに続いて、羊文学のクリスマスソングをシェアします🪄︎︎:snowman_without_snow::christmas_tree: 名曲です！！ <https://youtu.be/2v8iq3tI0gM?si=fJbqY8fV8k0V1Hy3|https://youtu.be/2v8iq3tI0gM?si=fJbqY8fV8k0V1Hy3>",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796991520.261389",
+          "threadTs": "1796991520.261389",
+          "authorName": "志賀海星",
+          "permalink": null
+        }
+      ],
+      "searchText": "田浦さんに続いて、羊文学のクリスマスソングをシェアします🪄︎︎:snowman_without_snow::christmas_tree: 名曲です！！ <https://youtu.be/2v8iq3tI0gM?si=fJbqY8fV8k0V1Hy3|https://youtu.be/2v8iq3tI0gM?si=fJbqY8fV8k0V1Hy3>\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796996711.030369",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:田浦裕樹",
+      "personName": "田浦裕樹",
+      "slackIds": [
+        "U09MM9KS06S",
+        "U09822KG6DT"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796996711.030369",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796996711.030369",
+      "timestamp": "2026-12-11T13:45:11.030Z",
+      "detailBullets": [
+        "<@U0BBGUX353K> 志賀さん、アップありがとうございます:bangbang: 何度聴いても最高です:laughing: MVも素敵ですねえ。 今年は残念ながら聴けませんでしたが、ライブで聴くと震えます:pleading_face:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796996711.030369",
+          "text": "<@U0BBGUX353K> 志賀さん、アップありがとうございます:bangbang: 何度聴いても最高です:laughing: MVも素敵ですねえ。 今年は残念ながら聴けませんでしたが、ライブで聴くと震えます:pleading_face:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796996711.030369",
+          "threadTs": "1796991520.261389",
+          "authorName": "田浦裕樹",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0BBGUX353K> 志賀さん、アップありがとうございます:bangbang: 何度聴いても最高です:laughing: MVも素敵ですねえ。 今年は残念ながら聴けませんでしたが、ライブで聴くと震えます:pleading_face:\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796997816.538209",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:志賀海星",
+      "personName": "志賀海星",
+      "slackIds": [
+        "U0BBGUX353K"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796997816.538209",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796997816.538209",
+      "timestamp": "2026-12-11T14:03:36.538Z",
+      "detailBullets": [
+        "<@U09MM9KS06S> 自分はこの曲で心掴まれました:face_holding_back_tears: いつか生で聞いてみたいです、、、 このmvはセンス爆発してます"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796997816.538209",
+          "text": "<@U09MM9KS06S> 自分はこの曲で心掴まれました:face_holding_back_tears: いつか生で聞いてみたいです、、、 このmvはセンス爆発してます",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796997816.538209",
+          "threadTs": "1796991520.261389",
+          "authorName": "志賀海星",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MM9KS06S> 自分はこの曲で心掴まれました:face_holding_back_tears: いつか生で聞いてみたいです、、、 このmvはセンス爆発してます\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1796998459.954839",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:徳田健一",
+      "personName": "徳田健一",
+      "slackIds": [
+        "U0APF134ZP1"
+      ],
+      "message": "message:primary:C09N28KTKL1:1796998459.954839",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1796998459.954839",
+      "timestamp": "2026-12-11T14:14:19.954Z",
+      "detailBullets": [
+        "なんかカラオケ行きたくない？"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1796998459.954839",
+          "text": "なんかカラオケ行きたくない？",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1796998459.954839",
+          "threadTs": "1796991520.261389",
+          "authorName": "徳田健一",
+          "permalink": null
+        }
+      ],
+      "searchText": "なんかカラオケ行きたくない？\nソーシャル\nOther"
     }
   ]
 }
