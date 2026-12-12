@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-11T14:26:28.462Z",
+  "generatedAt": "2026-12-12T14:17:33.923Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -120979,7 +120979,7 @@
           "channelId": "C09N28KTKL1",
           "channelName": "ソーシャル",
           "messageTs": "1796725101.403699",
-          "threadTs": null,
+          "threadTs": "1796725101.403699",
           "authorName": "松井誠",
           "permalink": null
         }
@@ -121398,6 +121398,284 @@
         }
       ],
       "searchText": "なんかカラオケ行きたくない？\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797000050.810149",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:志賀海星",
+      "personName": "志賀海星",
+      "slackIds": [
+        "U0BBGUX353K"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797000050.810149",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797000050.810149",
+      "timestamp": "2026-12-11T14:40:50.810Z",
+      "detailBullets": [
+        "<@U0APF134ZP1> 行きたいです連れてってください！！！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797000050.810149",
+          "text": "<@U0APF134ZP1> 行きたいです連れてってください！！！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797000050.810149",
+          "threadTs": "1796991520.261389",
+          "authorName": "志賀海星",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0APF134ZP1> 行きたいです連れてってください！！！\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1797030320.001389",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1797030320.001389",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1797030320.001389",
+      "timestamp": "2026-12-11T23:05:20.001Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-12-11_ 1. _Claude CodeをBun AOTでネイティブコンパイル化 - Rustなしで起動を高速化_ └ AnthropicがBunのAOT（事前コンパイル）を使用してClaude Codeをネイティブバイナリにコンパイルする早期アクセス版を提供。Rustによる書き直しなしでCLI起動の高速化を実現。開発者はオプトインで利用できる段階。 :link: <https://thenewstack.io/claude-code-bun-aot/|thenewstack.io/claude-code-bun-aot> 2. _Mintlify Autopilot GA - AIエージェントがドキュメントサイトトラフィックの80%を占める時代に_ └ ドキュメント自動更新AIエージェント「Autopilot」が一般提供開始。コードの変更に追従し常時ドキュメントを最新状態に維持する。MintlifyホストサイトへのアクセスのうちAIエージェント由来が80%に急増（1年前は12%）し、開発者向けドキュメントの設計・運..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1797030320.001389",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-11_ 1. _Claude CodeをBun AOTでネイティブコンパイル化 - Rustなしで起動を高速化_ └ AnthropicがBunのAOT（事前コンパイル）を使用してClaude Codeをネイティブバイナリにコンパイルする早期アクセス版を提供。Rustによる書き直しなしでCLI起動の高速化を実現。開発者はオプトインで利用できる段階。 :link: <https://thenewstack.io/claude-code-bun-aot/|thenewstack.io/claude-code-bun-aot> 2. _Mintlify Autopilot GA - AIエージェントがドキュメントサイトトラフィックの80%を占める時代に_ └ ドキュメント自動更新AIエージェント「Autopilot」が一般提供開始。コードの変更に追従し常時ドキュメントを最新状態に維持する。MintlifyホストサイトへのアクセスのうちAIエージェント由来が80%に急増（1年前は12%）し、開発者向けドキュメントの設計・運用思想が根本から変わりつつある。 :link: <https://thenewstack.io/mintlify-autopilot-docs-agents|thenewstack.io/mintlify-autopilot-docs-agents> 3. _AIがオープンソースのルールを書き換える - 10人のテックリーダーの見解_ └ AIエージェントによる自動PR・機械生成コードの急増がOS...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1797030320.001389",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-11_ 1. _Claude CodeをBun AOTでネイティブコンパイル化 - Rustなしで起動を高速化_ └ AnthropicがBunのAOT（事前コンパイル）を使用してClaude Codeをネイティブバイナリにコンパイルする早期アクセス版を提供。Rustによる書き直しなしでCLI起動の高速化を実現。開発者はオプトインで利用できる段階。 :link: <https://thenewstack.io/claude-code-bun-aot/|thenewstack.io/claude-code-bun-aot> 2. _Mintlify Autopilot GA - AIエージェントがドキュメントサイトトラフィックの80%を占める時代に_ └ ドキュメント自動更新AIエージェント「Autopilot」が一般提供開始。コードの変更に追従し常時ドキュメントを最新状態に維持する。MintlifyホストサイトへのアクセスのうちAIエージェント由来が80%に急増（1年前は12%）し、開発者向けドキュメントの設計・運用思想が根本から変わりつつある。 :link: <https://thenewstack.io/mintlify-autopilot-docs-agents|thenewstack.io/mintlify-autopilot-docs-agents> 3. _AIがオープンソースのルールを書き換える - 10人のテックリーダーの見解_ └ AIエージェントによる自動PR・機械生成コードの急増がOSSのライセンス・貢献・品質保証のルールを揺さぶっている。コードレビューへの人間関与の在り方とコード品質維持が新たな課題として浮上。AIコーディングが普及した先の開発コミュニティ運営の問いを投げかける。 :link: <https://thenewstack.io/ai-rewriting-open-source|thenewstack.io/ai-rewriting-open-source> 4. _Rust製AIコーディングエージェント「pi_agent_rust」デビュー - メモリ安全性を設計原則に_ └ Rustで実装されたオープンソースCLI型AIコーディングエージェントがリリース。unsafeコードゼロを設計原則とし、セキュリティ重視のチームや組み込み・インフラ系開発での活用を想定。AIコーディングツールへのセキュリティ意識の高まりを反映した動き。 :link: <https://technewsreel.com/software-and-development/rust-based-ai-coding-agent-pi-agent-rust-debuts-with-foc...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797053577.316639",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797053577.316639",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797053577.316639",
+      "timestamp": "2026-12-12T05:32:57.316Z",
+      "detailBullets": [
+        "<!channel> 今週の「Letter of T」を公開しました！ *■ ポスティング業界最大手から開発相談* 株式会社アトからシステム開発のご相談をいただきました。100人を超える皆さんのおかげで、Saitekiが提案できる仕事の幅が確実に広がっています。 *■ GTIEの入札案件へプレゼン* 田浦さん、弥田さんが、わずか2週間で提案資料とサンプルページを完成させてくれました。Saitekiには、受託開発を担える力がついています！ *■ TOPPANシステムインテグレーションで4人目の成約* 1月入社の上原雄太さんが、一発合格を獲得しました！清水光一さんにつないでいただいたご縁が、着実に大きくなっています。 *■ 小松田さんのリファラルから入社決定* 小松田さんからご紹介いただいた末次さんが、入社を承諾してくれました！リファラルは最大24万円のインセンティブがあります。ぜひお友達をご紹介ください！ 今週も、Saitekiが「新しいSIer」へ近づいていることを実感する一週間でした。ぜひご覧ください！ ▼Letter of T｜2026.12.12 <https://app.no..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797053577.316639",
+          "text": "<!channel> 今週の「Letter of T」を公開しました！ *■ ポスティング業界最大手から開発相談* 株式会社アトからシステム開発のご相談をいただきました。100人を超える皆さんのおかげで、Saitekiが提案できる仕事の幅が確実に広がっています。 *■ GTIEの入札案件へプレゼン* 田浦さん、弥田さんが、わずか2週間で提案資料とサンプルページを完成させてくれました。Saitekiには、受託開発を担える力がついています！ *■ TOPPANシステムインテグレーションで4人目の成約* 1月入社の上原雄太さんが、一発合格を獲得しました！清水光一さんにつないでいただいたご縁が、着実に大きくなっています。 *■ 小松田さんのリファラルから入社決定* 小松田さんからご紹介いただいた末次さんが、入社を承諾してくれました！リファラルは最大24万円のインセンティブがあります。ぜひお友達をご紹介ください！ 今週も、Saitekiが「新しいSIer」へ近づいていることを実感する一週間でした。ぜひご覧ください！ ▼Letter of T｜2026.12.12 <https://app.notion.com/p/Letter-of-T-2026-12-12-434dfb42679c800c9da0dc9ff16de708> 皆さん、今週もありがとうございました！",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797053577.316639",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<!channel> 今週の「Letter of T」を公開しました！ *■ ポスティング業界最大手から開発相談* 株式会社アトからシステム開発のご相談をいただきました。100人を超える皆さんのおかげで、Saitekiが提案できる仕事の幅が確実に広がっています。 *■ GTIEの入札案件へプレゼン* 田浦さん、弥田さんが、わずか2週間で提案資料とサンプルページを完成させてくれました。Saitekiには、受託開発を担える力がついています！ *■ TOPPANシステムインテグレーションで4人目の成約* 1月入社の上原雄太さんが、一発合格を獲得しました！清水光一さんにつないでいただいたご縁が、着実に大きくなっています。 *■ 小松田さんのリファラルから入社決定* 小松田さんからご紹介いただいた末次さんが、入社を承諾してくれました！リファラルは最大24万円のインセンティブがあります。ぜひお友達をご紹介ください！ 今週も、Saitekiが「新しいSIer」へ近づいていることを実感する一週間でした。ぜひご覧ください！ ▼Letter of T｜2026.12.12 <https://app.notion.com/p/Letter-of-T-2026-12-12-434dfb42679c800c9da0dc9ff16de708> 皆さん、今週もありがとうございました！\nall-saiteki\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797056806.600259",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:開米 敦則",
+      "personName": "開米 敦則",
+      "slackIds": [
+        "U09UHG24VUZ",
+        "U0A69LWD1QF"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797056806.600259",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797056806.600259",
+      "timestamp": "2026-12-12T06:26:46.600Z",
+      "detailBullets": [
+        "<@U0BBLLB4YE8> お疲れ様です。 運用設計やルール作りは、必ずしも運用リーダーだけの業務ではないと思います！ 例えば、テストの領域にも、以下のような取り組みを行うことがあります。 ・テストプロセスやテスト実施ルールの策定 ・不具合管理の運用設計やルール作り ・レビュー観点や品質基準の標準化 ・既存の業務プロセスにおける課題の洗い出しや改善 ・属人化を防ぐための仕組み作り これらも広い意味では運用設計や業務プロセス改善に該当します。 何の工程なのかというよりも、「何を目的として、どのような仕組みを作っているのか」で業務の位置づけが変わってくると思います。 なので、必ずしも特定の工程や役割に当てはめる必要はないのかなと思います！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797056806.600259",
+          "text": "<@U0BBLLB4YE8> お疲れ様です。 運用設計やルール作りは、必ずしも運用リーダーだけの業務ではないと思います！ 例えば、テストの領域にも、以下のような取り組みを行うことがあります。 ・テストプロセスやテスト実施ルールの策定 ・不具合管理の運用設計やルール作り ・レビュー観点や品質基準の標準化 ・既存の業務プロセスにおける課題の洗い出しや改善 ・属人化を防ぐための仕組み作り これらも広い意味では運用設計や業務プロセス改善に該当します。 何の工程なのかというよりも、「何を目的として、どのような仕組みを作っているのか」で業務の位置づけが変わってくると思います。 なので、必ずしも特定の工程や役割に当てはめる必要はないのかなと思います！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797056806.600259",
+          "threadTs": "1796725101.403699",
+          "authorName": "開米 敦則",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0BBLLB4YE8> お疲れ様です。 運用設計やルール作りは、必ずしも運用リーダーだけの業務ではないと思います！ 例えば、テストの領域にも、以下のような取り組みを行うことがあります。 ・テストプロセスやテスト実施ルールの策定 ・不具合管理の運用設計やルール作り ・レビュー観点や品質基準の標準化 ・既存の業務プロセスにおける課題の洗い出しや改善 ・属人化を防ぐための仕組み作り これらも広い意味では運用設計や業務プロセス改善に該当します。 何の工程なのかというよりも、「何を目的として、どのような仕組みを作っているのか」で業務の位置づけが変わってくると思います。 なので、必ずしも特定の工程や役割に当てはめる必要はないのかなと思います！\nソーシャル\nQA"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797058752.318559",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:松井誠",
+      "personName": "松井誠",
+      "slackIds": [
+        "U0BBLLB4YE8"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797058752.318559",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797058752.318559",
+      "timestamp": "2026-12-12T06:59:12.318Z",
+      "detailBullets": [
+        "<@U09UHG24VUZ> お疲れ様です！ご返信ありがとうございます。 「特定の工程に当てはめる必要はなく、目的と作る仕組みで位置づけが変わる」というお言葉で、はっきりしました。 ちょうど属人化解消や標準化に取り組んでいるところだったので、工程名にとらわれず目的ベースで考えていこうと思います。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797058752.318559",
+          "text": "<@U09UHG24VUZ> お疲れ様です！ご返信ありがとうございます。 「特定の工程に当てはめる必要はなく、目的と作る仕組みで位置づけが変わる」というお言葉で、はっきりしました。 ちょうど属人化解消や標準化に取り組んでいるところだったので、工程名にとらわれず目的ベースで考えていこうと思います。",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797058752.318559",
+          "threadTs": "1796725101.403699",
+          "authorName": "松井誠",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09UHG24VUZ> お疲れ様です！ご返信ありがとうございます。 「特定の工程に当てはめる必要はなく、目的と作る仕組みで位置づけが変わる」というお言葉で、はっきりしました。 ちょうど属人化解消や標準化に取り組んでいるところだったので、工程名にとらわれず目的ベースで考えていこうと思います。\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797068046.073419",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:開米 敦則",
+      "personName": "開米 敦則",
+      "slackIds": [
+        "U09UHG24VUZ",
+        "U0A69LWD1QF"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797068046.073419",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797068046.073419",
+      "timestamp": "2026-12-12T09:34:06.073Z",
+      "detailBullets": [
+        "<@U0BBLLB4YE8> 少しでもお役に立てたのであれば良かったです！ 属人化の解消や標準化は、組織全体の品質向上にもつながる非常に重要な取り組みだと思います。 私自身もQAの活動を通じて、属人化の解消や標準化、仕組み作りに取り組んできました。 どの工程を担当しているかよりも、自分の取り組みがチームや組織にどのような価値をもたらすのか、という視点を持つことが大切だと思います！ お互い頑張りましょう！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797068046.073419",
+          "text": "<@U0BBLLB4YE8> 少しでもお役に立てたのであれば良かったです！ 属人化の解消や標準化は、組織全体の品質向上にもつながる非常に重要な取り組みだと思います。 私自身もQAの活動を通じて、属人化の解消や標準化、仕組み作りに取り組んできました。 どの工程を担当しているかよりも、自分の取り組みがチームや組織にどのような価値をもたらすのか、という視点を持つことが大切だと思います！ お互い頑張りましょう！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797068046.073419",
+          "threadTs": "1796725101.403699",
+          "authorName": "開米 敦則",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0BBLLB4YE8> 少しでもお役に立てたのであれば良かったです！ 属人化の解消や標準化は、組織全体の品質向上にもつながる非常に重要な取り組みだと思います。 私自身もQAの活動を通じて、属人化の解消や標準化、仕組み作りに取り組んできました。 どの工程を担当しているかよりも、自分の取り組みがチームや組織にどのような価値をもたらすのか、という視点を持つことが大切だと思います！ お互い頑張りましょう！\nソーシャル\nQA"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797072335.645559",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797072335.645559",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797072335.645559",
+      "timestamp": "2026-12-12T10:45:35.645Z",
+      "detailBullets": [
+        "今日は父親と一緒に、武道館で永ちゃん（矢沢永吉）のライブを観てきました！ 本当に77歳とは思えないパフォーマンス。歌声もエネルギーも圧倒的で、2曲目からずっと涙が出てました。幼い時からずっと好きなのにライブは行ったことなくて、感激でした。 77歳であれだけのパフォーマンスができるって、本当にすごい。自分もまだまだ頑張らないとな、とものすごく刺激をもらいました。 父親と一緒に観に行けたのも良かったなと！ いやー、サイコーでした！！:fire:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797072335.645559",
+          "text": "今日は父親と一緒に、武道館で永ちゃん（矢沢永吉）のライブを観てきました！ 本当に77歳とは思えないパフォーマンス。歌声もエネルギーも圧倒的で、2曲目からずっと涙が出てました。幼い時からずっと好きなのにライブは行ったことなくて、感激でした。 77歳であれだけのパフォーマンスができるって、本当にすごい。自分もまだまだ頑張らないとな、とものすごく刺激をもらいました。 父親と一緒に観に行けたのも良かったなと！ いやー、サイコーでした！！:fire:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797072335.645559",
+          "threadTs": "1797072335.645559",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "今日は父親と一緒に、武道館で永ちゃん（矢沢永吉）のライブを観てきました！ 本当に77歳とは思えないパフォーマンス。歌声もエネルギーも圧倒的で、2曲目からずっと涙が出てました。幼い時からずっと好きなのにライブは行ったことなくて、感激でした。 77歳であれだけのパフォーマンスができるって、本当にすごい。自分もまだまだ頑張らないとな、とものすごく刺激をもらいました。 父親と一緒に観に行けたのも良かったなと！ いやー、サイコーでした！！:fire:\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797080055.841739",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:田浦裕樹",
+      "personName": "田浦裕樹",
+      "slackIds": [
+        "U09MM9KS06S",
+        "U09822KG6DT"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797080055.841739",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797080055.841739",
+      "timestamp": "2026-12-12T12:54:15.841Z",
+      "detailBullets": [
+        "<@U09MGUVJ8BV> 幼い頃から永ちゃんが好きって、渋すぎる:pleading_face: お父様の影響ですか？ めちゃくちゃ感動が伝わってきました。 去年、紅白で永ちゃんのパフォーマンスを見て度肝を抜かれたのを思い出しました:pleading_face:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797080055.841739",
+          "text": "<@U09MGUVJ8BV> 幼い頃から永ちゃんが好きって、渋すぎる:pleading_face: お父様の影響ですか？ めちゃくちゃ感動が伝わってきました。 去年、紅白で永ちゃんのパフォーマンスを見て度肝を抜かれたのを思い出しました:pleading_face:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797080055.841739",
+          "threadTs": "1797072335.645559",
+          "authorName": "田浦裕樹",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MGUVJ8BV> 幼い頃から永ちゃんが好きって、渋すぎる:pleading_face: お父様の影響ですか？ めちゃくちゃ感動が伝わってきました。 去年、紅白で永ちゃんのパフォーマンスを見て度肝を抜かれたのを思い出しました:pleading_face:\nソーシャル\nEngineer"
     }
   ]
 }
