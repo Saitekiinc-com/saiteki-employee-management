@@ -1,8 +1,8 @@
 window.SLACK_EXPORT_DATA = {
   "exportName": "data/slack-messages.jsonl",
-  "generatedAt": "2026-12-12T14:17:34.267Z",
+  "generatedAt": "2026-12-13T12:41:17.899Z",
   "channelCount": 15,
-  "totalMessages": 3796,
+  "totalMessages": 3798,
   "channels": [
     {
       "id": "C09N28KTKL1",
@@ -26369,9 +26369,29 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09N28KTKL1:1797119819.216689",
+          "workspace": "primary",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": "<@U09MM9KS06S> 親父が永ちゃんの大ファンでして、家や車の中では大体、永ちゃんが流れていたんですよね。笑 痺れました。いまだに信じられない声量ですし、表現力もえぐいです。 世の中の父親世代のファンの希望だな、と思います！",
+          "rawText": "<@U09MM9KS06S>\n親父が永ちゃんの大ファンでして、家や車の中では大体、永ちゃんが流れていたんですよね。笑\n\n痺れました。いまだに信じられない声量ですし、表現力もえぐいです。\n世の中の父親世代のファンの希望だな、と思います！",
+          "messageTs": "1797119819.216689",
+          "threadTs": "1797072335.645559",
+          "parentUserId": "U09MGUVJ8BV",
+          "subtype": null,
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T23:56:59.216Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 1318,
+      "messageCount": 1319,
       "firstDate": "2025-10-21",
       "lastDate": "2026-12-12"
     },
@@ -68793,11 +68813,31 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09QXV3F8G0:1797116641.227229",
+          "workspace": "primary",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-12_ 1. _OpenAI GPT-6.3 Astra、GitHub Copilotで一般提供開始_ └ OpenAIの最新マルチモーダルモデルGPT-6.3 AstraがGitHub Copilotに正式統合（12/11付）。映像・音声を同時分析する能力を持ち、エージェント型コーディングやターミナル作業に特化。Pro+・Max・Business・Enterpriseユーザーが利用可能。 :link: <https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/|blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot> 2. _Claude Code v2.1.346リリース - macOSサンドボックス強化とOpenTelemetry対応_ └ Claude Codeの最新版がリリース。macOSサンドボックスプロジェクトでのリポジトリクローン時のセキュリティ強化と、OpenTelemetryによる詳細なインサイト機能を追加。セッション・エージェント・VS Code関連の複数バグも修正済み。 :link: <https://releasebot.io/updates/anthropic/claude-code|releasebot.io/updates/anthropic/claude-code> 3. _MicrosoftのAzure Resiliency AgentがGitHub Copilotに統合（限定プレビュー）_ └ AzureインフラのアーキテクチャリスクをAIが自動検出する Azure Resiliency Agent がGitHub Copilotに登場。Bicep・ARM JSON・Terraformに対応し、VS CodeとCopilot CLIから利用可能。インフラのギャップを開発フロー内で早期発見できる。 :link: <https://windowsreport.com/microsoft-brings-the-new-azure-resiliency-agent-to-github-copilot-for-spotting-infrastructure-gaps|windowsreport.com/microsoft-brings-the-new-azure-resiliency-agent-to-github-copilot-for-spotting-infrastructure-gaps> *使用して送信されました* <@U0CJM55UBB8>",
+          "rawText": ":newspaper: _AI駆動開発 ニュース - 2026-12-12_\n\n1. _OpenAI GPT-6.3 Astra、GitHub Copilotで一般提供開始_\n└ OpenAIの最新マルチモーダルモデルGPT-6.3 AstraがGitHub Copilotに正式統合（12/11付）。映像・音声を同時分析する能力を持ち、エージェント型コーディングやターミナル作業に特化。Pro+・Max・Business・Enterpriseユーザーが利用可能。\n:link: <https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/|blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot>\n2. _Claude Code v2.1.346リリース - macOSサンドボックス強化とOpenTelemetry対応_\n└ Claude Codeの最新版がリリース。macOSサンドボックスプロジェクトでのリポジトリクローン時のセキュリティ強化と、OpenTelemetryによる詳細なインサイト機能を追加。セッション・エージェント・VS Code関連の複数バグも修正済み。\n:link: <https://releasebot.io/updates/anthropic/claude-code|releasebot.io/updates/anthropic/claude-code>\n3. _MicrosoftのAzure Resiliency AgentがGitHub Copilotに統合（限定プレビュー）_\n└ AzureインフラのアーキテクチャリスクをAIが自動検出する Azure Resiliency Agent がGitHub Copilotに登場。Bicep・ARM JSON・Terraformに対応し、VS CodeとCopilot CLIから利用可能。インフラのギャップを開発フロー内で早期発見できる。\n:link: <https://windowsreport.com/microsoft-brings-the-new-azure-resiliency-agent-to-github-copilot-for-spotting-infrastructure-gaps|windowsreport.com/microsoft-brings-the-new-azure-resiliency-agent-to-github-copilot-for-spotting-infrastructure-gaps> *使用して送信されました* <@U0CJM55UBB8>",
+          "messageTs": "1797116641.227229",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-12",
+          "timestamp": "2026-12-12T23:04:01.227Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 411,
+      "messageCount": 412,
       "firstDate": "2025-11-01",
-      "lastDate": "2026-12-11"
+      "lastDate": "2026-12-12"
     },
     {
       "id": "C0AARGDBC3V",
