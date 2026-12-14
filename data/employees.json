@@ -3605,5 +3605,20 @@
     "values_and_motivators": null,
     "current_state": null,
     "slack_id": "U0CMD6KGV6J"
+  },
+  {
+    "name": "末次輝臣",
+    "job": "Other",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:21:26.840Z",
+    "updatedAt": "2026-12-14T13:21:26.840Z",
+    "last_updated": "2026-12-14T13:21:26.840Z",
+    "overall_summary": "",
+    "personality_traits": null,
+    "work_styles_and_strengths": null,
+    "communication_patterns": null,
+    "values_and_motivators": null,
+    "current_state": null,
+    "slack_id": "U0CRDKC612Q"
   }
 ]

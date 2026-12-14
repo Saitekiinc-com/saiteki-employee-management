@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-13T12:41:17.574Z",
+  "generatedAt": "2026-12-14T13:21:27.255Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -121496,7 +121496,7 @@
           "channelId": "C09MKT8QKAR",
           "channelName": "all-saiteki",
           "messageTs": "1797053577.316639",
-          "threadTs": null,
+          "threadTs": "1797053577.316639",
           "authorName": "戸塚直道",
           "permalink": null
         }
@@ -121746,6 +121746,284 @@
         }
       ],
       "searchText": "<@U09MM9KS06S> 親父が永ちゃんの大ファンでして、家や車の中では大体、永ちゃんが流れていたんですよね。笑 痺れました。いまだに信じられない声量ですし、表現力もえぐいです。 世の中の父親世代のファンの希望だな、と思います！\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09Q46YA4ER:1797203016.049249",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:末次輝臣",
+      "personName": "末次輝臣",
+      "slackIds": [
+        "U0CRDKC612Q"
+      ],
+      "message": "message:primary:C09Q46YA4ER:1797203016.049249",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: 自己紹介",
+      "topicLabel": "自己紹介",
+      "messageTs": "1797203016.049249",
+      "timestamp": "2026-12-13T23:03:36.049Z",
+      "detailBullets": [
+        "初めまして！ 2027年4月入社予定の末次輝臣 (すえつぐ てるおみ)と申します。 ■出身地 福岡県 ■経歴 新卒で製造業を経験し、その後テスト業界へキャリアチェンジしました。QAエンジニアとして6年ほど経験があります。 ■趣味 古着が好きで、散歩がてらよくお店を巡ってます（と言っても、同じ系列店に行きがちです）。体を動かすのも好きで学生時代から続けている卓球を社会人チームの方と週一ペースでやっています。 ■ひとこと 今回、素敵なご縁をいただき入社させていただくことができました。AI時代のこれからも人と人との繋がりを大切にしながら、業務に取り組んでいきたいと考えております。よろしくお願いいたします。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09Q46YA4ER:1797203016.049249",
+          "text": "初めまして！ 2027年4月入社予定の末次輝臣 (すえつぐ てるおみ)と申します。 ■出身地 福岡県 ■経歴 新卒で製造業を経験し、その後テスト業界へキャリアチェンジしました。QAエンジニアとして6年ほど経験があります。 ■趣味 古着が好きで、散歩がてらよくお店を巡ってます（と言っても、同じ系列店に行きがちです）。体を動かすのも好きで学生時代から続けている卓球を社会人チームの方と週一ペースでやっています。 ■ひとこと 今回、素敵なご縁をいただき入社させていただくことができました。AI時代のこれからも人と人との繋がりを大切にしながら、業務に取り組んでいきたいと考えております。よろしくお願いいたします。",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "messageTs": "1797203016.049249",
+          "threadTs": "1797203016.049249",
+          "authorName": "末次輝臣",
+          "permalink": null
+        }
+      ],
+      "searchText": "初めまして！ 2027年4月入社予定の末次輝臣 (すえつぐ てるおみ)と申します。 ■出身地 福岡県 ■経歴 新卒で製造業を経験し、その後テスト業界へキャリアチェンジしました。QAエンジニアとして6年ほど経験があります。 ■趣味 古着が好きで、散歩がてらよくお店を巡ってます（と言っても、同じ系列店に行きがちです）。体を動かすのも好きで学生時代から続けている卓球を社会人チームの方と週一ペースでやっています。 ■ひとこと 今回、素敵なご縁をいただき入社させていただくことができました。AI時代のこれからも人と人との繋がりを大切にしながら、業務に取り組んでいきたいと考えております。よろしくお願いいたします。\n自己紹介\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1797203183.141679",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1797203183.141679",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1797203183.141679",
+      "timestamp": "2026-12-13T23:06:23.141Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-12-13_ 1. _Claude Duetが研究プレビューを卒業・150カ国でウェイトリスト廃止_ └ AnthropicのProactiveなAIエージェント「Claude Duet」がリサーチプレビュー開始から50日で正式リリース。Pro/Max/Ultra/Teamプランで利用可能となり、EEA・英国・スイスを除く150カ国以上に対応。iOS/Android/Mac/Webで提供され、Claude Opus 5.5を搭載。Enterpriseは別途申請が必要。 :link: <https://alphasignal.ai/news/anthropic-ships-claude-duet-to-150-countries-as-a-proactive-ai-work-agent|alphasignal.ai/news/anthropic-ships-claude-duet-to-150-countries-as-a-proactive-ai-work-agent> 2. _Microsoft MAI Code 2...."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1797203183.141679",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-13_ 1. _Claude Duetが研究プレビューを卒業・150カ国でウェイトリスト廃止_ └ AnthropicのProactiveなAIエージェント「Claude Duet」がリサーチプレビュー開始から50日で正式リリース。Pro/Max/Ultra/Teamプランで利用可能となり、EEA・英国・スイスを除く150カ国以上に対応。iOS/Android/Mac/Webで提供され、Claude Opus 5.5を搭載。Enterpriseは別途申請が必要。 :link: <https://alphasignal.ai/news/anthropic-ships-claude-duet-to-150-countries-as-a-proactive-ai-work-agent|alphasignal.ai/news/anthropic-ships-claude-duet-to-150-countries-as-a-proactive-ai-work-agent> 2. _Microsoft MAI Code 2.1がGPT-6.2 Astraと同等性能をコスト10分の1で実現_ └ MicrosoftのコーディングモデルMAI Code 2.1がArtificial Analysisコーディングエージェントインデックスで53点を獲得し、OpenAIのGPT-6.2 Astraと同点。タスクあたりのコストは$0.52（Astraの$5.12と比べ約10分の1）。まもなくGitHub CopilotとMicr...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1797203183.141679",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-13_ 1. _Claude Duetが研究プレビューを卒業・150カ国でウェイトリスト廃止_ └ AnthropicのProactiveなAIエージェント「Claude Duet」がリサーチプレビュー開始から50日で正式リリース。Pro/Max/Ultra/Teamプランで利用可能となり、EEA・英国・スイスを除く150カ国以上に対応。iOS/Android/Mac/Webで提供され、Claude Opus 5.5を搭載。Enterpriseは別途申請が必要。 :link: <https://alphasignal.ai/news/anthropic-ships-claude-duet-to-150-countries-as-a-proactive-ai-work-agent|alphasignal.ai/news/anthropic-ships-claude-duet-to-150-countries-as-a-proactive-ai-work-agent> 2. _Microsoft MAI Code 2.1がGPT-6.2 Astraと同等性能をコスト10分の1で実現_ └ MicrosoftのコーディングモデルMAI Code 2.1がArtificial Analysisコーディングエージェントインデックスで53点を獲得し、OpenAIのGPT-6.2 Astraと同点。タスクあたりのコストは$0.52（Astraの$5.12と比べ約10分の1）。まもなくGitHub CopilotとMicrosoft Foundryで提供予定。 :link: <https://alphasignal.ai/news/microsoft-s-mai-code-2-1-matches-gpt-6-2-astra-at-one-tenth-the-cost|alphasignal.ai/news/microsoft-s-mai-code-2-1-matches-gpt-6-2-astra-at-one-tenth-the-cost> 3. _CognitionがAIコーディングエージェントで評価額$780億・$30億超を調達_ └ Devin開発元のCognitionが$30億以上の資金調達を完了し、評価額が前回比3倍の$780億に。年間収益ランレートは$14億超と報告。Devinセッションの約20%がセキュリティ業務に活用されるまで成長し、AIコーディングエージェント市場の急拡大を裏付ける結果に。 :link: <https://emergent.sh/news/cognition-hits-78b-valuation-after-3b-ai|emergent.sh/news/cogniti...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797220428.741169",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797220428.741169",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797220428.741169",
+      "timestamp": "2026-12-14T03:53:48.741Z",
+      "detailBullets": [
+        "<!channel> お疲れさまです！東京の忘年会ですが、いよいよ今週末に開催となりました！ 明日中にお店に対して最終的な申し込み人数の連携をしますので、「検討していたけどまだ申し込んでなかった！」という方はぜひ明日12:00までに参加登録を以下のフォームよりお願いします:man-raising-hand: • 日時：12月18日（金）19:30〜 • 会場：Cafe Cotton Club 高田馬場 • 場所：東京都新宿区高田馬場1-17-14 SOUNDS bldg. 3F <http://cafecottonclub.com|cafecottonclub.com> • アクセス：東京メトロ東西線「高田馬場駅」7番出口すぐ • 参加費：無料 • 申し込みフォーム：<https://docs.google.com/forms/d/e/1FAIpQLSclbRMfVUpkpWDUWlFXRhZoULeVCNOq4MZKSMCoj9t6uac3OA/viewform|docs.google.com/forms/…/viewform> また、参加できなくなってしまったという方も、DMでの..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797220428.741169",
+          "text": "<!channel> お疲れさまです！東京の忘年会ですが、いよいよ今週末に開催となりました！ 明日中にお店に対して最終的な申し込み人数の連携をしますので、「検討していたけどまだ申し込んでなかった！」という方はぜひ明日12:00までに参加登録を以下のフォームよりお願いします:man-raising-hand: • 日時：12月18日（金）19:30〜 • 会場：Cafe Cotton Club 高田馬場 • 場所：東京都新宿区高田馬場1-17-14 SOUNDS bldg. 3F <http://cafecottonclub.com|cafecottonclub.com> • アクセス：東京メトロ東西線「高田馬場駅」7番出口すぐ • 参加費：無料 • 申し込みフォーム：<https://docs.google.com/forms/d/e/1FAIpQLSclbRMfVUpkpWDUWlFXRhZoULeVCNOq4MZKSMCoj9t6uac3OA/viewform|docs.google.com/forms/…/viewform> また、参加できなくなってしまったという方も、DMでの連絡で大丈夫なのでご連絡をお願いします:pray:",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797220428.741169",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<!channel> お疲れさまです！東京の忘年会ですが、いよいよ今週末に開催となりました！ 明日中にお店に対して最終的な申し込み人数の連携をしますので、「検討していたけどまだ申し込んでなかった！」という方はぜひ明日12:00までに参加登録を以下のフォームよりお願いします:man-raising-hand: • 日時：12月18日（金）19:30〜 • 会場：Cafe Cotton Club 高田馬場 • 場所：東京都新宿区高田馬場1-17-14 SOUNDS bldg. 3F <http://cafecottonclub.com|cafecottonclub.com> • アクセス：東京メトロ東西線「高田馬場駅」7番出口すぐ • 参加費：無料 • 申し込みフォーム：<https://docs.google.com/forms/d/e/1FAIpQLSclbRMfVUpkpWDUWlFXRhZoULeVCNOq4MZKSMCoj9t6uac3OA/viewform|docs.google.com/forms/…/viewform> また、参加できなくなってしまったという方も、DMでの連絡で大丈夫なのでご連絡をお願いします:pray:\nall-saiteki\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797239954.950369",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:藤井芙美子",
+      "personName": "藤井芙美子",
+      "slackIds": [
+        "U0A9EE7HZ3P"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797239954.950369",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797239954.950369",
+      "timestamp": "2026-12-14T09:19:14.950Z",
+      "detailBullets": [
+        "<@U0B6WCWT1GF> さん :birthday:Happy Birthday:birthday: お誕生日おめでとうございます:raised_hands: 素敵な一年をお過ごしください:sparkles:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797239954.950369",
+          "text": "<@U0B6WCWT1GF> さん :birthday:Happy Birthday:birthday: お誕生日おめでとうございます:raised_hands: 素敵な一年をお過ごしください:sparkles:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797239954.950369",
+          "threadTs": null,
+          "authorName": "藤井芙美子",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0B6WCWT1GF> さん :birthday:Happy Birthday:birthday: お誕生日おめでとうございます:raised_hands: 素敵な一年をお過ごしください:sparkles:\nソーシャル\nSales"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797243344.833179",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:上遼太郎",
+      "personName": "上遼太郎",
+      "slackIds": [
+        "U09NHL467U0",
+        "U0982MZK7E1"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797243344.833179",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797243344.833179",
+      "timestamp": "2026-12-14T10:15:44.833Z",
+      "detailBullets": [
+        "<@U09MGUVJ8BV> 涙出る程感動とは最高ですね‼︎ テンションが上がってるのが伝わってきます:smiley::smiley::fire: 戸塚さん基本ランダムで音楽流してるので好みがあるとは思っていませんでした(笑)"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797243344.833179",
+          "text": "<@U09MGUVJ8BV> 涙出る程感動とは最高ですね‼︎ テンションが上がってるのが伝わってきます:smiley::smiley::fire: 戸塚さん基本ランダムで音楽流してるので好みがあるとは思っていませんでした(笑)",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797243344.833179",
+          "threadTs": "1797072335.645559",
+          "authorName": "上遼太郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MGUVJ8BV> 涙出る程感動とは最高ですね‼︎ テンションが上がってるのが伝わってきます:smiley::smiley::fire: 戸塚さん基本ランダムで音楽流してるので好みがあるとは思っていませんでした(笑)\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09Q46YA4ER:1797243362.684189",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:小松田真伍",
+      "personName": "小松田真伍",
+      "slackIds": [
+        "U0A7VHB07J4",
+        "U0AAUUU1LTX"
+      ],
+      "message": "message:primary:C09Q46YA4ER:1797243362.684189",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: 自己紹介",
+      "topicLabel": "自己紹介",
+      "messageTs": "1797243362.684189",
+      "timestamp": "2026-12-14T10:16:02.684Z",
+      "detailBullets": [
+        "ｷﾀ━(ﾟ∀ﾟ)━! (あんまり馴れ馴れしいのもアレですが、リファラル入社とても嬉しかったので:relaxed:) 改めましてよろしくお願いいたします:man-bowing::skin-tone-2: QAとAI、そして\"人\"を掛け合わせて :saikyo_saikyou_最強:になっちゃいましょう:muscle:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09Q46YA4ER:1797243362.684189",
+          "text": "ｷﾀ━(ﾟ∀ﾟ)━! (あんまり馴れ馴れしいのもアレですが、リファラル入社とても嬉しかったので:relaxed:) 改めましてよろしくお願いいたします:man-bowing::skin-tone-2: QAとAI、そして\"人\"を掛け合わせて :saikyo_saikyou_最強:になっちゃいましょう:muscle:",
+          "channelId": "C09Q46YA4ER",
+          "channelName": "自己紹介",
+          "messageTs": "1797243362.684189",
+          "threadTs": "1797203016.049249",
+          "authorName": "小松田 真伍",
+          "permalink": null
+        }
+      ],
+      "searchText": "ｷﾀ━(ﾟ∀ﾟ)━! (あんまり馴れ馴れしいのもアレですが、リファラル入社とても嬉しかったので:relaxed:) 改めましてよろしくお願いいたします:man-bowing::skin-tone-2: QAとAI、そして\"人\"を掛け合わせて :saikyo_saikyou_最強:になっちゃいましょう:muscle:\n自己紹介\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797243776.441249",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:小松田真伍",
+      "personName": "小松田真伍",
+      "slackIds": [
+        "U0A7VHB07J4",
+        "U0AAUUU1LTX"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797243776.441249",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797243776.441249",
+      "timestamp": "2026-12-14T10:22:56.441Z",
+      "detailBullets": [
+        "取り上げていただき、ありがとうございます！ 末次さん確定して嬉しいです:raised_hands::sparkles: 毎週どデカい案件が入ってきてて スゴいな〜(他人事) になってますが、 社内も期待に応えられる形に整えられるよう 支援して参ります！ ※QAの先生と <https://saiteki-hq.slack.com/archives/C09Q46YA4ER/p1797203016049249|本人slack入ってきたし> 自分にとってはQAの先生なのは間違いないので 一緒にやって行こうと考えてます:fire:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797243776.441249",
+          "text": "取り上げていただき、ありがとうございます！ 末次さん確定して嬉しいです:raised_hands::sparkles: 毎週どデカい案件が入ってきてて スゴいな〜(他人事) になってますが、 社内も期待に応えられる形に整えられるよう 支援して参ります！ ※QAの先生と <https://saiteki-hq.slack.com/archives/C09Q46YA4ER/p1797203016049249|本人slack入ってきたし> 自分にとってはQAの先生なのは間違いないので 一緒にやって行こうと考えてます:fire:",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797243776.441249",
+          "threadTs": "1797053577.316639",
+          "authorName": "小松田 真伍",
+          "permalink": null
+        }
+      ],
+      "searchText": "取り上げていただき、ありがとうございます！ 末次さん確定して嬉しいです:raised_hands::sparkles: 毎週どデカい案件が入ってきてて スゴいな〜(他人事) になってますが、 社内も期待に応えられる形に整えられるよう 支援して参ります！ ※QAの先生と <https://saiteki-hq.slack.com/archives/C09Q46YA4ER/p1797203016049249|本人slack入ってきたし> 自分にとってはQAの先生なのは間違いないので 一緒にやって行こうと考えてます:fire:\nall-saiteki\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797250844.905399",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797250844.905399",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797250844.905399",
+      "timestamp": "2026-12-14T12:20:44.905Z",
+      "detailBullets": [
+        "<@U0A7VHB07J4> いいですね！お二人の関係値も素敵だなと思っていました！ ご入社後も楽しみですね！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797250844.905399",
+          "text": "<@U0A7VHB07J4> いいですね！お二人の関係値も素敵だなと思っていました！ ご入社後も楽しみですね！",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797250844.905399",
+          "threadTs": "1797053577.316639",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0A7VHB07J4> いいですね！お二人の関係値も素敵だなと思っていました！ ご入社後も楽しみですね！\nall-saiteki\n経営"
     }
   ]
 }
