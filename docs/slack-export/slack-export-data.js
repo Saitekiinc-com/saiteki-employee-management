@@ -1,8 +1,8 @@
 window.SLACK_EXPORT_DATA = {
   "exportName": "data/slack-messages.jsonl",
-  "generatedAt": "2026-12-14T13:21:27.547Z",
+  "generatedAt": "2026-12-15T19:04:46.180Z",
   "channelCount": 15,
-  "totalMessages": 3806,
+  "totalMessages": 3809,
   "channels": [
     {
       "id": "C09N28KTKL1",
@@ -26401,7 +26401,7 @@ window.SLACK_EXPORT_DATA = {
           "text": "<@U0B6WCWT1GF> さん :birthday:Happy Birthday:birthday: お誕生日おめでとうございます:raised_hands: 素敵な一年をお過ごしください:sparkles:",
           "rawText": "<@U0B6WCWT1GF> さん\n:birthday:Happy Birthday:birthday:\nお誕生日おめでとうございます:raised_hands:\n素敵な一年をお過ごしください:sparkles:",
           "messageTs": "1797239954.950369",
-          "threadTs": null,
+          "threadTs": "1797239954.950369",
           "parentUserId": null,
           "subtype": null,
           "date": "2026-12-14",
@@ -26429,9 +26429,49 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09N28KTKL1:1797256074.610009",
+          "workspace": "primary",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "user": "U0B6WCWT1GF",
+          "userName": "たしろかの",
+          "userRealName": "たしろかの",
+          "text": "<@U0A9EE7HZ3P> ありがとうございます:blush: いつもお世話になっているので少しでも会社のためなることができるように邁進していきたいと思います！",
+          "rawText": "<@U0A9EE7HZ3P> \nありがとうございます:blush:\nいつもお世話になっているので少しでも会社のためなることができるように邁進していきたいと思います！",
+          "messageTs": "1797256074.610009",
+          "threadTs": "1797239954.950369",
+          "parentUserId": "U0A9EE7HZ3P",
+          "subtype": null,
+          "date": "2026-12-14",
+          "timestamp": "2026-12-14T13:47:54.610Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
+        },
+        {
+          "id": "primary:C09N28KTKL1:1797260054.850779",
+          "workspace": "primary",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": "<@U09NHL467U0> 俺も初めての感覚だった！ライブ行って涙流せるとは思ってもなかったね…！ 確かにトライアスロン向かう時の道中とかは、ランダムよね笑",
+          "rawText": "<@U09NHL467U0> \n俺も初めての感覚だった！ライブ行って涙流せるとは思ってもなかったね…！\n\n確かにトライアスロン向かう時の道中とかは、ランダムよね笑",
+          "messageTs": "1797260054.850779",
+          "threadTs": "1797072335.645559",
+          "parentUserId": "U09MGUVJ8BV",
+          "subtype": null,
+          "date": "2026-12-14",
+          "timestamp": "2026-12-14T14:54:14.850Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 1321,
+      "messageCount": 1323,
       "firstDate": "2025-10-21",
       "lastDate": "2026-12-14"
     },
@@ -68993,11 +69033,31 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09QXV3F8G0:1797289409.181439",
+          "workspace": "primary",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-14_ 1. _Xcode 27.3でGitHub Copilotが統合、エージェントコーディングツールも拡充_ └ Apple Xcode 27.3がリリースされ、GitHub CopilotをXcode内蔵コーディングアシスタントとしてサポート開始。エージェント型ツールも強化され、String Catalogに直接アクセスして文字列の追加・削除・参照が可能になった。Swiftシンボルによる参照にも対応。 :link: <https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/|9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant> 2. _Viteの脆弱性を悪用してClaude Code・Codex等のAIツール認証情報が盗難被害_ └ フロントエンド開発ツールViteの重大なCVEを悪用したハッカーが、Claude Code、Codex、Antigravityなど複数のAIコーディングツールの認証情報を窃取する攻撃を展開。これらのツールを利用している開発者は早急なアップデートと認証情報のローテーションが推奨されている。 :link: <https://csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html|csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity…> 3. _npmダウンロード数でCodexがClaude Codeを2.5倍上回る（12月第2週分析）_ └ 12月第2週のnpmダウンロード数の分析で、OpenAI CodexがClaude Codeを約2.5倍上回ることが判明。ただしAnthropicはnpmインストーラーを公式推奨しておらず、実際のアクティブユーザー数はダウンロード数には反映されないと識者は指摘。 :link: <https://fourweekmba.com/ai-on-npm-codex-now-out-downloads-claude-code-2-5-to-1|fourweekmba.com/ai-on-npm-codex-now-out-downloads-claude-code-2-5-to-1> *使用して送信されました* <@U0CJM55UBB8>",
+          "rawText": ":newspaper: _AI駆動開発 ニュース - 2026-12-14_\n\n1. _Xcode 27.3でGitHub Copilotが統合、エージェントコーディングツールも拡充_\n└ Apple Xcode 27.3がリリースされ、GitHub CopilotをXcode内蔵コーディングアシスタントとしてサポート開始。エージェント型ツールも強化され、String Catalogに直接アクセスして文字列の追加・削除・参照が可能になった。Swiftシンボルによる参照にも対応。\n:link: <https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/|9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant>\n2. _Viteの脆弱性を悪用してClaude Code・Codex等のAIツール認証情報が盗難被害_\n└ フロントエンド開発ツールViteの重大なCVEを悪用したハッカーが、Claude Code、Codex、Antigravityなど複数のAIコーディングツールの認証情報を窃取する攻撃を展開。これらのツールを利用している開発者は早急なアップデートと認証情報のローテーションが推奨されている。\n:link: <https://csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html|csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity…>\n3. _npmダウンロード数でCodexがClaude Codeを2.5倍上回る（12月第2週分析）_\n└ 12月第2週のnpmダウンロード数の分析で、OpenAI CodexがClaude Codeを約2.5倍上回ることが判明。ただしAnthropicはnpmインストーラーを公式推奨しておらず、実際のアクティブユーザー数はダウンロード数には反映されないと識者は指摘。\n:link: <https://fourweekmba.com/ai-on-npm-codex-now-out-downloads-claude-code-2-5-to-1|fourweekmba.com/ai-on-npm-codex-now-out-downloads-claude-code-2-5-to-1> *使用して送信されました* <@U0CJM55UBB8>",
+          "messageTs": "1797289409.181439",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-14",
+          "timestamp": "2026-12-14T23:03:29.181Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 413,
+      "messageCount": 414,
       "firstDate": "2025-11-01",
-      "lastDate": "2026-12-13"
+      "lastDate": "2026-12-14"
     },
     {
       "id": "C0AARGDBC3V",
