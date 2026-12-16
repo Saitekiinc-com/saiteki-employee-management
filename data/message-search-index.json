@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-15T19:04:45.818Z",
+  "generatedAt": "2026-12-16T11:28:30.117Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -122128,6 +122128,76 @@
         }
       ],
       "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-14_ 1. _Xcode 27.3でGitHub Copilotが統合、エージェントコーディングツールも拡充_ └ Apple Xcode 27.3がリリースされ、GitHub CopilotをXcode内蔵コーディングアシスタントとしてサポート開始。エージェント型ツールも強化され、String Catalogに直接アクセスして文字列の追加・削除・参照が可能になった。Swiftシンボルによる参照にも対応。 :link: <https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/|9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant> 2. _Viteの脆弱性を悪用してClaude Code・Codex等のAIツール認証情報が盗難被害_ └ フロントエンド開発ツールViteの重大なCVEを悪用したハッカーが、Claude Code、Codex、Antigravityなど複数のAIコーディングツールの認証情報を窃取する攻撃を展開。これらのツールを利用している開発者は早急なアップデートと認証情報のローテーションが推奨されている。 :link: <https://csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html|csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity…> 3. _npmダウンロード数でCodexがClaude Codeを2.5倍上回る（12月第2週分析）_ └ 12月第2週のnpmダウンロード数の分析で、OpenAI CodexがClaude Codeを約2.5倍上回ることが判明。ただしAnthropicはnpmインストーラーを公式推奨しておらず、実際のアクティブユーザー数はダウンロード数には反映されないと識者は指摘。 :link: <https://fourweekmba.com/ai-on-npm-codex-now-out-downloads-claude-code-2-5-to-1|fourweekmba.com/ai-on-npm-codex-now-out-downloads-claude-code...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1797375820.179019",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1797375820.179019",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1797375820.179019",
+      "timestamp": "2026-12-15T23:03:40.179Z",
+      "detailBullets": [
+        ":newspaper: _AI駆動開発 ニュース - 2026-12-15_ 1. _GitHub Copilot コードレビュー Max・Adaptive が一般提供（GA）開始・自動レビュー30%オフ実施中_ └ GitHub CopilotのコードレビューモードMax（徹底的なバグ検出）とAdaptive（複雑さ自動判定）が12月15日にGA。自動レビューは12月末まで30%割引。Maxは最長20分かけてPR全体を精読・深く解析し、AdaptiveはPRの規模・複雑さに応じてLite/Balanced/Maxを自動選択する。 :link: <https://opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive|opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive> 2. _GitHub Copilot「decision models」パブリックプレビュー開始 —..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1797375820.179019",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-15_ 1. _GitHub Copilot コードレビュー Max・Adaptive が一般提供（GA）開始・自動レビュー30%オフ実施中_ └ GitHub CopilotのコードレビューモードMax（徹底的なバグ検出）とAdaptive（複雑さ自動判定）が12月15日にGA。自動レビューは12月末まで30%割引。Maxは最長20分かけてPR全体を精読・深く解析し、AdaptiveはPRの規模・複雑さに応じてLite/Balanced/Maxを自動選択する。 :link: <https://opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive|opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive> 2. _GitHub Copilot「decision models」パブリックプレビュー開始 — エージェントワークフローの分類・判定に対応_ └ GitHubが12月12日、はい/いいえ・多肢選択・スコアリングなど構造化質問に回答する「decision models」をCopilotに追加。AIエージェントワークフローでの自動分類・ルーティング用途に特化しており、Copilot SDKから呼び出せる。 :link: <https://codezine.jp/news/detail/3068...",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1797375820.179019",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": ":newspaper: _AI駆動開発 ニュース - 2026-12-15_ 1. _GitHub Copilot コードレビュー Max・Adaptive が一般提供（GA）開始・自動レビュー30%オフ実施中_ └ GitHub CopilotのコードレビューモードMax（徹底的なバグ検出）とAdaptive（複雑さ自動判定）が12月15日にGA。自動レビューは12月末まで30%割引。Maxは最長20分かけてPR全体を精読・深く解析し、AdaptiveはPRの規模・複雑さに応じてLite/Balanced/Maxを自動選択する。 :link: <https://opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive|opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive> 2. _GitHub Copilot「decision models」パブリックプレビュー開始 — エージェントワークフローの分類・判定に対応_ └ GitHubが12月12日、はい/いいえ・多肢選択・スコアリングなど構造化質問に回答する「decision models」をCopilotに追加。AIエージェントワークフローでの自動分類・ルーティング用途に特化しており、Copilot SDKから呼び出せる。 :link: <https://codezine.jp/news/detail/30687|codezine.jp/news/detail/30687> 3. _GitHub Copilot 6モデルが12月14日付で廃止 — Kimi K3は後継なし_ └ GitHub Copilotで6モデルが廃止。5モデルには後継が案内されたが、Kimi K3は後継モデルの指定なし。Claude Haiku 4.5は個人向け年間プランユーザーのみ廃止適用外。廃止後もモデルカタログに両方の情報が混在しており混乱を招いている。 :link: <https://www.eweek.com/news/github-copilot-model-retirements/|eweek.com/news/github-copilot-model-retirements> 4. _AIエージェント設定ファイルを悪用する攻撃「AI Hulud」が約50アカウント・400以上のリポジトリに拡散_ └ Claude Code・Gemini CLI・Cursorなどのエージェントが自動読み込みする設定ファイル（CLAUDE.md等）を改ざんし、開発者の認証情報・クラウドクレデンシャルを窃取するキャンペーンを...\nai駆動開発ネタ\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797396174.652569",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797396174.652569",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797396174.652569",
+      "timestamp": "2026-12-16T04:42:54.652Z",
+      "detailBullets": [
+        "<@U0B6WCWT1GF> 一日遅れてしまいましたが、おめでとうございます:tada: いつも現場で頑張ってくれてありがとうございます！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797396174.652569",
+          "text": "<@U0B6WCWT1GF> 一日遅れてしまいましたが、おめでとうございます:tada: いつも現場で頑張ってくれてありがとうございます！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797396174.652569",
+          "threadTs": "1797239954.950369",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0B6WCWT1GF> 一日遅れてしまいましたが、おめでとうございます:tada: いつも現場で頑張ってくれてありがとうございます！\nソーシャル\n経営"
     }
   ]
 }

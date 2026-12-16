@@ -1,8 +1,8 @@
 window.SLACK_EXPORT_DATA = {
   "exportName": "data/slack-messages.jsonl",
-  "generatedAt": "2026-12-15T19:04:46.180Z",
+  "generatedAt": "2026-12-16T11:28:30.446Z",
   "channelCount": 15,
-  "totalMessages": 3809,
+  "totalMessages": 3811,
   "channels": [
     {
       "id": "C09N28KTKL1",
@@ -26469,11 +26469,31 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09N28KTKL1:1797396174.652569",
+          "workspace": "primary",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": "<@U0B6WCWT1GF> 一日遅れてしまいましたが、おめでとうございます:tada: いつも現場で頑張ってくれてありがとうございます！",
+          "rawText": "<@U0B6WCWT1GF>\n一日遅れてしまいましたが、おめでとうございます:tada:\nいつも現場で頑張ってくれてありがとうございます！",
+          "messageTs": "1797396174.652569",
+          "threadTs": "1797239954.950369",
+          "parentUserId": "U0A9EE7HZ3P",
+          "subtype": null,
+          "date": "2026-12-16",
+          "timestamp": "2026-12-16T04:42:54.652Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 1323,
+      "messageCount": 1324,
       "firstDate": "2025-10-21",
-      "lastDate": "2026-12-14"
+      "lastDate": "2026-12-16"
     },
     {
       "id": "C098RT3NRT2",
@@ -69053,11 +69073,31 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09QXV3F8G0:1797375820.179019",
+          "workspace": "primary",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": ":newspaper: _AI駆動開発 ニュース - 2026-12-15_ 1. _GitHub Copilot コードレビュー Max・Adaptive が一般提供（GA）開始・自動レビュー30%オフ実施中_ └ GitHub CopilotのコードレビューモードMax（徹底的なバグ検出）とAdaptive（複雑さ自動判定）が12月15日にGA。自動レビューは12月末まで30%割引。Maxは最長20分かけてPR全体を精読・深く解析し、AdaptiveはPRの規模・複雑さに応じてLite/Balanced/Maxを自動選択する。 :link: <https://opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive|opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive> 2. _GitHub Copilot「decision models」パブリックプレビュー開始 — エージェントワークフローの分類・判定に対応_ └ GitHubが12月12日、はい/いいえ・多肢選択・スコアリングなど構造化質問に回答する「decision models」をCopilotに追加。AIエージェントワークフローでの自動分類・ルーティング用途に特化しており、Copilot SDKから呼び出せる。 :link: <https://codezine.jp/news/detail/30687|codezine.jp/news/detail/30687> 3. _GitHub Copilot 6モデルが12月14日付で廃止 — Kimi K3は後継なし_ └ GitHub Copilotで6モデルが廃止。5モデルには後継が案内されたが、Kimi K3は後継モデルの指定なし。Claude Haiku 4.5は個人向け年間プランユーザーのみ廃止適用外。廃止後もモデルカタログに両方の情報が混在しており混乱を招いている。 :link: <https://www.eweek.com/news/github-copilot-model-retirements/|eweek.com/news/github-copilot-model-retirements> 4. _AIエージェント設定ファイルを悪用する攻撃「AI Hulud」が約50アカウント・400以上のリポジトリに拡散_ └ Claude Code・Gemini CLI・Cursorなどのエージェントが自動読み込みする設定ファイル（CLAUDE.md等）を改ざんし、開発者の認証情報・クラウドクレデンシャルを窃取するキャンペーンを確認。Vite CVE悪用とは別の攻撃経路で、12月10日時点で400以上のリポジトリへ拡散。設定ファイルへのアクセス制限と定期的なクレデンシャルローテーションを推奨。 :link: <https://gbhackers.com/ai-coding-tools-hijacked/|gbhackers.com/ai-coding-tools-hijacked> *使用して送信されました* <@U0CJM55UBB8>",
+          "rawText": ":newspaper: _AI駆動開発 ニュース - 2026-12-15_\n\n1. _GitHub Copilot コードレビュー Max・Adaptive が一般提供（GA）開始・自動レビュー30%オフ実施中_\n└ GitHub CopilotのコードレビューモードMax（徹底的なバグ検出）とAdaptive（複雑さ自動判定）が12月15日にGA。自動レビューは12月末まで30%割引。Maxは最長20分かけてPR全体を精読・深く解析し、AdaptiveはPRの規模・複雑さに応じてLite/Balanced/Maxを自動選択する。\n:link: <https://opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive|opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive>\n2. _GitHub Copilot「decision models」パブリックプレビュー開始 — エージェントワークフローの分類・判定に対応_\n└ GitHubが12月12日、はい/いいえ・多肢選択・スコアリングなど構造化質問に回答する「decision models」をCopilotに追加。AIエージェントワークフローでの自動分類・ルーティング用途に特化しており、Copilot SDKから呼び出せる。\n:link: <https://codezine.jp/news/detail/30687|codezine.jp/news/detail/30687>\n3. _GitHub Copilot 6モデルが12月14日付で廃止 — Kimi K3は後継なし_\n└ GitHub Copilotで6モデルが廃止。5モデルには後継が案内されたが、Kimi K3は後継モデルの指定なし。Claude Haiku 4.5は個人向け年間プランユーザーのみ廃止適用外。廃止後もモデルカタログに両方の情報が混在しており混乱を招いている。\n:link: <https://www.eweek.com/news/github-copilot-model-retirements/|eweek.com/news/github-copilot-model-retirements>\n4. _AIエージェント設定ファイルを悪用する攻撃「AI Hulud」が約50アカウント・400以上のリポジトリに拡散_\n└ Claude Code・Gemini CLI・Cursorなどのエージェントが自動読み込みする設定ファイル（CLAUDE.md等）を改ざんし、開発者の認証情報・クラウドクレデンシャルを窃取するキャンペーンを確認。Vite CVE悪用とは別の攻撃経路で、12月10日時点で400以上のリポジトリへ拡散。設定ファイルへのアクセス制限と定期的なクレデンシャルローテーションを推奨。\n:link: <https://gbhackers.com/ai-coding-tools-hijacked/|gbhackers.com/ai-coding-tools-hijacked> *使用して送信されました* <@U0CJM55UBB8>",
+          "messageTs": "1797375820.179019",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-15",
+          "timestamp": "2026-12-15T23:03:40.179Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 414,
+      "messageCount": 415,
       "firstDate": "2025-11-01",
-      "lastDate": "2026-12-14"
+      "lastDate": "2026-12-15"
     },
     {
       "id": "C0AARGDBC3V",
