@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-16T11:28:30.117Z",
+  "generatedAt": "2026-12-17T05:18:20.720Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -122198,6 +122198,75 @@
         }
       ],
       "searchText": "<@U0B6WCWT1GF> 一日遅れてしまいましたが、おめでとうございます:tada: いつも現場で頑張ってくれてありがとうございます！\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797478388.031279",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:藤井芙美子",
+      "personName": "藤井芙美子",
+      "slackIds": [
+        "U0A9EE7HZ3P"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797478388.031279",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797478388.031279",
+      "timestamp": "2026-12-17T03:33:08.031Z",
+      "detailBullets": [
+        ":社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan: <@U09MGUVJ8BV> さん :birthday:Happy Birthday:birthday: お誕生日おめでとうございます:raised_hands: いろいろあって、いろいろすみません:woman-bowing: Red Bullの飲み過ぎ注意して、素敵な一年をお過ごしください:sparkles: :社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_tots..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797478388.031279",
+          "text": ":社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan: <@U09MGUVJ8BV> さん :birthday:Happy Birthday:birthday: お誕生日おめでとうございます:raised_hands: いろいろあって、いろいろすみません:woman-bowing: Red Bullの飲み過ぎ注意して、素敵な一年をお過ごしください:sparkles: :社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797478388.031279",
+          "threadTs": "1797478388.031279",
+          "authorName": "藤井芙美子",
+          "permalink": null
+        }
+      ],
+      "searchText": ":社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan: <@U09MGUVJ8BV> さん :birthday:Happy Birthday:birthday: お誕生日おめでとうございます:raised_hands: いろいろあって、いろいろすみません:woman-bowing: Red Bullの飲み過ぎ注意して、素敵な一年をお過ごしください:sparkles: :社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan:\nソーシャル\nSales"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797481580.817609",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797481580.817609",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797481580.817609",
+      "timestamp": "2026-12-17T04:26:20.817Z",
+      "detailBullets": [
+        "<@U0A9EE7HZ3P> 藤井さん、ありがとうございます！ いつもバックオフィスを支えてくれて感謝です:pray: 健康にハードワークするためのあれこれを年末に考えて、年始からさらにパワーアップして戻ってきたいと思います！！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797481580.817609",
+          "text": "<@U0A9EE7HZ3P> 藤井さん、ありがとうございます！ いつもバックオフィスを支えてくれて感謝です:pray: 健康にハードワークするためのあれこれを年末に考えて、年始からさらにパワーアップして戻ってきたいと思います！！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797481580.817609",
+          "threadTs": "1797478388.031279",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0A9EE7HZ3P> 藤井さん、ありがとうございます！ いつもバックオフィスを支えてくれて感謝です:pray: 健康にハードワークするためのあれこれを年末に考えて、年始からさらにパワーアップして戻ってきたいと思います！！\nソーシャル\n経営"
     }
   ]
 }

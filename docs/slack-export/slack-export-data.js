@@ -1,8 +1,8 @@
 window.SLACK_EXPORT_DATA = {
   "exportName": "data/slack-messages.jsonl",
-  "generatedAt": "2026-12-16T11:28:30.446Z",
+  "generatedAt": "2026-12-17T05:18:21.016Z",
   "channelCount": 15,
-  "totalMessages": 3811,
+  "totalMessages": 3813,
   "channels": [
     {
       "id": "C09N28KTKL1",
@@ -26489,11 +26489,51 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09N28KTKL1:1797478388.031279",
+          "workspace": "primary",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "user": "U0A9EE7HZ3P",
+          "userName": "藤井芙美子",
+          "userRealName": "藤井芙美子",
+          "text": ":社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan: <@U09MGUVJ8BV> さん :birthday:Happy Birthday:birthday: お誕生日おめでとうございます:raised_hands: いろいろあって、いろいろすみません:woman-bowing: Red Bullの飲み過ぎ注意して、素敵な一年をお過ごしください:sparkles: :社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan:",
+          "rawText": ":社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan:\n<@U09MGUVJ8BV> さん\n:birthday:Happy Birthday:birthday:\nお誕生日おめでとうございます:raised_hands:\nいろいろあって、いろいろすみません:woman-bowing:\nRed Bullの飲み過ぎ注意して、素敵な一年をお過ごしください:sparkles:\n:社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan:",
+          "messageTs": "1797478388.031279",
+          "threadTs": "1797478388.031279",
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-17",
+          "timestamp": "2026-12-17T03:33:08.031Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
+        },
+        {
+          "id": "primary:C09N28KTKL1:1797481580.817609",
+          "workspace": "primary",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "user": "U09MGUVJ8BV",
+          "userName": "戸塚直道",
+          "userRealName": "戸塚直道",
+          "text": "<@U0A9EE7HZ3P> 藤井さん、ありがとうございます！ いつもバックオフィスを支えてくれて感謝です:pray: 健康にハードワークするためのあれこれを年末に考えて、年始からさらにパワーアップして戻ってきたいと思います！！",
+          "rawText": "<@U0A9EE7HZ3P>\n藤井さん、ありがとうございます！\nいつもバックオフィスを支えてくれて感謝です:pray:\n健康にハードワークするためのあれこれを年末に考えて、年始からさらにパワーアップして戻ってきたいと思います！！",
+          "messageTs": "1797481580.817609",
+          "threadTs": "1797478388.031279",
+          "parentUserId": "U0A9EE7HZ3P",
+          "subtype": null,
+          "date": "2026-12-17",
+          "timestamp": "2026-12-17T04:26:20.817Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 1324,
+      "messageCount": 1326,
       "firstDate": "2025-10-21",
-      "lastDate": "2026-12-16"
+      "lastDate": "2026-12-17"
     },
     {
       "id": "C098RT3NRT2",
