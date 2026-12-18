@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-17T05:18:20.720Z",
+  "generatedAt": "2026-12-18T04:45:12.766Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -122267,6 +122267,284 @@
         }
       ],
       "searchText": "<@U0A9EE7HZ3P> 藤井さん、ありがとうございます！ いつもバックオフィスを支えてくれて感謝です:pray: 健康にハードワークするためのあれこれを年末に考えて、年始からさらにパワーアップして戻ってきたいと思います！！\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1797507914.450879",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:小松田真伍",
+      "personName": "小松田真伍",
+      "slackIds": [
+        "U0A7VHB07J4",
+        "U0AAUUU1LTX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1797507914.450879",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1797507914.450879",
+      "timestamp": "2026-12-17T11:45:14.450Z",
+      "detailBullets": [
+        "<https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf|さて> (内容は全然見てないですが…読み合わせ必要かも)"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1797507914.450879",
+          "text": "<https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf|さて> (内容は全然見てないですが…読み合わせ必要かも)",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1797507914.450879",
+          "threadTs": "1797507914.450879",
+          "authorName": "小松田 真伍",
+          "permalink": null
+        }
+      ],
+      "searchText": "<https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf|さて> (内容は全然見てないですが…読み合わせ必要かも)\nai駆動開発ネタ\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1797508052.778499",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:小松田真伍",
+      "personName": "小松田真伍",
+      "slackIds": [
+        "U0A7VHB07J4",
+        "U0AAUUU1LTX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1797508052.778499",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1797508052.778499",
+      "timestamp": "2026-12-17T11:47:32.778Z",
+      "detailBullets": [
+        "まさかデジ疔が線引きに来るとは:thinking_face:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1797508052.778499",
+          "text": "まさかデジ疔が線引きに来るとは:thinking_face:",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1797508052.778499",
+          "threadTs": "1797507914.450879",
+          "authorName": "小松田 真伍",
+          "permalink": null
+        }
+      ],
+      "searchText": "まさかデジ疔が線引きに来るとは:thinking_face:\nai駆動開発ネタ\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1797509339.556679",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:根路銘秀典",
+      "personName": "根路銘秀典",
+      "slackIds": [
+        "U0B81RBBDD1"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1797509339.556679",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1797509339.556679",
+      "timestamp": "2026-12-17T12:08:59.556Z",
+      "detailBullets": [
+        "96ページもあるのか...."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1797509339.556679",
+          "text": "96ページもあるのか....",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1797509339.556679",
+          "threadTs": "1797509339.556679",
+          "authorName": "根路銘秀典",
+          "permalink": null
+        }
+      ],
+      "searchText": "96ページもあるのか....\nai駆動開発ネタ\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1797510338.899039",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:小松田真伍",
+      "personName": "小松田真伍",
+      "slackIds": [
+        "U0A7VHB07J4",
+        "U0AAUUU1LTX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1797510338.899039",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1797510338.899039",
+      "timestamp": "2026-12-17T12:25:38.899Z",
+      "detailBullets": [
+        "もっとまとめられなかったのか というのがとりあえず読む前の率直な感想です。。。:cry:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1797510338.899039",
+          "text": "もっとまとめられなかったのか というのがとりあえず読む前の率直な感想です。。。:cry:",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1797510338.899039",
+          "threadTs": "1797509339.556679",
+          "authorName": "小松田 真伍",
+          "permalink": null
+        }
+      ],
+      "searchText": "もっとまとめられなかったのか というのがとりあえず読む前の率直な感想です。。。:cry:\nai駆動開発ネタ\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1797511296.208539",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:小松田真伍",
+      "personName": "小松田真伍",
+      "slackIds": [
+        "U0A7VHB07J4",
+        "U0AAUUU1LTX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1797511296.208539",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1797511296.208539",
+      "timestamp": "2026-12-17T12:41:36.208Z",
+      "detailBullets": [
+        "Muse &gt; 要約 &gt; 政府情報システム開発でAIを使う実践指針で、目的は制限ではなく、 &gt; 適切なガバナンスのもとで「速く・安全に・説明できる」形で活用することです。 &gt; 基本方針は安全第一、人間中心、品質志向、継続改善の4つで、 &gt; 最終判断と責任は常に人間が負います。成果物管理、品質保証、AI-Ready原則、エージェント設定ファイル、MCP／RAGの安全、チェックリストまで一通り入っています。 ChatGPT 画像にて"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1797511296.208539",
+          "text": "Muse &gt; 要約 &gt; 政府情報システム開発でAIを使う実践指針で、目的は制限ではなく、 &gt; 適切なガバナンスのもとで「速く・安全に・説明できる」形で活用することです。 &gt; 基本方針は安全第一、人間中心、品質志向、継続改善の4つで、 &gt; 最終判断と責任は常に人間が負います。成果物管理、品質保証、AI-Ready原則、エージェント設定ファイル、MCP／RAGの安全、チェックリストまで一通り入っています。 ChatGPT 画像にて",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1797511296.208539",
+          "threadTs": "1797507914.450879",
+          "authorName": "小松田 真伍",
+          "permalink": null
+        }
+      ],
+      "searchText": "Muse &gt; 要約 &gt; 政府情報システム開発でAIを使う実践指針で、目的は制限ではなく、 &gt; 適切なガバナンスのもとで「速く・安全に・説明できる」形で活用することです。 &gt; 基本方針は安全第一、人間中心、品質志向、継続改善の4つで、 &gt; 最終判断と責任は常に人間が負います。成果物管理、品質保証、AI-Ready原則、エージェント設定ファイル、MCP／RAGの安全、チェックリストまで一通り入っています。 ChatGPT 画像にて\nai駆動開発ネタ\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797511358.630879",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:小林 美咲",
+      "personName": "小林 美咲",
+      "slackIds": [
+        "U0APQEHUJ7R"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797511358.630879",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797511358.630879",
+      "timestamp": "2026-12-17T12:42:38.630Z",
+      "detailBullets": [
+        "<@U09MGUVJ8BV> :社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan: ‌- ̗̀ :birthday:𝙃‌𝘼‌𝙋‌𝙋‌𝙔 𝘽‌𝙄‌𝙍‌𝙏‌𝙃‌𝘿‌𝘼‌𝙔:clinking_glasses: ̖́- :社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan:..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797511358.630879",
+          "text": "<@U09MGUVJ8BV> :社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan: ‌- ̗̀ :birthday:𝙃‌𝘼‌𝙋‌𝙋‌𝙔 𝘽‌𝙄‌𝙍‌𝙏‌𝙃‌𝘿‌𝘼‌𝙔:clinking_glasses: ̖́- :社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukas...",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797511358.630879",
+          "threadTs": "1797478388.031279",
+          "authorName": "小林 美咲",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MGUVJ8BV> :社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan: ‌- ̗̀ :birthday:𝙃‌𝘼‌𝙋‌𝙋‌𝙔 𝘽‌𝙄‌𝙍‌𝙏‌𝙃‌𝘿‌𝘼‌𝙔:clinking_glasses: ̖́- :社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan::社長_syatyo_shatyo_totsukasan: まだお若いですがちゃんと寝てくださいね:pleading_face:！ 素敵な一年になりますように:partying_face::ribbon:\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09QXV3F8G0:1797511516.382709",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:小松田真伍",
+      "personName": "小松田真伍",
+      "slackIds": [
+        "U0A7VHB07J4",
+        "U0AAUUU1LTX"
+      ],
+      "message": "message:primary:C09QXV3F8G0:1797511516.382709",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ai駆動開発ネタ",
+      "topicLabel": "ai駆動開発ネタ",
+      "messageTs": "1797511516.382709",
+      "timestamp": "2026-12-17T12:45:16.382Z",
+      "detailBullets": [
+        "AI Standardと照らし合わせてAIによるプリチェックをしてますが 基本的な思想は類似している中で デジ庁側はセキュリティ等のガバナンス統制とかに手厚く方針組もうとしていそう 組織最適化などはSaiteki AI Standard側に優位性ありそうなので 情報を守る/運用する側の知見流入は必須かな？ という所感 そして96ページは… 今日明日じゃ読めないな。。。(別途確認)"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09QXV3F8G0:1797511516.382709",
+          "text": "AI Standardと照らし合わせてAIによるプリチェックをしてますが 基本的な思想は類似している中で デジ庁側はセキュリティ等のガバナンス統制とかに手厚く方針組もうとしていそう 組織最適化などはSaiteki AI Standard側に優位性ありそうなので 情報を守る/運用する側の知見流入は必須かな？ という所感 そして96ページは… 今日明日じゃ読めないな。。。(別途確認)",
+          "channelId": "C09QXV3F8G0",
+          "channelName": "ai駆動開発ネタ",
+          "messageTs": "1797511516.382709",
+          "threadTs": "1797507914.450879",
+          "authorName": "小松田 真伍",
+          "permalink": null
+        }
+      ],
+      "searchText": "AI Standardと照らし合わせてAIによるプリチェックをしてますが 基本的な思想は類似している中で デジ庁側はセキュリティ等のガバナンス統制とかに手厚く方針組もうとしていそう 組織最適化などはSaiteki AI Standard側に優位性ありそうなので 情報を守る/運用する側の知見流入は必須かな？ という所感 そして96ページは… 今日明日じゃ読めないな。。。(別途確認)\nai駆動開発ネタ\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797552983.393779",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797552983.393779",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797552983.393779",
+      "timestamp": "2026-12-18T00:16:23.393Z",
+      "detailBullets": [
+        "<@U0APQEHUJ7R> ありがとうございます！睡眠だけはめちゃくちゃとってますのでご安心ください:sleeping:笑 今日、久しぶりに忘年会でお会いできることを楽しみにしています！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797552983.393779",
+          "text": "<@U0APQEHUJ7R> ありがとうございます！睡眠だけはめちゃくちゃとってますのでご安心ください:sleeping:笑 今日、久しぶりに忘年会でお会いできることを楽しみにしています！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797552983.393779",
+          "threadTs": "1797478388.031279",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0APQEHUJ7R> ありがとうございます！睡眠だけはめちゃくちゃとってますのでご安心ください:sleeping:笑 今日、久しぶりに忘年会でお会いできることを楽しみにしています！\nソーシャル\n経営"
     }
   ]
 }
