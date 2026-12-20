@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-19T04:37:38.229Z",
+  "generatedAt": "2026-12-20T04:25:26.895Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -122716,6 +122716,181 @@
         }
       ],
       "searchText": "<@U0BPA7V3Z6H> さん :birthday:Happy Birthday:birthday: お誕生日おめでとうございます！ 体を温かくして、穏やかな年末を迎えてください:teapot: 素敵な1年になりますように:sparkles:\nソーシャル\nSales"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797659765.738929",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797659765.738929",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797659765.738929",
+      "timestamp": "2026-12-19T05:56:05.738Z",
+      "detailBullets": [
+        "<@U09QZF7KT2P> チカチカ社長 笑 ありがとうございます！もっと良い会社にできるように精進していきます！！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797659765.738929",
+          "text": "<@U09QZF7KT2P> チカチカ社長 笑 ありがとうございます！もっと良い会社にできるように精進していきます！！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797659765.738929",
+          "threadTs": "1797478388.031279",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09QZF7KT2P> チカチカ社長 笑 ありがとうございます！もっと良い会社にできるように精進していきます！！\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797666588.210569",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797666588.210569",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797666588.210569",
+      "timestamp": "2026-12-19T07:49:48.210Z",
+      "detailBullets": [
+        "<!channel> :tada::camera_with_flash: *昨日の東京忘年会、写真が届きました！* :fire::fire::fire: 今回はプロカメラマンに1次会の様子を撮影していただきました！ みなさんの最高の笑顔と、会場の熱気がしっかり収められています:raised_hands: 仕事中とはひと味違う、Saitekiメンバーの楽しそうな姿をぜひご覧ください！！ お気に入りの写真は、保存・リアクション・アイコン利用などご自由にどうぞ:camera: あらためて昨日参加してくれた皆さん、本当にありがとうございました！ 参加できなかった皆さんも、次の機会にぜひ一緒に盛り上がりましょう！！:beers: :point_down::point_down: *写真はこちら！* :point_down::point_down: <https://drive.google.com/drive/folders/1EFzH00Srvhhco7RZ1UM_yDWxs4CpI3bl|drive.google.com/drive/folders/…> 上記リンクからもご覧いただけますが..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797666588.210569",
+          "text": "<!channel> :tada::camera_with_flash: *昨日の東京忘年会、写真が届きました！* :fire::fire::fire: 今回はプロカメラマンに1次会の様子を撮影していただきました！ みなさんの最高の笑顔と、会場の熱気がしっかり収められています:raised_hands: 仕事中とはひと味違う、Saitekiメンバーの楽しそうな姿をぜひご覧ください！！ お気に入りの写真は、保存・リアクション・アイコン利用などご自由にどうぞ:camera: あらためて昨日参加してくれた皆さん、本当にありがとうございました！ 参加できなかった皆さんも、次の機会にぜひ一緒に盛り上がりましょう！！:beers: :point_down::point_down: *写真はこちら！* :point_down::point_down: <https://drive.google.com/drive/folders/1EFzH00Srvhhco7RZ1UM_yDWxs4CpI3bl|drive.google.com/drive/folders/…> 上記リンクからもご覧いただけますが、1次会・2次会の集合写真を添付しておきます！",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797666588.210569",
+          "threadTs": "1797666588.210569",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<!channel> :tada::camera_with_flash: *昨日の東京忘年会、写真が届きました！* :fire::fire::fire: 今回はプロカメラマンに1次会の様子を撮影していただきました！ みなさんの最高の笑顔と、会場の熱気がしっかり収められています:raised_hands: 仕事中とはひと味違う、Saitekiメンバーの楽しそうな姿をぜひご覧ください！！ お気に入りの写真は、保存・リアクション・アイコン利用などご自由にどうぞ:camera: あらためて昨日参加してくれた皆さん、本当にありがとうございました！ 参加できなかった皆さんも、次の機会にぜひ一緒に盛り上がりましょう！！:beers: :point_down::point_down: *写真はこちら！* :point_down::point_down: <https://drive.google.com/drive/folders/1EFzH00Srvhhco7RZ1UM_yDWxs4CpI3bl|drive.google.com/drive/folders/…> 上記リンクからもご覧いただけますが、1次会・2次会の集合写真を添付しておきます！\nall-saiteki\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797672882.840879",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797672882.840879",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797672882.840879",
+      "timestamp": "2026-12-19T09:34:42.840Z",
+      "detailBullets": [
+        "集合写真めっちゃ良い感じ！！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797672882.840879",
+          "text": "集合写真めっちゃ良い感じ！！",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797672882.840879",
+          "threadTs": "1797666588.210569",
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "集合写真めっちゃ良い感じ！！\nall-saiteki\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797675057.149589",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797675057.149589",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797675057.149589",
+      "timestamp": "2026-12-19T10:10:57.149Z",
+      "detailBullets": [
+        "<!here> 今週の「Letter of T」を公開しました！ *■ 受託開発を、次の成長ドライバーへ* 急成長するOuverの市原代表から受託営業を学びました。既に実績は出ていますが、来年は受託開発にも本格的に取り組みます。 *■ 恩師と挑む、SaitekiのM&amp;A* 日本M&amp;Aセンター時代の恩師である瀬谷部長に、Saitekiが買収を進める際の支援をいただけることになりました。 もし瀬谷さんの人柄やパッションに触れてみたい方がいたらぜひ以下の動画を見てみてください。人材紹介会社がM&amp;Aセンターに欲しい人材を瀬谷さんにインタビューした動画です。 <https://www.youtube.com/watch?v=vKUtJHB3VaU|youtube.com/watch?v=vKUtJHB3VaU> *■ 5人で語った未来が、100人の組織に* 昨年は自宅のワンルームに5人で集まった忘年会。今年は、入社予定者を含めて100名の体制になりました。 ここまで来られたのは、Saitekiを信じて入社し、それぞれの場所で会社を支えてくれた皆さんのおかげです。本当にあ..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797675057.149589",
+          "text": "<!here> 今週の「Letter of T」を公開しました！ *■ 受託開発を、次の成長ドライバーへ* 急成長するOuverの市原代表から受託営業を学びました。既に実績は出ていますが、来年は受託開発にも本格的に取り組みます。 *■ 恩師と挑む、SaitekiのM&amp;A* 日本M&amp;Aセンター時代の恩師である瀬谷部長に、Saitekiが買収を進める際の支援をいただけることになりました。 もし瀬谷さんの人柄やパッションに触れてみたい方がいたらぜひ以下の動画を見てみてください。人材紹介会社がM&amp;Aセンターに欲しい人材を瀬谷さんにインタビューした動画です。 <https://www.youtube.com/watch?v=vKUtJHB3VaU|youtube.com/watch?v=vKUtJHB3VaU> *■ 5人で語った未来が、100人の組織に* 昨年は自宅のワンルームに5人で集まった忘年会。今年は、入社予定者を含めて100名の体制になりました。 ここまで来られたのは、Saitekiを信じて入社し、それぞれの場所で会社を支えてくれた皆さんのおかげです。本当にありがとうございます。 来年は、皆さんと作ったこの基盤から「新しいSIer」になる実績を作ります。ぜひご覧ください！ ▼Letter of T｜2026.12.19 <https://app.notion.com/p/Letter-of-T-2026-12-19-43bdfb42679c8050813df43dfc6f1887|app.notion.com/p/Letter-of-T-…> 今週も本...",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797675057.149589",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<!here> 今週の「Letter of T」を公開しました！ *■ 受託開発を、次の成長ドライバーへ* 急成長するOuverの市原代表から受託営業を学びました。既に実績は出ていますが、来年は受託開発にも本格的に取り組みます。 *■ 恩師と挑む、SaitekiのM&amp;A* 日本M&amp;Aセンター時代の恩師である瀬谷部長に、Saitekiが買収を進める際の支援をいただけることになりました。 もし瀬谷さんの人柄やパッションに触れてみたい方がいたらぜひ以下の動画を見てみてください。人材紹介会社がM&amp;Aセンターに欲しい人材を瀬谷さんにインタビューした動画です。 <https://www.youtube.com/watch?v=vKUtJHB3VaU|youtube.com/watch?v=vKUtJHB3VaU> *■ 5人で語った未来が、100人の組織に* 昨年は自宅のワンルームに5人で集まった忘年会。今年は、入社予定者を含めて100名の体制になりました。 ここまで来られたのは、Saitekiを信じて入社し、それぞれの場所で会社を支えてくれた皆さんのおかげです。本当にありがとうございます。 来年は、皆さんと作ったこの基盤から「新しいSIer」になる実績を作ります。ぜひご覧ください！ ▼Letter of T｜2026.12.19 <https://app.notion.com/p/Letter-of-T-2026-12-19-43bdfb42679c8050813df43dfc6f1887|app.notion.com/p/Letter-of-T-…> 今週も本当にありがとうございました！来週で年内最後の稼働となるメンバーも多いと思います！ ラストスパートをどうかよろしくお願いします！\nall-saiteki\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797693927.133779",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797693927.133779",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797693927.133779",
+      "timestamp": "2026-12-19T15:25:27.133Z",
+      "detailBullets": [
+        "<@U09NHL5HMRN> 良い感じっすよね！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797693927.133779",
+          "text": "<@U09NHL5HMRN> 良い感じっすよね！",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797693927.133779",
+          "threadTs": "1797666588.210569",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09NHL5HMRN> 良い感じっすよね！\nall-saiteki\n経営"
     }
   ]
 }
