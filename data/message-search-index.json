@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-20T04:25:26.895Z",
+  "generatedAt": "2026-12-21T04:52:20.687Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -122891,6 +122891,320 @@
         }
       ],
       "searchText": "<@U09NHL5HMRN> 良い感じっすよね！\nall-saiteki\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797746612.360529",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:田浦裕樹",
+      "personName": "田浦裕樹",
+      "slackIds": [
+        "U09MM9KS06S",
+        "U09822KG6DT"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797746612.360529",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797746612.360529",
+      "timestamp": "2026-12-20T06:03:32.360Z",
+      "detailBullets": [
+        "たった1年で素敵なみなさんがこれだけSaitekiに集結した。 そんな奇跡が本当に起こっているということを実感できた時間でした:pleading_face:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797746612.360529",
+          "text": "たった1年で素敵なみなさんがこれだけSaitekiに集結した。 そんな奇跡が本当に起こっているということを実感できた時間でした:pleading_face:",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797746612.360529",
+          "threadTs": "1797666588.210569",
+          "authorName": "田浦裕樹",
+          "permalink": null
+        }
+      ],
+      "searchText": "たった1年で素敵なみなさんがこれだけSaitekiに集結した。 そんな奇跡が本当に起こっているということを実感できた時間でした:pleading_face:\nall-saiteki\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797746941.809699",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797746941.809699",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797746941.809699",
+      "timestamp": "2026-12-20T06:09:01.809Z",
+      "detailBullets": [
+        "<@U09MM9KS06S> <@U09MGUVJ8BV> 全く同じ気持ちです！ 朝から戸塚さんのこのノートを久しぶりに読んで胸が熱くなりました！ <https://note.com/saitekiinc/n/n608f14d8204a|https://note.com/saitekiinc/n/n608f14d8204a>"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797746941.809699",
+          "text": "<@U09MM9KS06S> <@U09MGUVJ8BV> 全く同じ気持ちです！ 朝から戸塚さんのこのノートを久しぶりに読んで胸が熱くなりました！ <https://note.com/saitekiinc/n/n608f14d8204a|https://note.com/saitekiinc/n/n608f14d8204a>",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797746941.809699",
+          "threadTs": "1797666588.210569",
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MM9KS06S> <@U09MGUVJ8BV> 全く同じ気持ちです！ 朝から戸塚さんのこのノートを久しぶりに読んで胸が熱くなりました！ <https://note.com/saitekiinc/n/n608f14d8204a|https://note.com/saitekiinc/n/n608f14d8204a>\nall-saiteki\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797749901.170909",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:田浦裕樹",
+      "personName": "田浦裕樹",
+      "slackIds": [
+        "U09MM9KS06S",
+        "U09822KG6DT"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797749901.170909",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797749901.170909",
+      "timestamp": "2026-12-20T06:58:21.170Z",
+      "detailBullets": [
+        "<@U09NHL5HMRN> 青木さんも同じ想いでしたか！ 僕も上記noteを改めて読んでウルウル来ました:pleading_face:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797749901.170909",
+          "text": "<@U09NHL5HMRN> 青木さんも同じ想いでしたか！ 僕も上記noteを改めて読んでウルウル来ました:pleading_face:",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797749901.170909",
+          "threadTs": "1797666588.210569",
+          "authorName": "田浦裕樹",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09NHL5HMRN> 青木さんも同じ想いでしたか！ 僕も上記noteを改めて読んでウルウル来ました:pleading_face:\nall-saiteki\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797753197.529709",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797753197.529709",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797753197.529709",
+      "timestamp": "2026-12-20T07:53:17.529Z",
+      "detailBullets": [
+        "忘年会で「痩せました？」って結構言っていただいたんですけど、約半年で7kg痩せました。 ダイエットの方法としては食事制限、ランニング、筋トレがメインではありますが、一番のポイントはAIを使って、毎食の食べたものと運動を音声入力で記録していき、『1日の総消費カロリー』−『1日の総摂取カロリー』= 約200〜300kcalになるように記録、管理していきました。 いわゆるレコーディングダイエットです。（脂肪は1kgで約7,000〜8,000kcalなので1ヶ月で約1kg減量ペースになります） 昼食はコンビニ飯、冷凍食品の低カロリー食品を中心に食べてますが、夜飯や間食は好きなものをわりと食べてて、過度な食事制限はそこまでしておらず、一日のカロリー約300kcal赤字を作るというルール1つだけ守って食べたいものを食べてます。 ダイエットアプリの食品入力は文字打つのと検索するのが面倒なので、ChatGPTに音声入力で商品名や食べ物を言って、カロリー、タンパク質、脂質を検索や計算させてます。これがすごく自分に合っていました！ AI時代はダイエットアプリはもう必要ないかなーと感じてます。 ぜひダイエ..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797753197.529709",
+          "text": "忘年会で「痩せました？」って結構言っていただいたんですけど、約半年で7kg痩せました。 ダイエットの方法としては食事制限、ランニング、筋トレがメインではありますが、一番のポイントはAIを使って、毎食の食べたものと運動を音声入力で記録していき、『1日の総消費カロリー』−『1日の総摂取カロリー』= 約200〜300kcalになるように記録、管理していきました。 いわゆるレコーディングダイエットです。（脂肪は1kgで約7,000〜8,000kcalなので1ヶ月で約1kg減量ペースになります） 昼食はコンビニ飯、冷凍食品の低カロリー食品を中心に食べてますが、夜飯や間食は好きなものをわりと食べてて、過度な食事制限はそこまでしておらず、一日のカロリー約300kcal赤字を作るというルール1つだけ守って食べたいものを食べてます。 ダイエットアプリの食品入力は文字打つのと検索するのが面倒なので、ChatGPTに音声入力で商品名や食べ物を言って、カロリー、タンパク質、脂質を検索や計算させてます。これがすごく自分に合っていました！ AI時代はダイエットアプリはもう必要ないかなーと感じてます。 ぜひダイエット継続したい方は試してみて下さい！ ちなみにあと8kgほど、減量予定です！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797753197.529709",
+          "threadTs": "1797753197.529709",
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "忘年会で「痩せました？」って結構言っていただいたんですけど、約半年で7kg痩せました。 ダイエットの方法としては食事制限、ランニング、筋トレがメインではありますが、一番のポイントはAIを使って、毎食の食べたものと運動を音声入力で記録していき、『1日の総消費カロリー』−『1日の総摂取カロリー』= 約200〜300kcalになるように記録、管理していきました。 いわゆるレコーディングダイエットです。（脂肪は1kgで約7,000〜8,000kcalなので1ヶ月で約1kg減量ペースになります） 昼食はコンビニ飯、冷凍食品の低カロリー食品を中心に食べてますが、夜飯や間食は好きなものをわりと食べてて、過度な食事制限はそこまでしておらず、一日のカロリー約300kcal赤字を作るというルール1つだけ守って食べたいものを食べてます。 ダイエットアプリの食品入力は文字打つのと検索するのが面倒なので、ChatGPTに音声入力で商品名や食べ物を言って、カロリー、タンパク質、脂質を検索や計算させてます。これがすごく自分に合っていました！ AI時代はダイエットアプリはもう必要ないかなーと感じてます。 ぜひダイエット継続したい方は試してみて下さい！ ちなみにあと8kgほど、減量予定です！\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797760537.576469",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:田浦裕樹",
+      "personName": "田浦裕樹",
+      "slackIds": [
+        "U09MM9KS06S",
+        "U09822KG6DT"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797760537.576469",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797760537.576469",
+      "timestamp": "2026-12-20T09:55:37.576Z",
+      "detailBullets": [
+        "<@U09NHL5HMRN> 僕も痩せないといけないんで、師匠について行きますw"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797760537.576469",
+          "text": "<@U09NHL5HMRN> 僕も痩せないといけないんで、師匠について行きますw",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797760537.576469",
+          "threadTs": "1797753197.529709",
+          "authorName": "田浦裕樹",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09NHL5HMRN> 僕も痩せないといけないんで、師匠について行きますw\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797761822.763819",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:田浦裕樹",
+      "personName": "田浦裕樹",
+      "slackIds": [
+        "U09MM9KS06S",
+        "U09822KG6DT"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797761822.763819",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797761822.763819",
+      "timestamp": "2026-12-20T10:17:02.763Z",
+      "detailBullets": [
+        "忘年会の後、土曜日に以前のPJで仲良くさせていただいていた方 (寺井さん）にお会いしてきました。 寺井さんのオススメの所に行きたいとわがままをいい、アラカンとアラフィフコンビで鎌倉〜湘南めぐり。 もう感無量でした。 添付画像は寺井さんのFacebookからの引用です。 寺井さんはUXのエキスパートです。 めちゃくちゃすごい人、なのに謙虚。 本当に素晴らしいお人柄。 ある約束もしてきましたので、来年、お楽しみに:bangbang:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797761822.763819",
+          "text": "忘年会の後、土曜日に以前のPJで仲良くさせていただいていた方 (寺井さん）にお会いしてきました。 寺井さんのオススメの所に行きたいとわがままをいい、アラカンとアラフィフコンビで鎌倉〜湘南めぐり。 もう感無量でした。 添付画像は寺井さんのFacebookからの引用です。 寺井さんはUXのエキスパートです。 めちゃくちゃすごい人、なのに謙虚。 本当に素晴らしいお人柄。 ある約束もしてきましたので、来年、お楽しみに:bangbang:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797761822.763819",
+          "threadTs": "1797761822.763819",
+          "authorName": "田浦裕樹",
+          "permalink": null
+        }
+      ],
+      "searchText": "忘年会の後、土曜日に以前のPJで仲良くさせていただいていた方 (寺井さん）にお会いしてきました。 寺井さんのオススメの所に行きたいとわがままをいい、アラカンとアラフィフコンビで鎌倉〜湘南めぐり。 もう感無量でした。 添付画像は寺井さんのFacebookからの引用です。 寺井さんはUXのエキスパートです。 めちゃくちゃすごい人、なのに謙虚。 本当に素晴らしいお人柄。 ある約束もしてきましたので、来年、お楽しみに:bangbang:\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797770127.889759",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797770127.889759",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797770127.889759",
+      "timestamp": "2026-12-20T12:35:27.889Z",
+      "detailBullets": [
+        "<@U09NHL5HMRN> <@U09MM9KS06S> 僕も実は、今朝仕事始める前に同じnote読んでました笑 1年でここまで仲間が増えたことに感動していました。初心を忘れず、精進していきますので引き続きよろしくお願いします！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797770127.889759",
+          "text": "<@U09NHL5HMRN> <@U09MM9KS06S> 僕も実は、今朝仕事始める前に同じnote読んでました笑 1年でここまで仲間が増えたことに感動していました。初心を忘れず、精進していきますので引き続きよろしくお願いします！",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797770127.889759",
+          "threadTs": "1797666588.210569",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09NHL5HMRN> <@U09MM9KS06S> 僕も実は、今朝仕事始める前に同じnote読んでました笑 1年でここまで仲間が増えたことに感動していました。初心を忘れず、精進していきますので引き続きよろしくお願いします！\nall-saiteki\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797813893.804189",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:田浦裕樹",
+      "personName": "田浦裕樹",
+      "slackIds": [
+        "U09MM9KS06S",
+        "U09822KG6DT"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797813893.804189",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797813893.804189",
+      "timestamp": "2026-12-21T00:44:53.804Z",
+      "detailBullets": [
+        "<@U09MGUVJ8BV> この奇跡的な成長にも関わらず、戸塚さんの社員に対する想いが変わらない、というか、より想いが深くなっている、というのが本当に凄いな、と思います:pleading_face: こちらこそ、引き続き精進していきますのでよろしくお願いします！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797813893.804189",
+          "text": "<@U09MGUVJ8BV> この奇跡的な成長にも関わらず、戸塚さんの社員に対する想いが変わらない、というか、より想いが深くなっている、というのが本当に凄いな、と思います:pleading_face: こちらこそ、引き続き精進していきますのでよろしくお願いします！",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797813893.804189",
+          "threadTs": "1797666588.210569",
+          "authorName": "田浦裕樹",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MGUVJ8BV> この奇跡的な成長にも関わらず、戸塚さんの社員に対する想いが変わらない、というか、より想いが深くなっている、というのが本当に凄いな、と思います:pleading_face: こちらこそ、引き続き精進していきますのでよろしくお願いします！\nall-saiteki\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797814235.661509",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:藤井芙美子",
+      "personName": "藤井芙美子",
+      "slackIds": [
+        "U0A9EE7HZ3P"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797814235.661509",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797814235.661509",
+      "timestamp": "2026-12-21T00:50:35.661Z",
+      "detailBullets": [
+        "<@U09MM9KS06S> さん おはようございます。 金曜日はお疲れ様でした:woman-bowing:お会いできてうれしかったです！ 土曜は悪天候予報でしたが、天候が晴れに変わって鎌倉、湘南巡りが出来てよかったですね！ またお会いできるのを楽しみにしています:raised_hands:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797814235.661509",
+          "text": "<@U09MM9KS06S> さん おはようございます。 金曜日はお疲れ様でした:woman-bowing:お会いできてうれしかったです！ 土曜は悪天候予報でしたが、天候が晴れに変わって鎌倉、湘南巡りが出来てよかったですね！ またお会いできるのを楽しみにしています:raised_hands:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797814235.661509",
+          "threadTs": "1797761822.763819",
+          "authorName": "藤井芙美子",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MM9KS06S> さん おはようございます。 金曜日はお疲れ様でした:woman-bowing:お会いできてうれしかったです！ 土曜は悪天候予報でしたが、天候が晴れに変わって鎌倉、湘南巡りが出来てよかったですね！ またお会いできるのを楽しみにしています:raised_hands:\nソーシャル\nSales"
     }
   ]
 }
