@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-21T04:52:20.687Z",
+  "generatedAt": "2026-12-22T06:07:01.235Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -122850,7 +122850,7 @@
           "channelId": "C09MKT8QKAR",
           "channelName": "all-saiteki",
           "messageTs": "1797675057.149589",
-          "threadTs": null,
+          "threadTs": "1797675057.149589",
           "authorName": "戸塚直道",
           "permalink": null
         }
@@ -123205,6 +123205,214 @@
         }
       ],
       "searchText": "<@U09MM9KS06S> さん おはようございます。 金曜日はお疲れ様でした:woman-bowing:お会いできてうれしかったです！ 土曜は悪天候予報でしたが、天候が晴れに変わって鎌倉、湘南巡りが出来てよかったですね！ またお会いできるのを楽しみにしています:raised_hands:\nソーシャル\nSales"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797840585.451899",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:中臣真由子",
+      "personName": "中臣真由子",
+      "slackIds": [
+        "U0BTGADS75L"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797840585.451899",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797840585.451899",
+      "timestamp": "2026-12-21T08:09:45.451Z",
+      "detailBullets": [
+        "<!channel> お疲れさまです。総務の中臣です。 先日ご協力いただいた「<https://saiteki-hq.slack.com/archives/C09MKT8QKAR/p1796373312749699|月次提出物の提出期限に関するアンケート>」について、過半数以上の方から「第1営業日までの対応が可能」との回答をいただきました。 アンケート結果を踏まえ、今後、以下の月次提出物の締め切りを「毎月第1営業日中」に変更とさせていただければと思います。 【第1営業日中の提出対象】 ・自社勤務表 ・有給申請 ・交通費申請 ・その他、月次で提出が必要な申請書類 一方、「押印済みの現場勤務表を第1営業日中に提出することは難しい」とのご意見も多数いただきました。 そのため、押印済みの現場勤務表は今回の締め切り変更の対象外とし、現場から回収でき次第、速やかにご提出いただく流れといたします。 次回提出分よりご対応をお願いいたします。難しい事情や懸念点がある場合は、事前に総務までご相談ください。 次回：2027年1月4日(月)迄 アンケートへのご協力、ありがとうございました。 ご協力のほどよろ..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797840585.451899",
+          "text": "<!channel> お疲れさまです。総務の中臣です。 先日ご協力いただいた「<https://saiteki-hq.slack.com/archives/C09MKT8QKAR/p1796373312749699|月次提出物の提出期限に関するアンケート>」について、過半数以上の方から「第1営業日までの対応が可能」との回答をいただきました。 アンケート結果を踏まえ、今後、以下の月次提出物の締め切りを「毎月第1営業日中」に変更とさせていただければと思います。 【第1営業日中の提出対象】 ・自社勤務表 ・有給申請 ・交通費申請 ・その他、月次で提出が必要な申請書類 一方、「押印済みの現場勤務表を第1営業日中に提出することは難しい」とのご意見も多数いただきました。 そのため、押印済みの現場勤務表は今回の締め切り変更の対象外とし、現場から回収でき次第、速やかにご提出いただく流れといたします。 次回提出分よりご対応をお願いいたします。難しい事情や懸念点がある場合は、事前に総務までご相談ください。 次回：2027年1月4日(月)迄 アンケートへのご協力、ありがとうございました。 ご協力のほどよろしくお願いいたします。",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797840585.451899",
+          "threadTs": null,
+          "authorName": "中臣真由子",
+          "permalink": null
+        }
+      ],
+      "searchText": "<!channel> お疲れさまです。総務の中臣です。 先日ご協力いただいた「<https://saiteki-hq.slack.com/archives/C09MKT8QKAR/p1796373312749699|月次提出物の提出期限に関するアンケート>」について、過半数以上の方から「第1営業日までの対応が可能」との回答をいただきました。 アンケート結果を踏まえ、今後、以下の月次提出物の締め切りを「毎月第1営業日中」に変更とさせていただければと思います。 【第1営業日中の提出対象】 ・自社勤務表 ・有給申請 ・交通費申請 ・その他、月次で提出が必要な申請書類 一方、「押印済みの現場勤務表を第1営業日中に提出することは難しい」とのご意見も多数いただきました。 そのため、押印済みの現場勤務表は今回の締め切り変更の対象外とし、現場から回収でき次第、速やかにご提出いただく流れといたします。 次回提出分よりご対応をお願いいたします。難しい事情や懸念点がある場合は、事前に総務までご相談ください。 次回：2027年1月4日(月)迄 アンケートへのご協力、ありがとうございました。 ご協力のほどよろしくお願いいたします。\nall-saiteki\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797851164.796619",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:田浦裕樹",
+      "personName": "田浦裕樹",
+      "slackIds": [
+        "U09MM9KS06S",
+        "U09822KG6DT"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797851164.796619",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797851164.796619",
+      "timestamp": "2026-12-21T11:06:04.796Z",
+      "detailBullets": [
+        "<@U0A9EE7HZ3P> こちらこそ、藤井さんにお会いできて嬉しかったです:relaxed: ビンゴ景品の買い出しなど、ありがとうございました:bow: またお会いしましょう！ 土曜日は晴れ男ぶりを発揮できてよかったです。笑"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797851164.796619",
+          "text": "<@U0A9EE7HZ3P> こちらこそ、藤井さんにお会いできて嬉しかったです:relaxed: ビンゴ景品の買い出しなど、ありがとうございました:bow: またお会いしましょう！ 土曜日は晴れ男ぶりを発揮できてよかったです。笑",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797851164.796619",
+          "threadTs": "1797761822.763819",
+          "authorName": "田浦裕樹",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0A9EE7HZ3P> こちらこそ、藤井さんにお会いできて嬉しかったです:relaxed: ビンゴ景品の買い出しなど、ありがとうございました:bow: またお会いしましょう！ 土曜日は晴れ男ぶりを発揮できてよかったです。笑\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797855239.394099",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:上遼太郎",
+      "personName": "上遼太郎",
+      "slackIds": [
+        "U09NHL467U0",
+        "U0982MZK7E1"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797855239.394099",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797855239.394099",
+      "timestamp": "2026-12-21T12:13:59.394Z",
+      "detailBullets": [
+        "ワンルームの写真めちゃくちゃ懐かしいですね！！ 全く採用には関われていませんが たくさんの方が集まっていて本当に感動しました:smile::partying_face:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797855239.394099",
+          "text": "ワンルームの写真めちゃくちゃ懐かしいですね！！ 全く採用には関われていませんが たくさんの方が集まっていて本当に感動しました:smile::partying_face:",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797855239.394099",
+          "threadTs": "1797675057.149589",
+          "authorName": "上遼太郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "ワンルームの写真めちゃくちゃ懐かしいですね！！ 全く採用には関われていませんが たくさんの方が集まっていて本当に感動しました:smile::partying_face:\nall-saiteki\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797855460.985969",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:上遼太郎",
+      "personName": "上遼太郎",
+      "slackIds": [
+        "U09NHL467U0",
+        "U0982MZK7E1"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797855460.985969",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797855460.985969",
+      "timestamp": "2026-12-21T12:17:40.985Z",
+      "detailBullets": [
+        "<@U09NHL5HMRN> 忘年会あまり時間がなくて話せなかったですが、こんなにルール定めてダイエットしてたんですね:smile::smile: 顔合わすの初対面なのに別人に見えたので凄すぎます‼︎"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797855460.985969",
+          "text": "<@U09NHL5HMRN> 忘年会あまり時間がなくて話せなかったですが、こんなにルール定めてダイエットしてたんですね:smile::smile: 顔合わすの初対面なのに別人に見えたので凄すぎます‼︎",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797855460.985969",
+          "threadTs": "1797753197.529709",
+          "authorName": "上遼太郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09NHL5HMRN> 忘年会あまり時間がなくて話せなかったですが、こんなにルール定めてダイエットしてたんですね:smile::smile: 顔合わすの初対面なのに別人に見えたので凄すぎます‼︎\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797858545.973609",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797858545.973609",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797858545.973609",
+      "timestamp": "2026-12-21T13:09:05.973Z",
+      "detailBullets": [
+        "<@U09MM9KS06S> 一緒に痩せましょう！ 健康にも良いし、メリットだらけです！ <@U09NHL467U0> あとで話そうーって言って結局軽くしか話せず終わっちゃいましたね:cry: 少なくとも来年の関東忘年会もまた行くのと、機会があればどっかで東京行くのでまた飲みましょう！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797858545.973609",
+          "text": "<@U09MM9KS06S> 一緒に痩せましょう！ 健康にも良いし、メリットだらけです！ <@U09NHL467U0> あとで話そうーって言って結局軽くしか話せず終わっちゃいましたね:cry: 少なくとも来年の関東忘年会もまた行くのと、機会があればどっかで東京行くのでまた飲みましょう！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797858545.973609",
+          "threadTs": "1797753197.529709",
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MM9KS06S> 一緒に痩せましょう！ 健康にも良いし、メリットだらけです！ <@U09NHL467U0> あとで話そうーって言って結局軽くしか話せず終わっちゃいましたね:cry: 少なくとも来年の関東忘年会もまた行くのと、機会があればどっかで東京行くのでまた飲みましょう！\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1797897610.522239",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:藤井芙美子",
+      "personName": "藤井芙美子",
+      "slackIds": [
+        "U0A9EE7HZ3P"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1797897610.522239",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1797897610.522239",
+      "timestamp": "2026-12-22T00:00:10.522Z",
+      "detailBullets": [
+        "<!channel> 皆さんお疲れ様です。総務の藤井です。 先日の東京での忘年会に出席された皆さま、お顔を見ながらお話ができてとても嬉しかったです:sparkles: 忘年会のおかげで、周知文を配信する向こうに皆さんがいらっしゃることを、改めて実感できます:head_shaking_vertically: さて本題です。 【夏季休暇の使用期限は12月末日です】 Saitekiでは入社月によって、休暇付与日数が異なります。 10月～12月に入社した人にも、夏季休暇1日が付与されています。 夏季休暇の使用期限は12月末日で、繰越しはありません。 夏季休暇は半日(0.5日)に分けて利用することも出来ます。 年末年始の休暇で、お客様から有給奨励日を言われている人で、 夏季休暇が残っている人は、ぜひ夏季休暇をお使いください。 先のチャットで中臣さんからも周知がありましたが、 勤務表の提出期限が早くなりました。 12月分稼働報告は、年末年始休暇や、お客様によっては決算があるのでなおさらバタバタします。 皆さん、ご協力をよろしくお願い致します:woman-bowing:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1797897610.522239",
+          "text": "<!channel> 皆さんお疲れ様です。総務の藤井です。 先日の東京での忘年会に出席された皆さま、お顔を見ながらお話ができてとても嬉しかったです:sparkles: 忘年会のおかげで、周知文を配信する向こうに皆さんがいらっしゃることを、改めて実感できます:head_shaking_vertically: さて本題です。 【夏季休暇の使用期限は12月末日です】 Saitekiでは入社月によって、休暇付与日数が異なります。 10月～12月に入社した人にも、夏季休暇1日が付与されています。 夏季休暇の使用期限は12月末日で、繰越しはありません。 夏季休暇は半日(0.5日)に分けて利用することも出来ます。 年末年始の休暇で、お客様から有給奨励日を言われている人で、 夏季休暇が残っている人は、ぜひ夏季休暇をお使いください。 先のチャットで中臣さんからも周知がありましたが、 勤務表の提出期限が早くなりました。 12月分稼働報告は、年末年始休暇や、お客様によっては決算があるのでなおさらバタバタします。 皆さん、ご協力をよろしくお願い致します:woman-bowing:",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1797897610.522239",
+          "threadTs": null,
+          "authorName": "藤井芙美子",
+          "permalink": null
+        }
+      ],
+      "searchText": "<!channel> 皆さんお疲れ様です。総務の藤井です。 先日の東京での忘年会に出席された皆さま、お顔を見ながらお話ができてとても嬉しかったです:sparkles: 忘年会のおかげで、周知文を配信する向こうに皆さんがいらっしゃることを、改めて実感できます:head_shaking_vertically: さて本題です。 【夏季休暇の使用期限は12月末日です】 Saitekiでは入社月によって、休暇付与日数が異なります。 10月～12月に入社した人にも、夏季休暇1日が付与されています。 夏季休暇の使用期限は12月末日で、繰越しはありません。 夏季休暇は半日(0.5日)に分けて利用することも出来ます。 年末年始の休暇で、お客様から有給奨励日を言われている人で、 夏季休暇が残っている人は、ぜひ夏季休暇をお使いください。 先のチャットで中臣さんからも周知がありましたが、 勤務表の提出期限が早くなりました。 12月分稼働報告は、年末年始休暇や、お客様によっては決算があるのでなおさらバタバタします。 皆さん、ご協力をよろしくお願い致します:woman-bowing:\nall-saiteki\nSales"
     }
   ]
 }
