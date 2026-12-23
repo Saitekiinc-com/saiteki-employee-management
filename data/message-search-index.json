@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-22T06:07:01.235Z",
+  "generatedAt": "2026-12-23T05:30:09.392Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -123413,6 +123413,212 @@
         }
       ],
       "searchText": "<!channel> 皆さんお疲れ様です。総務の藤井です。 先日の東京での忘年会に出席された皆さま、お顔を見ながらお話ができてとても嬉しかったです:sparkles: 忘年会のおかげで、周知文を配信する向こうに皆さんがいらっしゃることを、改めて実感できます:head_shaking_vertically: さて本題です。 【夏季休暇の使用期限は12月末日です】 Saitekiでは入社月によって、休暇付与日数が異なります。 10月～12月に入社した人にも、夏季休暇1日が付与されています。 夏季休暇の使用期限は12月末日で、繰越しはありません。 夏季休暇は半日(0.5日)に分けて利用することも出来ます。 年末年始の休暇で、お客様から有給奨励日を言われている人で、 夏季休暇が残っている人は、ぜひ夏季休暇をお使いください。 先のチャットで中臣さんからも周知がありましたが、 勤務表の提出期限が早くなりました。 12月分稼働報告は、年末年始休暇や、お客様によっては決算があるのでなおさらバタバタします。 皆さん、ご協力をよろしくお願い致します:woman-bowing:\nall-saiteki\nSales"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797929498.042339",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:松井誠",
+      "personName": "松井誠",
+      "slackIds": [
+        "U0BBLLB4YE8"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797929498.042339",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797929498.042339",
+      "timestamp": "2026-12-22T08:51:38.042Z",
+      "detailBullets": [
+        "日の入りが早まる中、皆様いかがお過ごしでしょうか？ 26日にサバゲーに行く、独り言おじさんです。 最近、運用設計レベルの内容をやっていて、 よく詰まるのですが、皆様そういう時どう打開してますでしょうか？ よろしければご意見頂ければ幸いです。 :man-bowing:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797929498.042339",
+          "text": "日の入りが早まる中、皆様いかがお過ごしでしょうか？ 26日にサバゲーに行く、独り言おじさんです。 最近、運用設計レベルの内容をやっていて、 よく詰まるのですが、皆様そういう時どう打開してますでしょうか？ よろしければご意見頂ければ幸いです。 :man-bowing:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797929498.042339",
+          "threadTs": "1797929498.042339",
+          "authorName": "松井誠",
+          "permalink": null
+        }
+      ],
+      "searchText": "日の入りが早まる中、皆様いかがお過ごしでしょうか？ 26日にサバゲーに行く、独り言おじさんです。 最近、運用設計レベルの内容をやっていて、 よく詰まるのですが、皆様そういう時どう打開してますでしょうか？ よろしければご意見頂ければ幸いです。 :man-bowing:\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797941380.737449",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:田浦裕樹",
+      "personName": "田浦裕樹",
+      "slackIds": [
+        "U09MM9KS06S",
+        "U09822KG6DT"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797941380.737449",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797941380.737449",
+      "timestamp": "2026-12-22T12:09:40.737Z",
+      "detailBullets": [
+        "<@U0BBLLB4YE8> 忘年会では、残念ながらお話はできなかったですが、お会いできて嬉しかったです:relaxed: サバゲーで松井さんに遭遇したら逃げられる気がしなかったです:laughing: それはさておき、運用設計でよく詰まる所って、具体的にどういうところですか？ 僕も運用設計はやったことがないのでお役に立てるか分からないですが、一緒に考えることはできるかもしれません:+1:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797941380.737449",
+          "text": "<@U0BBLLB4YE8> 忘年会では、残念ながらお話はできなかったですが、お会いできて嬉しかったです:relaxed: サバゲーで松井さんに遭遇したら逃げられる気がしなかったです:laughing: それはさておき、運用設計でよく詰まる所って、具体的にどういうところですか？ 僕も運用設計はやったことがないのでお役に立てるか分からないですが、一緒に考えることはできるかもしれません:+1:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797941380.737449",
+          "threadTs": "1797929498.042339",
+          "authorName": "田浦裕樹",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0BBLLB4YE8> 忘年会では、残念ながらお話はできなかったですが、お会いできて嬉しかったです:relaxed: サバゲーで松井さんに遭遇したら逃げられる気がしなかったです:laughing: それはさておき、運用設計でよく詰まる所って、具体的にどういうところですか？ 僕も運用設計はやったことがないのでお役に立てるか分からないですが、一緒に考えることはできるかもしれません:+1:\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797942226.152189",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:松井誠",
+      "personName": "松井誠",
+      "slackIds": [
+        "U0BBLLB4YE8"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797942226.152189",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797942226.152189",
+      "timestamp": "2026-12-22T12:23:46.152Z",
+      "detailBullets": [
+        "<@U09MM9KS06S> お疲れ様です、松井です。 ご返信ありがとうございます 現在、エスカレーションフローの策定構築、 エラーの切り分け手順をド新規で作成中になります。現在設計が散らばっていて情報を分かりやすくまとめなくてはいけないのですがいかんせん量が尋常じゃなく、管理もされていないので、どうしたものかと思いまして お知恵を拝借出来れば幸いです。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797942226.152189",
+          "text": "<@U09MM9KS06S> お疲れ様です、松井です。 ご返信ありがとうございます 現在、エスカレーションフローの策定構築、 エラーの切り分け手順をド新規で作成中になります。現在設計が散らばっていて情報を分かりやすくまとめなくてはいけないのですがいかんせん量が尋常じゃなく、管理もされていないので、どうしたものかと思いまして お知恵を拝借出来れば幸いです。",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797942226.152189",
+          "threadTs": "1797929498.042339",
+          "authorName": "松井誠",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MM9KS06S> お疲れ様です、松井です。 ご返信ありがとうございます 現在、エスカレーションフローの策定構築、 エラーの切り分け手順をド新規で作成中になります。現在設計が散らばっていて情報を分かりやすくまとめなくてはいけないのですがいかんせん量が尋常じゃなく、管理もされていないので、どうしたものかと思いまして お知恵を拝借出来れば幸いです。\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797942553.612559",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:松井誠",
+      "personName": "松井誠",
+      "slackIds": [
+        "U0BBLLB4YE8"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797942553.612559",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797942553.612559",
+      "timestamp": "2026-12-22T12:29:13.612Z",
+      "detailBullets": [
+        "<@U09MM9KS06S> 個人的に固めたい所は以下の内容です。 エスカレーションフローの構築（急務） エラー別対応フロー 運用資材管理ルール ファイル命名規則 確認手順書の管理ルール 個人情報及び機密情報の管理ルール を考えていますが、上手くまとめられない状況です。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797942553.612559",
+          "text": "<@U09MM9KS06S> 個人的に固めたい所は以下の内容です。 エスカレーションフローの構築（急務） エラー別対応フロー 運用資材管理ルール ファイル命名規則 確認手順書の管理ルール 個人情報及び機密情報の管理ルール を考えていますが、上手くまとめられない状況です。",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797942553.612559",
+          "threadTs": "1797929498.042339",
+          "authorName": "松井誠",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MM9KS06S> 個人的に固めたい所は以下の内容です。 エスカレーションフローの構築（急務） エラー別対応フロー 運用資材管理ルール ファイル命名規則 確認手順書の管理ルール 個人情報及び機密情報の管理ルール を考えていますが、上手くまとめられない状況です。\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797988052.903209",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797988052.903209",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797988052.903209",
+      "timestamp": "2026-12-23T01:07:32.903Z",
+      "detailBullets": [
+        "JAWS-UG CDK支部 2026年のAWS CDKの振り返り勉強会が本日19:30から開催されます！（社外勉強会です。） コードでインフラ管理するの好きな人、IaCのトレンドを抑えておきたい人は必見かと思います！ 自分も参加してきますー。当日参加も可能みたいです。 <https://jawsug-cdk.connpass.com/event/411883/|https://jawsug-cdk.connpass.com/event/411883/>"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797988052.903209",
+          "text": "JAWS-UG CDK支部 2026年のAWS CDKの振り返り勉強会が本日19:30から開催されます！（社外勉強会です。） コードでインフラ管理するの好きな人、IaCのトレンドを抑えておきたい人は必見かと思います！ 自分も参加してきますー。当日参加も可能みたいです。 <https://jawsug-cdk.connpass.com/event/411883/|https://jawsug-cdk.connpass.com/event/411883/>",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797988052.903209",
+          "threadTs": null,
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "JAWS-UG CDK支部 2026年のAWS CDKの振り返り勉強会が本日19:30から開催されます！（社外勉強会です。） コードでインフラ管理するの好きな人、IaCのトレンドを抑えておきたい人は必見かと思います！ 自分も参加してきますー。当日参加も可能みたいです。 <https://jawsug-cdk.connpass.com/event/411883/|https://jawsug-cdk.connpass.com/event/411883/>\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1797991200.564749",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:藤井芙美子",
+      "personName": "藤井芙美子",
+      "slackIds": [
+        "U0A9EE7HZ3P"
+      ],
+      "message": "message:primary:C09N28KTKL1:1797991200.564749",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1797991200.564749",
+      "timestamp": "2026-12-23T02:00:00.564Z",
+      "detailBullets": [
+        "<@U0BEQ1Q1668> さん :tada:Happy Birthday:tada: お誕生日おめでとうございます！ 上皇陛下と同じ誕生日ですね！なんか、かっこいいな。 素敵な1年になりますように:sparkles:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1797991200.564749",
+          "text": "<@U0BEQ1Q1668> さん :tada:Happy Birthday:tada: お誕生日おめでとうございます！ 上皇陛下と同じ誕生日ですね！なんか、かっこいいな。 素敵な1年になりますように:sparkles:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1797991200.564749",
+          "threadTs": null,
+          "authorName": "藤井芙美子",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0BEQ1Q1668> さん :tada:Happy Birthday:tada: お誕生日おめでとうございます！ 上皇陛下と同じ誕生日ですね！なんか、かっこいいな。 素敵な1年になりますように:sparkles:\nソーシャル\nSales"
     }
   ]
 }
