@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-23T05:30:09.392Z",
+  "generatedAt": "2026-12-25T05:20:36.364Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -123579,7 +123579,7 @@
           "channelId": "C09N28KTKL1",
           "channelName": "ソーシャル",
           "messageTs": "1797988052.903209",
-          "threadTs": null,
+          "threadTs": "1797988052.903209",
           "authorName": "青木淳一郎",
           "permalink": null
         }
@@ -123619,6 +123619,283 @@
         }
       ],
       "searchText": "<@U0BEQ1Q1668> さん :tada:Happy Birthday:tada: お誕生日おめでとうございます！ 上皇陛下と同じ誕生日ですね！なんか、かっこいいな。 素敵な1年になりますように:sparkles:\nソーシャル\nSales"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798106708.385529",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:小林 美咲",
+      "personName": "小林 美咲",
+      "slackIds": [
+        "U0APQEHUJ7R"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798106708.385529",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798106708.385529",
+      "timestamp": "2026-12-24T10:05:08.385Z",
+      "detailBullets": [
+        "楽しかった忘年会から約１週間…！ 改めて戸塚さん、設営された方々ありがとうございました:relaxed::pray: 今日はクリスマスイブなんですね！ 朝は無かったのに帰る際には現場の前にクリスマスマーケットが出ていて、謎に人力車が何台も現場周辺を周回していました:santa::deer::deer: クリスマスツリーやイルミネーションを横目に駅に向かっていたら、満月:full_moon:が出ていたので、あえて写真は撮らずに改札に向かいました=͟͟͞͞( ˙-˙ )ง イルミネーションよりも月派です:full_moon::full_moon::full_moon::full_moon::full_moon: 皆さんはどんなクリスマスイブ、クリスマスを過ごす予定ですか？:santa::sparkles:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798106708.385529",
+          "text": "楽しかった忘年会から約１週間…！ 改めて戸塚さん、設営された方々ありがとうございました:relaxed::pray: 今日はクリスマスイブなんですね！ 朝は無かったのに帰る際には現場の前にクリスマスマーケットが出ていて、謎に人力車が何台も現場周辺を周回していました:santa::deer::deer: クリスマスツリーやイルミネーションを横目に駅に向かっていたら、満月:full_moon:が出ていたので、あえて写真は撮らずに改札に向かいました=͟͟͞͞( ˙-˙ )ง イルミネーションよりも月派です:full_moon::full_moon::full_moon::full_moon::full_moon: 皆さんはどんなクリスマスイブ、クリスマスを過ごす予定ですか？:santa::sparkles:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798106708.385529",
+          "threadTs": "1798106708.385529",
+          "authorName": "小林 美咲",
+          "permalink": null
+        }
+      ],
+      "searchText": "楽しかった忘年会から約１週間…！ 改めて戸塚さん、設営された方々ありがとうございました:relaxed::pray: 今日はクリスマスイブなんですね！ 朝は無かったのに帰る際には現場の前にクリスマスマーケットが出ていて、謎に人力車が何台も現場周辺を周回していました:santa::deer::deer: クリスマスツリーやイルミネーションを横目に駅に向かっていたら、満月:full_moon:が出ていたので、あえて写真は撮らずに改札に向かいました=͟͟͞͞( ˙-˙ )ง イルミネーションよりも月派です:full_moon::full_moon::full_moon::full_moon::full_moon: 皆さんはどんなクリスマスイブ、クリスマスを過ごす予定ですか？:santa::sparkles:\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798113029.092069",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798113029.092069",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798113029.092069",
+      "timestamp": "2026-12-24T11:50:29.092Z",
+      "detailBullets": [
+        "メリークリスマス:santa: 忘年会楽しかったっすねー！もう1週間経ったって信じられないです笑 満月＋イルミネーションきれいなの間違いないですね:sparkles: 僕は風邪菌をもらったのか鼻水が止まらないので自宅に戻り、Uberで餃子2枚、チャーハン、皿うどん、海鮮丼を頼み栄養を蓄えています！ 良いクリスマスを:christmas_tree:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798113029.092069",
+          "text": "メリークリスマス:santa: 忘年会楽しかったっすねー！もう1週間経ったって信じられないです笑 満月＋イルミネーションきれいなの間違いないですね:sparkles: 僕は風邪菌をもらったのか鼻水が止まらないので自宅に戻り、Uberで餃子2枚、チャーハン、皿うどん、海鮮丼を頼み栄養を蓄えています！ 良いクリスマスを:christmas_tree:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798113029.092069",
+          "threadTs": "1798106708.385529",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "メリークリスマス:santa: 忘年会楽しかったっすねー！もう1週間経ったって信じられないです笑 満月＋イルミネーションきれいなの間違いないですね:sparkles: 僕は風邪菌をもらったのか鼻水が止まらないので自宅に戻り、Uberで餃子2枚、チャーハン、皿うどん、海鮮丼を頼み栄養を蓄えています！ 良いクリスマスを:christmas_tree:\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798113067.766819",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798113067.766819",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798113067.766819",
+      "timestamp": "2026-12-24T11:51:07.766Z",
+      "detailBullets": [
+        "これアーカイブとかないですか？見れなかった。。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798113067.766819",
+          "text": "これアーカイブとかないですか？見れなかった。。",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798113067.766819",
+          "threadTs": "1797988052.903209",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "これアーカイブとかないですか？見れなかった。。\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798113439.613019",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798113439.613019",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798113439.613019",
+      "timestamp": "2026-12-24T11:57:19.613Z",
+      "detailBullets": [
+        "今のところ配信されていないですが、過去の勉強会もアーカイブあるのでXとYoutubeで公開されるはずです！ <https://x.com/jawsug_cdk|https://x.com/jawsug_cdk> <https://youtube.com/playlist?list=PLYMeJaIBczfrd8xReSsFOUgj5g2yjKn6g&amp;si=8Rbl8lP1N2ExLgPp|https://youtube.com/playlist?list=PLYMeJaIBczfrd8xReSsFOUgj5g2yjKn6g&amp;si=8Rbl8lP1N2ExLgPp>"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798113439.613019",
+          "text": "今のところ配信されていないですが、過去の勉強会もアーカイブあるのでXとYoutubeで公開されるはずです！ <https://x.com/jawsug_cdk|https://x.com/jawsug_cdk> <https://youtube.com/playlist?list=PLYMeJaIBczfrd8xReSsFOUgj5g2yjKn6g&amp;si=8Rbl8lP1N2ExLgPp|https://youtube.com/playlist?list=PLYMeJaIBczfrd8xReSsFOUgj5g2yjKn6g&amp;si=8Rbl8lP1N2ExLgPp>",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798113439.613019",
+          "threadTs": "1797988052.903209",
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "今のところ配信されていないですが、過去の勉強会もアーカイブあるのでXとYoutubeで公開されるはずです！ <https://x.com/jawsug_cdk|https://x.com/jawsug_cdk> <https://youtube.com/playlist?list=PLYMeJaIBczfrd8xReSsFOUgj5g2yjKn6g&amp;si=8Rbl8lP1N2ExLgPp|https://youtube.com/playlist?list=PLYMeJaIBczfrd8xReSsFOUgj5g2yjKn6g&amp;si=8Rbl8lP1N2ExLgPp>\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798114669.222369",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798114669.222369",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798114669.222369",
+      "timestamp": "2026-12-24T12:17:49.222Z",
+      "detailBullets": [
+        "メリークリスマス！！ ★福岡住みエンジニア向け★ 2027/2/4（木）19:00より『【現地開催】JAWS-UG福岡 #29 × Media-JAWS コラボ勉強会』がKBC九州朝日放送様 本社にて開催されます！（社外勉強会です） 放送・メディア × AWS の話を聞いて、映像やデータを扱うシステムから、日々の開発・運用まで、どんな工夫があるのか知れる貴重な機会になります！ KBCさん、TVQさんのエンジニアの方々をはじめ、JAWS-UG福岡とMedia-JAWSからの発表がメインになります。 私もLT応募しましたが、一足遅く定員オーバーで一般参加となりました。。次回こそは初外部LTとして参加予定です！ 勉強会後は懇親会も開催されますので、興味のある方は是非一緒に参加しましょう！ <https://jawsug-fukuoka.connpass.com/event/413405/|https://jawsug-fukuoka.connpass.com/event/413405/>"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798114669.222369",
+          "text": "メリークリスマス！！ ★福岡住みエンジニア向け★ 2027/2/4（木）19:00より『【現地開催】JAWS-UG福岡 #29 × Media-JAWS コラボ勉強会』がKBC九州朝日放送様 本社にて開催されます！（社外勉強会です） 放送・メディア × AWS の話を聞いて、映像やデータを扱うシステムから、日々の開発・運用まで、どんな工夫があるのか知れる貴重な機会になります！ KBCさん、TVQさんのエンジニアの方々をはじめ、JAWS-UG福岡とMedia-JAWSからの発表がメインになります。 私もLT応募しましたが、一足遅く定員オーバーで一般参加となりました。。次回こそは初外部LTとして参加予定です！ 勉強会後は懇親会も開催されますので、興味のある方は是非一緒に参加しましょう！ <https://jawsug-fukuoka.connpass.com/event/413405/|https://jawsug-fukuoka.connpass.com/event/413405/>",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798114669.222369",
+          "threadTs": null,
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "メリークリスマス！！ ★福岡住みエンジニア向け★ 2027/2/4（木）19:00より『【現地開催】JAWS-UG福岡 #29 × Media-JAWS コラボ勉強会』がKBC九州朝日放送様 本社にて開催されます！（社外勉強会です） 放送・メディア × AWS の話を聞いて、映像やデータを扱うシステムから、日々の開発・運用まで、どんな工夫があるのか知れる貴重な機会になります！ KBCさん、TVQさんのエンジニアの方々をはじめ、JAWS-UG福岡とMedia-JAWSからの発表がメインになります。 私もLT応募しましたが、一足遅く定員オーバーで一般参加となりました。。次回こそは初外部LTとして参加予定です！ 勉強会後は懇親会も開催されますので、興味のある方は是非一緒に参加しましょう！ <https://jawsug-fukuoka.connpass.com/event/413405/|https://jawsug-fukuoka.connpass.com/event/413405/>\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798115297.490049",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:小林 美咲",
+      "personName": "小林 美咲",
+      "slackIds": [
+        "U0APQEHUJ7R"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798115297.490049",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798115297.490049",
+      "timestamp": "2026-12-24T12:28:17.490Z",
+      "detailBullets": [
+        "<@U09MGUVJ8BV> メリメリクリスマス:santa::christmas_tree:イブ Uberじゃなくてお粥とか消化に良いもの食べてちゃんと休んでくださいwww 風邪よりも胃もたれの方が心配ですwww"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798115297.490049",
+          "text": "<@U09MGUVJ8BV> メリメリクリスマス:santa::christmas_tree:イブ Uberじゃなくてお粥とか消化に良いもの食べてちゃんと休んでくださいwww 風邪よりも胃もたれの方が心配ですwww",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798115297.490049",
+          "threadTs": "1798106708.385529",
+          "authorName": "小林 美咲",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MGUVJ8BV> メリメリクリスマス:santa::christmas_tree:イブ Uberじゃなくてお粥とか消化に良いもの食べてちゃんと休んでくださいwww 風邪よりも胃もたれの方が心配ですwww\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798153687.772279",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798153687.772279",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798153687.772279",
+      "timestamp": "2026-12-24T23:08:07.772Z",
+      "detailBullets": [
+        "<@U0APQEHUJ7R> 上記で一晩寝たら治りましたね笑"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798153687.772279",
+          "text": "<@U0APQEHUJ7R> 上記で一晩寝たら治りましたね笑",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798153687.772279",
+          "threadTs": "1798106708.385529",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U0APQEHUJ7R> 上記で一晩寝たら治りましたね笑\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1798163140.083269",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:藤井芙美子",
+      "personName": "藤井芙美子",
+      "slackIds": [
+        "U0A9EE7HZ3P"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1798163140.083269",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1798163140.083269",
+      "timestamp": "2026-12-25T01:45:40.083Z",
+      "detailBullets": [
+        "<!channel> 【毎月の稼働報告について改めて周知します】 特に、12月入社の人、待機から常駐先が決まった人は必ず読んでください。 Saitekiでは毎月の稼働報告に、自社勤務表と客先勤務表の2種を作成していただきます。 なぜ2種類の勤務表を出す必要が？と思われるかもしれませんが、 それぞれ利用用途が全く違うのです。 ご面倒とは思いますが、2種類の勤務表の作成にご協力をお願い致します。 *【自社勤務表】* *ご自身のお給料計算のために必要です。社労士と共有しています。* (添付：(プロパー用)勤怠管理表_name_yyyymm_ver20261026.xlsx) ・提出期限→毎月第一営業日 ・その他提出物→経費の領収書、交通費申請書、有給・特休申請シート *【客先勤務表】* *お客様とSaitekiの間での請求処理に必要です。* (客先で用意されることがほとんどです) ・提出期限→お客様から指定された期日 ・その他提出物→客先指定の経費申請や交通費申請シートなど <https://saiteki-hq.slack.com/archives/C09MKT8QKAR/p179784..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1798163140.083269",
+          "text": "<!channel> 【毎月の稼働報告について改めて周知します】 特に、12月入社の人、待機から常駐先が決まった人は必ず読んでください。 Saitekiでは毎月の稼働報告に、自社勤務表と客先勤務表の2種を作成していただきます。 なぜ2種類の勤務表を出す必要が？と思われるかもしれませんが、 それぞれ利用用途が全く違うのです。 ご面倒とは思いますが、2種類の勤務表の作成にご協力をお願い致します。 *【自社勤務表】* *ご自身のお給料計算のために必要です。社労士と共有しています。* (添付：(プロパー用)勤怠管理表_name_yyyymm_ver20261026.xlsx) ・提出期限→毎月第一営業日 ・その他提出物→経費の領収書、交通費申請書、有給・特休申請シート *【客先勤務表】* *お客様とSaitekiの間での請求処理に必要です。* (客先で用意されることがほとんどです) ・提出期限→お客様から指定された期日 ・その他提出物→客先指定の経費申請や交通費申請シートなど <https://saiteki-hq.slack.com/archives/C09MKT8QKAR/p1797840585451899|https://saiteki-hq.slack.com/archives/C09MKT8QKAR/p1797840585451899> ↑ 中臣さんからアナウンスがあった通り、 自社勤務表、その他交通費や経費のご提出は、 第一営業日、*2027年1月4日の提出*をお願いしています。 常駐先によってはお休み中の方もいらっしゃるかもしれませんが、 期限内のご提出をよろしくお願い...",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1798163140.083269",
+          "threadTs": null,
+          "authorName": "藤井芙美子",
+          "permalink": null
+        }
+      ],
+      "searchText": "<!channel> 【毎月の稼働報告について改めて周知します】 特に、12月入社の人、待機から常駐先が決まった人は必ず読んでください。 Saitekiでは毎月の稼働報告に、自社勤務表と客先勤務表の2種を作成していただきます。 なぜ2種類の勤務表を出す必要が？と思われるかもしれませんが、 それぞれ利用用途が全く違うのです。 ご面倒とは思いますが、2種類の勤務表の作成にご協力をお願い致します。 *【自社勤務表】* *ご自身のお給料計算のために必要です。社労士と共有しています。* (添付：(プロパー用)勤怠管理表_name_yyyymm_ver20261026.xlsx) ・提出期限→毎月第一営業日 ・その他提出物→経費の領収書、交通費申請書、有給・特休申請シート *【客先勤務表】* *お客様とSaitekiの間での請求処理に必要です。* (客先で用意されることがほとんどです) ・提出期限→お客様から指定された期日 ・その他提出物→客先指定の経費申請や交通費申請シートなど <https://saiteki-hq.slack.com/archives/C09MKT8QKAR/p1797840585451899|https://saiteki-hq.slack.com/archives/C09MKT8QKAR/p1797840585451899> ↑ 中臣さんからアナウンスがあった通り、 自社勤務表、その他交通費や経費のご提出は、 第一営業日、*2027年1月4日の提出*をお願いしています。 常駐先によってはお休み中の方もいらっしゃるかもしれませんが、 期限内のご提出をよろしくお願い致します:woman-bowing: 渋谷本社は29日まで稼働しています。 ご質問ございましたたSlackへご連絡ください。 それでは皆さま、良いお年をお迎えください:daruma-slackbot:\nall-saiteki\nSales"
     }
   ]
 }
