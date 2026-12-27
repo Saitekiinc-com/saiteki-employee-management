@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-26T05:17:35.908Z",
+  "generatedAt": "2026-12-27T05:03:34.279Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -124068,6 +124068,144 @@
         }
       ],
       "searchText": "<@U0B0CBE9N7R> さん :tada:Happy Birthday:birthday: お誕生日おめでとうございます！ 今後のご活躍を祈ってます。 素敵な1年になりますように:sparkles:\nソーシャル\nSales"
+    },
+    {
+      "@id": "search-message:primary:C09MKT8QKAR:1798285451.497979",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09MKT8QKAR:1798285451.497979",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: all-saiteki",
+      "topicLabel": "all-saiteki",
+      "messageTs": "1798285451.497979",
+      "timestamp": "2026-12-26T11:44:11.497Z",
+      "detailBullets": [
+        "<!here> 今週の「Letter of T」を公開しました！ *■ DITとの関係を深め、来期の取引へ* DITの角田営業部長との会食をきっかけに、二人でゴルフに行くことになりました。私自身がSaitekiの顔として関係を築き、来期の取引拡大につなげていきます。 *■ シンプルフォームと、金融機関向けの開発について意見交換* お客様の前に立ち、要件整理から開発・品質まで担うチームとして、どんな協業ができるか。年明けに具体的な話を進めます。 *■ パートナーズファンドと、来期に向けて* 来期の事業戦略や実績づくりについてこの数ヶ月で会話し続けています。徳田さん、深尾さんとともに会食にも行き、投資家との関係強化にも努めています。 この一年、皆さんがそれぞれの持ち場で積み上げてくれた仕事が、次の提案や新しい取引の機会につながっています。本当にありがとうございます。来年は「新しいSIerをつくる」というビジョンを、皆さんと一緒に実績で語れる一年にしましょう！ 昨日が仕事納めだったメンバーも多いと思いますが、本社は最終営業日の29日までガッツリ稼働していますので、会社としての1年の振り返り..."
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09MKT8QKAR:1798285451.497979",
+          "text": "<!here> 今週の「Letter of T」を公開しました！ *■ DITとの関係を深め、来期の取引へ* DITの角田営業部長との会食をきっかけに、二人でゴルフに行くことになりました。私自身がSaitekiの顔として関係を築き、来期の取引拡大につなげていきます。 *■ シンプルフォームと、金融機関向けの開発について意見交換* お客様の前に立ち、要件整理から開発・品質まで担うチームとして、どんな協業ができるか。年明けに具体的な話を進めます。 *■ パートナーズファンドと、来期に向けて* 来期の事業戦略や実績づくりについてこの数ヶ月で会話し続けています。徳田さん、深尾さんとともに会食にも行き、投資家との関係強化にも努めています。 この一年、皆さんがそれぞれの持ち場で積み上げてくれた仕事が、次の提案や新しい取引の機会につながっています。本当にありがとうございます。来年は「新しいSIerをつくる」というビジョンを、皆さんと一緒に実績で語れる一年にしましょう！ 昨日が仕事納めだったメンバーも多いと思いますが、本社は最終営業日の29日までガッツリ稼働していますので、会社としての1年の振り返りは年内に書いてまたSlackで共有します！ そういう意味ではまだ年内最後の発信というわけではないのですが、昨日が仕事納めだった皆さん、本当に1年間お疲れさまでした。一生懸命、稼働してくださってありがとうございました。年末年始はゆっくりお休みください！ まだ仕事が残っているメンバーの皆さん、最後まで頑張り、良い形で2026年を締めくくりましょう！ ▼ <https://app.notion.com/...",
+          "channelId": "C09MKT8QKAR",
+          "channelName": "all-saiteki",
+          "messageTs": "1798285451.497979",
+          "threadTs": null,
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "<!here> 今週の「Letter of T」を公開しました！ *■ DITとの関係を深め、来期の取引へ* DITの角田営業部長との会食をきっかけに、二人でゴルフに行くことになりました。私自身がSaitekiの顔として関係を築き、来期の取引拡大につなげていきます。 *■ シンプルフォームと、金融機関向けの開発について意見交換* お客様の前に立ち、要件整理から開発・品質まで担うチームとして、どんな協業ができるか。年明けに具体的な話を進めます。 *■ パートナーズファンドと、来期に向けて* 来期の事業戦略や実績づくりについてこの数ヶ月で会話し続けています。徳田さん、深尾さんとともに会食にも行き、投資家との関係強化にも努めています。 この一年、皆さんがそれぞれの持ち場で積み上げてくれた仕事が、次の提案や新しい取引の機会につながっています。本当にありがとうございます。来年は「新しいSIerをつくる」というビジョンを、皆さんと一緒に実績で語れる一年にしましょう！ 昨日が仕事納めだったメンバーも多いと思いますが、本社は最終営業日の29日までガッツリ稼働していますので、会社としての1年の振り返りは年内に書いてまたSlackで共有します！ そういう意味ではまだ年内最後の発信というわけではないのですが、昨日が仕事納めだった皆さん、本当に1年間お疲れさまでした。一生懸命、稼働してくださってありがとうございました。年末年始はゆっくりお休みください！ まだ仕事が残っているメンバーの皆さん、最後まで頑張り、良い形で2026年を締めくくりましょう！ ▼ <https://app.notion.com/p/Letter-of-T-2026-12-26-442dfb42679c80d09a7cf58b72ddf69d|Letter of T｜2026.12.26>\nall-saiteki\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798324651.347229",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:松井誠",
+      "personName": "松井誠",
+      "slackIds": [
+        "U0BBLLB4YE8"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798324651.347229",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798324651.347229",
+      "timestamp": "2026-12-26T22:37:31.347Z",
+      "detailBullets": [
+        "<#C0CLPH9GEUT> <@U09MGUVJ8BV> <@U0C4H65SSSD> <@U0CB2T97HE3> 最近、冷え込みが進みちらほら雪の影が見れる今日この頃、皆様いかがでしょうか さておきまして、昨日のサバゲ部の活動記録を残したいと思います。 昨日、ご参加頂きました。 上原さん、天野さん、ありがとうございます。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798324651.347229",
+          "text": "<#C0CLPH9GEUT> <@U09MGUVJ8BV> <@U0C4H65SSSD> <@U0CB2T97HE3> 最近、冷え込みが進みちらほら雪の影が見れる今日この頃、皆様いかがでしょうか さておきまして、昨日のサバゲ部の活動記録を残したいと思います。 昨日、ご参加頂きました。 上原さん、天野さん、ありがとうございます。",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798324651.347229",
+          "threadTs": "1798324651.347229",
+          "authorName": "松井誠",
+          "permalink": null
+        }
+      ],
+      "searchText": "<#C0CLPH9GEUT> <@U09MGUVJ8BV> <@U0C4H65SSSD> <@U0CB2T97HE3> 最近、冷え込みが進みちらほら雪の影が見れる今日この頃、皆様いかがでしょうか さておきまして、昨日のサバゲ部の活動記録を残したいと思います。 昨日、ご参加頂きました。 上原さん、天野さん、ありがとうございます。\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798327061.594429",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:戸塚直道",
+      "personName": "戸塚直道",
+      "slackIds": [
+        "U09MGUVJ8BV",
+        "U07288UDABX"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798327061.594429",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798327061.594429",
+      "timestamp": "2026-12-26T23:17:41.594Z",
+      "detailBullets": [
+        "松井さん、上原さんが味方のサバゲーほど心強いものはないっすね笑 動画の天野さんの勇み足もすごい笑 今回は行けませんでしたが次回は参加したいです！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798327061.594429",
+          "text": "松井さん、上原さんが味方のサバゲーほど心強いものはないっすね笑 動画の天野さんの勇み足もすごい笑 今回は行けませんでしたが次回は参加したいです！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798327061.594429",
+          "threadTs": "1798324651.347229",
+          "authorName": "戸塚直道",
+          "permalink": null
+        }
+      ],
+      "searchText": "松井さん、上原さんが味方のサバゲーほど心強いものはないっすね笑 動画の天野さんの勇み足もすごい笑 今回は行けませんでしたが次回は参加したいです！\nソーシャル\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798336635.575719",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:松井誠",
+      "personName": "松井誠",
+      "slackIds": [
+        "U0BBLLB4YE8"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798336635.575719",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798336635.575719",
+      "timestamp": "2026-12-27T01:57:15.575Z",
+      "detailBullets": [
+        "<@U09MGUVJ8BV> 是非、お待ちしております。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798336635.575719",
+          "text": "<@U09MGUVJ8BV> 是非、お待ちしております。",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798336635.575719",
+          "threadTs": "1798324651.347229",
+          "authorName": "松井誠",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MGUVJ8BV> 是非、お待ちしております。\nソーシャル\nOther"
     }
   ]
 }
