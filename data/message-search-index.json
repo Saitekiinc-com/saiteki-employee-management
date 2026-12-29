@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-27T05:03:34.279Z",
+  "generatedAt": "2026-12-29T06:37:25.315Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -124206,6 +124206,109 @@
         }
       ],
       "searchText": "<@U09MGUVJ8BV> 是非、お待ちしております。\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798511889.880409",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:藤井芙美子",
+      "personName": "藤井芙美子",
+      "slackIds": [
+        "U0A9EE7HZ3P"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798511889.880409",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798511889.880409",
+      "timestamp": "2026-12-29T02:38:09.880Z",
+      "detailBullets": [
+        "保育園は既にお休みなので、母の横で仕事してる人がいます。 年内最終営業日、総務業務と母業務、同時進行で頑張ります。 皆さん良いお年を。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798511889.880409",
+          "text": "保育園は既にお休みなので、母の横で仕事してる人がいます。 年内最終営業日、総務業務と母業務、同時進行で頑張ります。 皆さん良いお年を。",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798511889.880409",
+          "threadTs": "1798511889.880409",
+          "authorName": "藤井芙美子",
+          "permalink": null
+        }
+      ],
+      "searchText": "保育園は既にお休みなので、母の横で仕事してる人がいます。 年内最終営業日、総務業務と母業務、同時進行で頑張ります。 皆さん良いお年を。\nソーシャル\nSales"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798512360.655919",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798512360.655919",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798512360.655919",
+      "timestamp": "2026-12-29T02:46:00.655Z",
+      "detailBullets": [
+        "将来有望！ 昨日は僕の家も冬休み中の子どもたちが横におりながらの業務でした！なかなか疲れました:sweat_drops:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798512360.655919",
+          "text": "将来有望！ 昨日は僕の家も冬休み中の子どもたちが横におりながらの業務でした！なかなか疲れました:sweat_drops:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798512360.655919",
+          "threadTs": "1798511889.880409",
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "将来有望！ 昨日は僕の家も冬休み中の子どもたちが横におりながらの業務でした！なかなか疲れました:sweat_drops:\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798514117.965459",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:藤井芙美子",
+      "personName": "藤井芙美子",
+      "slackIds": [
+        "U0A9EE7HZ3P"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798514117.965459",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798514117.965459",
+      "timestamp": "2026-12-29T03:15:17.965Z",
+      "detailBullets": [
+        "<@U09NHL5HMRN> お疲れさまです～ 保育園のありがたみをひしひしと感じますよね:sweat_smile:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798514117.965459",
+          "text": "<@U09NHL5HMRN> お疲れさまです～ 保育園のありがたみをひしひしと感じますよね:sweat_smile:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798514117.965459",
+          "threadTs": "1798511889.880409",
+          "authorName": "藤井芙美子",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09NHL5HMRN> お疲れさまです～ 保育園のありがたみをひしひしと感じますよね:sweat_smile:\nソーシャル\nSales"
     }
   ]
 }
