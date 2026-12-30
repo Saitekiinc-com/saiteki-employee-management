@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-29T06:37:25.315Z",
+  "generatedAt": "2026-12-30T05:42:46.445Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -124309,6 +124309,110 @@
         }
       ],
       "searchText": "<@U09NHL5HMRN> お疲れさまです～ 保育園のありがたみをひしひしと感じますよね:sweat_smile:\nソーシャル\nSales"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798546205.060989",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:松井誠",
+      "personName": "松井誠",
+      "slackIds": [
+        "U0BBLLB4YE8"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798546205.060989",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798546205.060989",
+      "timestamp": "2026-12-29T12:10:05.060Z",
+      "detailBullets": [
+        "今年も色々なことがございましたが 後わずかとなりました、 皆様いかがお過ごしでしょうか？ 今年も振り返ると目まぐるしい1年でしたなぁとふと思い少し来年に向けた抱負を独り言で呟きたいと思います。 来年は3つ成し遂げたいと思っている事があります。 1つにAWSのSAAかLPICレベル2を取ること 2つ目はサバゲーフィールドを貸し切ってどんちゃん騒ぎする事 3つ目、今の現場を安定稼働まで持っていく事 この3つを来年の抱負として呟きたいと思います。 では皆様よいお年を、私は明日も仕事でございます:smile:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798546205.060989",
+          "text": "今年も色々なことがございましたが 後わずかとなりました、 皆様いかがお過ごしでしょうか？ 今年も振り返ると目まぐるしい1年でしたなぁとふと思い少し来年に向けた抱負を独り言で呟きたいと思います。 来年は3つ成し遂げたいと思っている事があります。 1つにAWSのSAAかLPICレベル2を取ること 2つ目はサバゲーフィールドを貸し切ってどんちゃん騒ぎする事 3つ目、今の現場を安定稼働まで持っていく事 この3つを来年の抱負として呟きたいと思います。 では皆様よいお年を、私は明日も仕事でございます:smile:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798546205.060989",
+          "threadTs": "1798546205.060989",
+          "authorName": "松井誠",
+          "permalink": null
+        }
+      ],
+      "searchText": "今年も色々なことがございましたが 後わずかとなりました、 皆様いかがお過ごしでしょうか？ 今年も振り返ると目まぐるしい1年でしたなぁとふと思い少し来年に向けた抱負を独り言で呟きたいと思います。 来年は3つ成し遂げたいと思っている事があります。 1つにAWSのSAAかLPICレベル2を取ること 2つ目はサバゲーフィールドを貸し切ってどんちゃん騒ぎする事 3つ目、今の現場を安定稼働まで持っていく事 この3つを来年の抱負として呟きたいと思います。 では皆様よいお年を、私は明日も仕事でございます:smile:\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798547228.878429",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798547228.878429",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798547228.878429",
+      "timestamp": "2026-12-29T12:27:08.878Z",
+      "detailBullets": [
+        "今年も1年お疲れ様でした！ 忘年会でホンモノ松井さんに会えて話せて嬉しかったです！ 資格にサバゲーに現場の安定稼働に目標最高ですね！ 来年もよろしくお願いします:bow:"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798547228.878429",
+          "text": "今年も1年お疲れ様でした！ 忘年会でホンモノ松井さんに会えて話せて嬉しかったです！ 資格にサバゲーに現場の安定稼働に目標最高ですね！ 来年もよろしくお願いします:bow:",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798547228.878429",
+          "threadTs": "1798546205.060989",
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "今年も1年お疲れ様でした！ 忘年会でホンモノ松井さんに会えて話せて嬉しかったです！ 資格にサバゲーに現場の安定稼働に目標最高ですね！ 来年もよろしくお願いします:bow:\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09Q1KNL2P8:1798588327.048999",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09Q1KNL2P8:1798588327.048999",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: オススメ本",
+      "topicLabel": "オススメ本",
+      "messageTs": "1798588327.048999",
+      "timestamp": "2026-12-29T23:52:07.048Z",
+      "detailBullets": [
+        "今年出会った本で一番勇気と暑苦しいくらいのエールをもらって最高に良かった本です！ 気になる方は年末年始で読んでみてください！ ■書籍名 たった一人の熱狂 ■著者 見城 徹 ■リンク <https://amzn.asia/d/0hlLh01b|https://amzn.asia/d/0hlLh01b> ■読む前の目的 特に目的はなかったが、いろんな人がおすすめしていたから読んでみた ■得られた知識 古臭い考えだけど、とにかく気持ちと情熱でやり切ることの大切さを痛感した ■実務における活用 技術やTips的な考えは特にないけど、自分がやるべき仕事に邁進、熱狂して心血注ぎこんでやりきること ■良かった点 とにかくやる気が出る！ ■難しかった点・合わなかった点 特にない。話も非常に分かりやすい。 ■どんな人におすすめか とにかく仕事に打ち込みたい人。もう一つ殻を破りたい人。暑苦しいほどのエールがほしい人。"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09Q1KNL2P8:1798588327.048999",
+          "text": "今年出会った本で一番勇気と暑苦しいくらいのエールをもらって最高に良かった本です！ 気になる方は年末年始で読んでみてください！ ■書籍名 たった一人の熱狂 ■著者 見城 徹 ■リンク <https://amzn.asia/d/0hlLh01b|https://amzn.asia/d/0hlLh01b> ■読む前の目的 特に目的はなかったが、いろんな人がおすすめしていたから読んでみた ■得られた知識 古臭い考えだけど、とにかく気持ちと情熱でやり切ることの大切さを痛感した ■実務における活用 技術やTips的な考えは特にないけど、自分がやるべき仕事に邁進、熱狂して心血注ぎこんでやりきること ■良かった点 とにかくやる気が出る！ ■難しかった点・合わなかった点 特にない。話も非常に分かりやすい。 ■どんな人におすすめか とにかく仕事に打ち込みたい人。もう一つ殻を破りたい人。暑苦しいほどのエールがほしい人。",
+          "channelId": "C09Q1KNL2P8",
+          "channelName": "オススメ本",
+          "messageTs": "1798588327.048999",
+          "threadTs": null,
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "今年出会った本で一番勇気と暑苦しいくらいのエールをもらって最高に良かった本です！ 気になる方は年末年始で読んでみてください！ ■書籍名 たった一人の熱狂 ■著者 見城 徹 ■リンク <https://amzn.asia/d/0hlLh01b|https://amzn.asia/d/0hlLh01b> ■読む前の目的 特に目的はなかったが、いろんな人がおすすめしていたから読んでみた ■得られた知識 古臭い考えだけど、とにかく気持ちと情熱でやり切ることの大切さを痛感した ■実務における活用 技術やTips的な考えは特にないけど、自分がやるべき仕事に邁進、熱狂して心血注ぎこんでやりきること ■良かった点 とにかくやる気が出る！ ■難しかった点・合わなかった点 特にない。話も非常に分かりやすい。 ■どんな人におすすめか とにかく仕事に打ち込みたい人。もう一つ殻を破りたい人。暑苦しいほどのエールがほしい人。\nオススメ本\nEngineer"
     }
   ]
 }

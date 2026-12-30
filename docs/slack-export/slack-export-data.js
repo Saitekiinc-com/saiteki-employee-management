@@ -1,8 +1,8 @@
 window.SLACK_EXPORT_DATA = {
   "exportName": "data/slack-messages.jsonl",
-  "generatedAt": "2026-12-29T06:37:25.548Z",
+  "generatedAt": "2026-12-30T05:42:46.685Z",
   "channelCount": 15,
-  "totalMessages": 3872,
+  "totalMessages": 3875,
   "channels": [
     {
       "id": "C09N28KTKL1",
@@ -27249,9 +27249,49 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09N28KTKL1:1798546205.060989",
+          "workspace": "primary",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "user": "U0BBLLB4YE8",
+          "userName": "松井誠",
+          "userRealName": "松井誠",
+          "text": "今年も色々なことがございましたが 後わずかとなりました、 皆様いかがお過ごしでしょうか？ 今年も振り返ると目まぐるしい1年でしたなぁとふと思い少し来年に向けた抱負を独り言で呟きたいと思います。 来年は3つ成し遂げたいと思っている事があります。 1つにAWSのSAAかLPICレベル2を取ること 2つ目はサバゲーフィールドを貸し切ってどんちゃん騒ぎする事 3つ目、今の現場を安定稼働まで持っていく事 この3つを来年の抱負として呟きたいと思います。 では皆様よいお年を、私は明日も仕事でございます:smile:",
+          "rawText": "今年も色々なことがございましたが\n後わずかとなりました、\n皆様いかがお過ごしでしょうか？\n今年も振り返ると目まぐるしい1年でしたなぁとふと思い少し来年に向けた抱負を独り言で呟きたいと思います。\n来年は3つ成し遂げたいと思っている事があります。\n1つにAWSのSAAかLPICレベル2を取ること\n2つ目はサバゲーフィールドを貸し切ってどんちゃん騒ぎする事\n3つ目、今の現場を安定稼働まで持っていく事\nこの3つを来年の抱負として呟きたいと思います。\nでは皆様よいお年を、私は明日も仕事でございます:smile:",
+          "messageTs": "1798546205.060989",
+          "threadTs": "1798546205.060989",
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-29",
+          "timestamp": "2026-12-29T12:10:05.060Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
+        },
+        {
+          "id": "primary:C09N28KTKL1:1798547228.878429",
+          "workspace": "primary",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "user": "U09NHL5HMRN",
+          "userName": "青木淳一郎",
+          "userRealName": "青木淳一郎",
+          "text": "今年も1年お疲れ様でした！ 忘年会でホンモノ松井さんに会えて話せて嬉しかったです！ 資格にサバゲーに現場の安定稼働に目標最高ですね！ 来年もよろしくお願いします:bow:",
+          "rawText": "今年も1年お疲れ様でした！\n忘年会でホンモノ松井さんに会えて話せて嬉しかったです！\n資格にサバゲーに現場の安定稼働に目標最高ですね！\n来年もよろしくお願いします:bow:",
+          "messageTs": "1798547228.878429",
+          "threadTs": "1798546205.060989",
+          "parentUserId": "U0BBLLB4YE8",
+          "subtype": null,
+          "date": "2026-12-29",
+          "timestamp": "2026-12-29T12:27:08.878Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 1362,
+      "messageCount": 1364,
       "firstDate": "2025-10-21",
       "lastDate": "2026-12-29"
     },
@@ -74150,11 +74190,31 @@ window.SLACK_EXPORT_DATA = {
           "source": "slack_api",
           "sourceFile": "",
           "permalink": null
+        },
+        {
+          "id": "primary:C09Q1KNL2P8:1798588327.048999",
+          "workspace": "primary",
+          "channelId": "C09Q1KNL2P8",
+          "channelName": "オススメ本",
+          "user": "U09NHL5HMRN",
+          "userName": "青木淳一郎",
+          "userRealName": "青木淳一郎",
+          "text": "今年出会った本で一番勇気と暑苦しいくらいのエールをもらって最高に良かった本です！ 気になる方は年末年始で読んでみてください！ ■書籍名 たった一人の熱狂 ■著者 見城 徹 ■リンク <https://amzn.asia/d/0hlLh01b|https://amzn.asia/d/0hlLh01b> ■読む前の目的 特に目的はなかったが、いろんな人がおすすめしていたから読んでみた ■得られた知識 古臭い考えだけど、とにかく気持ちと情熱でやり切ることの大切さを痛感した ■実務における活用 技術やTips的な考えは特にないけど、自分がやるべき仕事に邁進、熱狂して心血注ぎこんでやりきること ■良かった点 とにかくやる気が出る！ ■難しかった点・合わなかった点 特にない。話も非常に分かりやすい。 ■どんな人におすすめか とにかく仕事に打ち込みたい人。もう一つ殻を破りたい人。暑苦しいほどのエールがほしい人。",
+          "rawText": "今年出会った本で一番勇気と暑苦しいくらいのエールをもらって最高に良かった本です！\n気になる方は年末年始で読んでみてください！\n\n■書籍名\nたった一人の熱狂\n\n■著者\n見城 徹\n\n■リンク\n<https://amzn.asia/d/0hlLh01b|https://amzn.asia/d/0hlLh01b>\n\n■読む前の目的\n特に目的はなかったが、いろんな人がおすすめしていたから読んでみた\n\n■得られた知識\n古臭い考えだけど、とにかく気持ちと情熱でやり切ることの大切さを痛感した\n\n■実務における活用\n技術やTips的な考えは特にないけど、自分がやるべき仕事に邁進、熱狂して心血注ぎこんでやりきること\n\n■良かった点\nとにかくやる気が出る！\n\n■難しかった点・合わなかった点\n特にない。話も非常に分かりやすい。\n\n■どんな人におすすめか\nとにかく仕事に打ち込みたい人。もう一つ殻を破りたい人。暑苦しいほどのエールがほしい人。",
+          "messageTs": "1798588327.048999",
+          "threadTs": null,
+          "parentUserId": null,
+          "subtype": null,
+          "date": "2026-12-29",
+          "timestamp": "2026-12-29T23:52:07.048Z",
+          "source": "slack_api",
+          "sourceFile": "",
+          "permalink": null
         }
       ],
-      "messageCount": 82,
+      "messageCount": 83,
       "firstDate": "2025-11-01",
-      "lastDate": "2026-10-28"
+      "lastDate": "2026-12-29"
     },
     {
       "id": "C0B5FKHTTCK",
