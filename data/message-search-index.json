@@ -6,7 +6,7 @@
     "message": "saiteki:message",
     "searchText": "saiteki:searchText"
   },
-  "generatedAt": "2026-12-31T05:44:05.715Z",
+  "generatedAt": "2027-01-01T06:03:37.475Z",
   "sourceFiles": [
     "data/slack-messages.jsonl",
     "data/employees.json"
@@ -124448,6 +124448,144 @@
         }
       ],
       "searchText": "<!channel> 皆さん、今年も一年、本当にありがとうございました！ 昨年の忘年会では、自宅に集まった5人で「来年はまず100名の会社をつくる」と話しました。あれから一年、Saitekiは入社予定の方を含めて100名規模の組織になりました。 今年は仲間が一気に増えただけでなく、仕事の幅も広がりました。大手SIerとの取引が増え、一人での参画から複数名のチームで担う案件への参画実績が増えました。会社として仕事を請負で受託し、やり切る実績も生まれました。許認可や資格の整備も進み、以前は挑戦できなかった仕事に手を挙げられるようになっています。 この変化は、現場でお客様の期待に応えてくれた皆さん、新しい仕事や仲間との出会いをつくってくれた皆さん、日々の会社運営を支えてくれた皆さん、一人ひとりのおかげさまです。本当にありがとうございます。 今年の出来事と、来年に向けた思いをnoteにまとめました。皆さんと一緒につくってきた一年の記録として、ぜひ読んでもらえたらうれしいです。noteはあくまで社外向けの記録なので、社内向けのドキュメント「Letter of T」の方が内容としては厚く、充実しています笑 もし、より細かく振り返りたい方がいたらLetterを読み返してみてください！ <https://note.com/saitekiinc/n/ne2bdcbbd278d|note.com/saitekiinc/n/…> 当然ながら100名はゴールではなく、ここからがスタートです。来年は、皆さんがもっと挑戦できる仕事をつくり、「Saitekiに入って良かった」と思える会社にしていきます。 年末はゆっくり休んでください。今年も本当にありがとうございました。来年もよろしくお願いします！\nall-saiteki\n経営"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798761602.238689",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:永井",
+      "personName": "永井",
+      "slackIds": [
+        "U09QZF7KT2P"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798761602.238689",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798761602.238689",
+      "timestamp": "2027-01-01T00:00:02.238Z",
+      "detailBullets": [
+        "今年も良い 1 年になりますように！年賀状が届きました。 :flags: カードを開く button デスクトップでのみ利用できます"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798761602.238689",
+          "text": "今年も良い 1 年になりますように！年賀状が届きました。 :flags: カードを開く button デスクトップでのみ利用できます",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798761602.238689",
+          "threadTs": null,
+          "authorName": "永井",
+          "permalink": null
+        }
+      ],
+      "searchText": "今年も良い 1 年になりますように！年賀状が届きました。 :flags: カードを開く button デスクトップでのみ利用できます\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798767302.784139",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:田浦裕樹",
+      "personName": "田浦裕樹",
+      "slackIds": [
+        "U09MM9KS06S",
+        "U09822KG6DT"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798767302.784139",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798767302.784139",
+      "timestamp": "2027-01-01T01:35:02.784Z",
+      "detailBullets": [
+        "あけましておめでとうございます:bamboo: 羊文学年が始まりました:raised_hands: 未年ではありますが、昇り龍のごとく、皆様にとってもSaitekiにとっても、さらに大きく飛躍する一年となりますように:bangbang: 本年もよろしくお願いいたします:blush: <https://youtu.be/qknDI1k39Ic?si=KiLI30B-a82xJBzm|https://youtu.be/qknDI1k39Ic?si=KiLI30B-a82xJBzm>"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798767302.784139",
+          "text": "あけましておめでとうございます:bamboo: 羊文学年が始まりました:raised_hands: 未年ではありますが、昇り龍のごとく、皆様にとってもSaitekiにとっても、さらに大きく飛躍する一年となりますように:bangbang: 本年もよろしくお願いいたします:blush: <https://youtu.be/qknDI1k39Ic?si=KiLI30B-a82xJBzm|https://youtu.be/qknDI1k39Ic?si=KiLI30B-a82xJBzm>",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798767302.784139",
+          "threadTs": "1798767302.784139",
+          "authorName": "田浦裕樹",
+          "permalink": null
+        }
+      ],
+      "searchText": "あけましておめでとうございます:bamboo: 羊文学年が始まりました:raised_hands: 未年ではありますが、昇り龍のごとく、皆様にとってもSaitekiにとっても、さらに大きく飛躍する一年となりますように:bangbang: 本年もよろしくお願いいたします:blush: <https://youtu.be/qknDI1k39Ic?si=KiLI30B-a82xJBzm|https://youtu.be/qknDI1k39Ic?si=KiLI30B-a82xJBzm>\nソーシャル\nEngineer"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798769804.167099",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:徳田健一",
+      "personName": "徳田健一",
+      "slackIds": [
+        "U0APF134ZP1"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798769804.167099",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798769804.167099",
+      "timestamp": "2027-01-01T02:16:44.167Z",
+      "detailBullets": [
+        "<@U09MM9KS06S> 初夢も仕事の徳田です！ 今年もよろしくお願いします！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798769804.167099",
+          "text": "<@U09MM9KS06S> 初夢も仕事の徳田です！ 今年もよろしくお願いします！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798769804.167099",
+          "threadTs": "1798767302.784139",
+          "authorName": "徳田健一",
+          "permalink": null
+        }
+      ],
+      "searchText": "<@U09MM9KS06S> 初夢も仕事の徳田です！ 今年もよろしくお願いします！\nソーシャル\nOther"
+    },
+    {
+      "@id": "search-message:primary:C09N28KTKL1:1798770176.753109",
+      "@type": "saiteki:MessageSearchUnit",
+      "person": "person:青木淳一郎",
+      "personName": "青木淳一郎",
+      "slackIds": [
+        "U09NHL5HMRN",
+        "U09881886F7"
+      ],
+      "message": "message:primary:C09N28KTKL1:1798770176.753109",
+      "semanticType": "slack_message",
+      "category": "message",
+      "sourceField": "data/slack-messages.jsonl",
+      "sourceLabel": "Slackメッセージ",
+      "relationLabel": "Slack発言: ソーシャル",
+      "topicLabel": "ソーシャル",
+      "messageTs": "1798770176.753109",
+      "timestamp": "2027-01-01T02:22:56.753Z",
+      "detailBullets": [
+        "明けましておめでとうございます！ 元日の朝からパソコンカタカタするなと妻から怒られたので今から家族でのんびり正月料理食べます:joy: 今年もよろしくお願いします！"
+      ],
+      "quotes": [
+        {
+          "messageId": "message:primary:C09N28KTKL1:1798770176.753109",
+          "text": "明けましておめでとうございます！ 元日の朝からパソコンカタカタするなと妻から怒られたので今から家族でのんびり正月料理食べます:joy: 今年もよろしくお願いします！",
+          "channelId": "C09N28KTKL1",
+          "channelName": "ソーシャル",
+          "messageTs": "1798770176.753109",
+          "threadTs": "1798767302.784139",
+          "authorName": "青木淳一郎",
+          "permalink": null
+        }
+      ],
+      "searchText": "明けましておめでとうございます！ 元日の朝からパソコンカタカタするなと妻から怒られたので今から家族でのんびり正月料理食べます:joy: 今年もよろしくお願いします！\nソーシャル\nEngineer"
     }
   ]
 }
